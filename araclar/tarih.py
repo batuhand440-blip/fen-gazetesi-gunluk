@@ -26,3 +26,16 @@ def tarih_metni(tarih: date) -> str:
 AYLAR_AD = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz",
             "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
 GUNLER_AD = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"]
+
+
+def tr_buyuk(s: str) -> str:
+    return s.replace("i", "İ").replace("ı", "I").upper()
+
+
+def tr_kucuk(s: str) -> str:
+    return s.replace("I", "ı").replace("İ", "i").lower()
+
+
+def tr_baslik(s: str) -> str:
+    """'KELİME AVI' -> 'Kelime Avı' (Türkçe kurallarıyla)."""
+    return " ".join(k[:1] + tr_kucuk(k[1:]) for k in s.split())

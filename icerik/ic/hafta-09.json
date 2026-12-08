@@ -1,0 +1,26 @@
+{
+ "kose": {
+  "etiket": "KİMYA KÖŞESİ",
+  "baslik": "Alan Seçimi Bir Etiket Değildir",
+  "metin": "Öğrenciler çoğu zaman alanı bir etiket gibi görür: sayısalcı, sözelci. Oysa alan, hangi derslerle daha çok vakit geçireceğinizin kararıdır. Kimyayı seven ama matematikten kaçan bir öğrenci sayısalda zorlanır; okumayı seven bir öğrenci eşit ağırlıkta rahat eder. Kararı verirken notlarınıza olduğu kadar hangi dersi çalışırken zamanın nasıl geçtiğine de bakın. Rehber öğretmeninizle konuşmak bu kararı kolaylaştırır."
+ },
+ "tefrika": {
+  "bolum": 9,
+  "baslik": "Üç Yol",
+  "metin": "Kerem alan derslerine gömülmüştü. Defterde bir sayfa üçe bölünmüştü: sayısal, eşit ağırlık, sözel. Üç sütunun altında da çarpılar ve soru işaretleri vardı; sonunda biri kalın bir çemberle işaretlenmişti. Kenarda şu not duruyordu: “Kolay olanı değil, sabah kalkınca çalışmak istediğimi seçtim.” Kerem kalemini masaya bıraktı. Kendi kararını ilk kez bu kadar net görüyordu."
+ },
+ "bulmaca": {
+  "tur": "ŞİFRE ÇÖZ",
+  "yonerge": "Sayılar alfabedeki sırayı gösterir (A=1 … Z=29).",
+  "kutular": [
+   "1",
+   "15",
+   "1",
+   "17"
+  ],
+  "cevap": "ALAN"
+ },
+ "soru": "Saf su, deniz seviyesinde kaç °C'de kaynar?",
+ "soru_cevap": "100 °C",
+ "soz": "Yolunu seçen, adımını da bilir."
+}

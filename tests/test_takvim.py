@@ -29,7 +29,17 @@ def test_ic_sayfa_her_parca_bir_kez():
         assert len([r for r in s if r["tur"] == tur]) == 38
 
 
-def test_ilk_22_hazir():
-    s = plan_satirlari()
+def test_hazir_ancak_video_varsa(monkeypatch):
+    import takvim_olustur as t
+    monkeypatch.setattr(t, "video_var", lambda no: no <= 22)
+    s = t.plan_satirlari()
     assert all(r["durum"] == "hazir" and r["aciklama"] for r in s[:22])
-    assert all(r["durum"] == "bekliyor" for r in s[22:])
+    assert all(r["durum"] == "bekliyor" and not r["aciklama"] for r in s[22:])
+
+
+def test_bulmaca_aciklamasi_soruyu_icerir(monkeypatch):
+    import takvim_olustur as t
+    monkeypatch.setattr(t, "video_var", lambda no: True)
+    s = {r["sayi"]: r for r in t.plan_satirlari()}
+    assert "26'dır" in s[37]["aciklama"] and s[37]["durum"] == "hazir"
+    assert "Kapıdan İçeri Adım At" in s[35]["konu"]

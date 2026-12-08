@@ -1,0 +1,26 @@
+{
+ "kose": {
+  "etiket": "REHBERLİK KÖŞESİ",
+  "baslik": "Takip Neden Bu Kadar Önemli?",
+  "metin": "Bir eksik, fark edildiği gün küçüktür. Haftalar geçtikçe büyür, öğrencinin özgüvenine de dokunur. Takip dediğimiz şey, o küçük eksiği henüz küçükken yakalamaktır. Bir soru tipi neden yapılamıyor, bir konu neden tekrar gerektiriyor, bir öğrenci neden bu hafta sessiz? Bu soruların cevabını aramak, sınav sonucunu beklemekten çok daha etkilidir. İyi takip, sonuçtan önce başlar."
+ },
+ "tefrika": {
+  "bolum": 3,
+  "baslik": "Yedinci Sayfa",
+  "metin": "Elif defterin yedinci sayfasını açtı. Başlıkta şu yazıyordu: “Yanlış yaptığım soruyu üç kez çözmeden bırakmam.” Altında üç küçük kutucuk vardı, ikisi işaretliydi. Elif matematik defterine döndü ve o hafta yanlış yaptığı problemi yeniden çözdü. Kutucuğun içini boyarken fark etti ki defterin sahibi sadece soru çözmemiş, kendine bir düzen kurmuştu. Düzen, bu gizemin ilk anahtarıydı."
+ },
+ "bulmaca": {
+  "tur": "HARF KARIŞIKLIĞI",
+  "yonerge": "Harfleri doğru sıraya dizip kelimeyi bul. Hepsi ilkelerimizden.",
+  "satirlar": [
+   "PKTAİ  →  _ _ _ _ _",
+   "TAPEİM  →  _ _ _ _ _ _",
+   "ENÜDZ  →  _ _ _ _ _",
+   "EEDFH  →  _ _ _ _ _"
+  ],
+  "cevap": "TAKİP, EMPATİ, DÜZEN, HEDEF"
+ },
+ "soru": "Suyun kimyasal formülü nedir?",
+ "soru_cevap": "H₂O",
+ "soz": "Sabreden derviş muradına ermiş."
+}

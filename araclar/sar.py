@@ -12,7 +12,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from tarih import SON_SAYI, sayi_tarihi, tarih_metni  # noqa: E402
+from tarih import SON_SAYI, sayi_tarihi, tarih_metni, tr_buyuk  # noqa: E402
 
 W, H = 1080, 1920
 VIDEO_Y = 300  # 1080x1350 video 300..1650
@@ -37,28 +37,34 @@ def _orta(d: ImageDraw.ImageDraw, y: int, metin: str, font, renk, aralik: int = 
         d.text(((W - d.textlength(metin, font=font)) / 2, y), metin, font=font, fill=renk)
 
 
-def zemin_ciz(no: int, tarih: date, cikti: Path) -> None:
-    im = Image.new("RGB", (W, H), ZEMIN)
+def kimlik_ciz(im: Image.Image, no: int, tarih: date, sayac: str = "") -> None:
+    """Üst şerit (gazete adı, sayı, tarih, sayaç), çerçeve ve alt iletişim şeridi."""
     d = ImageDraw.Draw(im)
     d.rectangle([24, 24, W - 25, H - 25], outline=MAVI, width=3)
     d.rectangle([34, 34, W - 35, H - 35], outline=(60, 120, 140), width=1)
     _orta(d, 70, "Fen Bilimleri Gazetesi", _f("georgiaz.ttf", 76), KREM)
     d.line([90, 178, W - 90, 178], fill=MAVI, width=2)
-    _orta(d, 196, f"SAYI {no:03d}/{SON_SAYI}  ·  GÜNLÜK", _f("segoeuib.ttf", 34), MAVI, aralik=3)
+    ek = tr_buyuk(sayac) if sayac else "GÜNLÜK"
+    _orta(d, 196, f"SAYI {no:03d}/{SON_SAYI}  ·  {ek}", _f("segoeuib.ttf", 34 if not sayac else 30), MAVI, aralik=3)
     _orta(d, 242, tarih_metni(tarih), _f("segoeuib.ttf", 30), KREM, aralik=3)
     alt = VIDEO_Y + 1350
     _orta(d, alt + 28, "Her gün 19.00'da yeni sayı", _f("georgiai.ttf", 40), KREM)
     _orta(d, alt + 92, "0552 208 98 81  ·  0552 208 98 82", _f("segoeuib.ttf", 32), MAVI)
     _orta(d, alt + 140, "@aktepefenbilimleri  ·  aktepefenbilimleri.com", _f("segoeui.ttf", 28), KREM)
+
+
+def zemin_ciz(no: int, tarih: date, cikti: Path, sayac: str = "") -> None:
+    im = Image.new("RGB", (W, H), ZEMIN)
+    kimlik_ciz(im, no, tarih, sayac)
     im.save(cikti)
 
 
-def sar(kaynak: Path, cikti: Path, no: int, muzik: Path) -> None:
+def sar(kaynak: Path, cikti: Path, no: int, muzik: Path, sayac: str = "") -> None:
     tarih = sayi_tarihi(no)
     cikti.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as d:
         png = Path(d) / "zemin.png"
-        zemin_ciz(no, tarih, png)
+        zemin_ciz(no, tarih, png, sayac)
         sure = 20.0
         subprocess.run(
             ["ffmpeg", "-y", "-loglevel", "error",

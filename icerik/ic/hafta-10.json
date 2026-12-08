@@ -1,0 +1,32 @@
+{
+ "kose": {
+  "etiket": "TARİH KÖŞESİ",
+  "baslik": "Cumhuriyet ve Okul",
+  "metin": "Cumhuriyet'in ilk yıllarında en çok önem verilen işlerden biri eğitimdi. Harf Devrimi ile okuma yazma kolaylaştı, Millet Mektepleri ile her yaştan insan sıralara oturdu. Bu hamlenin arkasındaki düşünce açıktı: bir ülkenin geleceği, bilgiyle yetişen gençlerin elindedir. Bugün bir soruyu ezberlemeden çözmeye çalışan her öğrenci, o düşüncenin devamıdır. Bilime güvenmek, bize bırakılan en değerli mirastır."
+ },
+ "tefrika": {
+  "bolum": 10,
+  "baslik": "Ara Sayfadaki Söz",
+  "metin": "Defterin tam ortasında, çerçeve içine alınmış tek bir satır vardı: “Hayatta en hakiki mürşit ilimdir, fendir.” Altına küçük harflerle bir şey eklenmişti: “Bu yüzden ezberlemiyorum, anlıyorum.” Elif cümleyi kendi defterinin ilk sayfasına geçirdi. Kerem gülümsedi. “Defterin sahibi neden çalıştığını biliyormuş,” dedi. Elif başını kaldırdı: “Belki biz de öğreniyoruzdur.”"
+ },
+ "bulmaca": {
+  "tur": "KELİME AVI",
+  "yonerge": "Cumhuriyet ve eğitim kelimeleri saklı. 6 kelimeyi bul.",
+  "izgara": [
+   "BUHARFŞBA",
+   "ZŞBOMERÜT",
+   "ÖİGNKİDUA",
+   "SLELOUANT",
+   "RİNREOLÇÜ",
+   "MMÇÖBİİGR",
+   "FİLINLŞLK",
+   "EDİDZŞOUS",
+   "NNKEBKBYE"
+  ],
+  "alt": "ATATÜRK · İLİM · FEN · OKUL · HARF · GENÇLİK",
+  "cevap": "Kelimeler listede verildi: ATATÜRK, İLİM, FEN, OKUL, HARF, GENÇLİK"
+ },
+ "soru": "Türkiye Cumhuriyeti hangi tarihte ilan edilmiştir?",
+ "soru_cevap": "29 Ekim 1923",
+ "soz": "Öğretmenler, yeni nesil sizin eseriniz olacaktır."
+}

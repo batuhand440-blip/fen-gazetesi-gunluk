@@ -1,0 +1,29 @@
+{
+ "kose": {
+  "etiket": "EDEBİYAT KÖŞESİ",
+  "baslik": "Paragraf Hızı Nasıl Kazanılır?",
+  "metin": "TYT'de Türkçe, tüm testlerin yükünü hafifleten bir derstir. Çünkü paragraf okuma hızı, fen ve sosyal sorularında da işe yarar. Her gün yirmi dakika, bir metin, bir amaç: ana düşünceyi bul. Sonra metne dönmeden kendi cümlenle özetle. Bu basit alışkanlık, aylar içinde hem hızı hem de anlama gücünü yükseltir. Kitap okumak, en iyi paragraf antrenmanıdır."
+ },
+ "tefrika": {
+  "bolum": 8,
+  "baslik": "Dört Kapı",
+  "metin": "Kerem, TYT bölümüne baktığında defterin sahibinin dört ayrı renk kullandığını fark etti: Türkçe için mavi, matematik için yeşil, fen için turuncu, sosyal için mor. Her rengin altında “bugünkü konum” yazıyordu. “Sınav bir bütün değil,” diye düşündü Kerem, “dört küçük sınavın toplamı.” Defteri kapatırken sırtını doğrulttu. Sanki birisi ona yıllar önce cevap bırakmıştı."
+ },
+ "bulmaca": {
+  "tur": "ŞİFRE ÇÖZ",
+  "yonerge": "Sayılar alfabedeki sırayı gösterir (A=1 … Z=29). Cevabı bir sonraki bulmacada ver.",
+  "kutular": [
+   "7",
+   "6",
+   "15",
+   "22",
+   "6",
+   "7",
+   "6"
+  ],
+  "cevap": "FELSEFE"
+ },
+ "soru": "2, 6, 18, 54, … dizisinin sonraki terimi kaçtır?",
+ "soru_cevap": "162",
+ "soz": "Bugünün işini yarına bırakma, yarının işini bugüne ekleme."
+}

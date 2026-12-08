@@ -1,0 +1,26 @@
+{
+ "kose": {
+  "etiket": "REHBERLİK KÖŞESİ",
+  "baslik": "Masanın Düzeni, Zihnin Düzeni",
+  "metin": "Çalışma ortamı çoğu zaman göz ardı edilir. Oysa telefonun yanında çözülen bir test ile telefonun başka odada olduğu bir test aynı değildir. Masada yalnızca o dersin kitabı, kalem ve su olsun. Çalışma süresini kısa tutun: kırk beş dakika çalışıp on beş dakika mola vermek, uzun ve dağınık oturuşlardan daha verimlidir. Hedefinizi bir gün öncesinden yazın. Yazılmayan hedef, çoğu zaman unutulur."
+ },
+ "tefrika": {
+  "bolum": 6,
+  "baslik": "Haftalık Plan",
+  "metin": "Defterin ortasında kareli bir sayfa vardı: haftalık program. Pazartesiden pazara her gün için üç satır. Ama satırların rengi iki farklı kalemle yazılmıştı. Elif şaşırdı. “Bunu iki kişi doldurmuş,” dedi Kerem'e. Bir yazı kıvrık ve düzenli, diğeri hızlı ve eğikti. Defterin sahibi tek kişi değil miydi? Yoksa yıllar içinde birinden diğerine geçmiş miydi?"
+ },
+ "bulmaca": {
+  "tur": "HARF KARIŞIKLIĞI",
+  "yonerge": "Ders çalışmanın temel kavramlarını bul.",
+  "satirlar": [
+   "OKDA  →  _ _ _ _",
+   "EFEHD  →  _ _ _ _ _",
+   "ALNP  →  _ _ _ _",
+   "MAANZ  →  _ _ _ _ _"
+  ],
+  "cevap": "ODAK, HEDEF, PLAN, ZAMAN"
+ },
+ "soru": "Bir canlı hücresinin “enerji santrali” olarak bilinen organeli hangisidir?",
+ "soru_cevap": "Mitokondri",
+ "soz": "Planı olmayan gün, kendini yarına borçlandırır."
+}

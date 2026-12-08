@@ -28,7 +28,7 @@ def main(argv=None):
             continue
         h = re.match(r"hafta-(\d+)\.mp4", r["kaynak"]).group(1)
         cikti = KOK / "medya" / f"sayi-{no:03d}.mp4"
-        sar(KAYNAK / f"hafta-{h}.mp4", cikti, no, KOK / "muzik" / f"{r['muzik']}.m4a")
+        sar(KAYNAK / f"hafta-{h}.mp4", cikti, no, KOK / "muzik" / f"{r['muzik']}.m4a", r["sayac"])
         print(f"Sayı {no} <- hafta-{h}")
 
 

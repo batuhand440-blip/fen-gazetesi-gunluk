@@ -1,0 +1,26 @@
+{
+ "kose": {
+  "etiket": "MATEMATİK KÖŞESİ",
+  "baslik": "Net Bir Sayıdan Fazlasıdır",
+  "metin": "Denemeden sonra çoğu öğrenci aynı soruyu sorar: kaç net yaptım? Oysa asıl soru şudur: neden bu kadar? Bilmediğim için mi yanlış yaptım, aceleye geldiği için mi, yoksa soruyu yanlış okuduğum için mi? Üç farklı sebebin üç farklı çözümü var. Bilgi eksikse konu tekrarı, hızlı davrandıysanız okuma alışkanlığı, süre sorunluysa çözüm sırası üzerinde çalışırız."
+ },
+ "tefrika": {
+  "bolum": 5,
+  "baslik": "Süre Bir Alışkanlıktır",
+  "metin": "Kerem ilk denemeden memnun değildi. Matematikte son beş soruya süre kalmamıştı. Akşam Elif'le defteri yeniden karıştırırken bir not buldu: “Süre bir yetenek değil, alışkanlıktır.” Altında zamanlayıcıyla çözülmüş soru listesi duruyordu. Her gün yirmi dakika, tek konu, sıkı süre. Kerem kalemini çıkardı ve ilk satırı kendi defterine yazdı."
+ },
+ "bulmaca": {
+  "tur": "EKSİK HARFLER",
+  "yonerge": "Eksik harfleri tamamla. Hepsi deneme sınavıyla ilgili.",
+  "satirlar": [
+   "D _ N _ M _",
+   "_ N _ L _ Z",
+   "S _ R _",
+   "S _ R _"
+  ],
+  "cevap": "DENEME, ANALİZ, SORU, SÜRE"
+ },
+ "soru": "“Gözlük” kelimesinde kaç ünlü harf vardır?",
+ "soru_cevap": "2 (ö, ü)",
+ "soz": "Hatasız kul olmaz; hatayı tekrar etmemek öğrencilik demektir."
+}

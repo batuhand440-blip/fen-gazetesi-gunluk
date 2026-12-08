@@ -1,0 +1,32 @@
+{
+ "kose": {
+  "etiket": "KURUM KÖŞESİ",
+  "baslik": "Kapıdan İçeri Adım At",
+  "metin": "Yeni bir dönem, yeni bir sayfa demektir. Bu gazete, önümüzdeki aylar boyunca sınıflarımızda, etüt salonlarımızda ve deneme sınavı masalarında olup bitenleri size taşıyacak. Amacımız basit: öğrencilerimizin derslerini ezberleyerek değil, anlayarak öğrenmesi. Bunun için her öğrencinin farklı olduğunu, her ailenin sürece dahil olması gerektiğini ve başarının küçük, düzenli adımlarla geldiğini biliyoruz. Hoş geldiniz; ilk sayıdan itibaren sizinleyiz."
+ },
+ "tefrika": {
+  "bolum": 1,
+  "baslik": "Etüt Salonundaki Defter",
+  "metin": "Akşam etüdü bitmişti. Sekizinci sınıftan Elif çantasını toplarken masanın altında mavi kapaklı bir defter gördü. Üzerinde isim yoktu. İlk sayfada tek bir cümle yazıyordu: “Her soru bir kapıdır.” Elif sayfaları çevirdi; kenarlarda küçük küçük notlar, soruların yanında kırmızı kalemle çizilmiş oklar vardı. Defteri çantasına koydu. Bu defter kimindi ve neden buraya bırakılmıştı?"
+ },
+ "bulmaca": {
+  "tur": "KELİME AVI",
+  "yonerge": "Yatay, dikey ve çapraz gizlenmiş 6 kelimeyi bul.",
+  "izgara": [
+   "MZUDTBOAŞ",
+   "TEFTETOİR",
+   "ADEYÜNMYZ",
+   "KGNEBOEÇR",
+   "İÇZTAÖZMİ",
+   "PMZÜŞGDYE",
+   "LKİTAPBŞÜ",
+   "UŞYZRMŞDK",
+   "BEADIŞİEU"
+  ],
+  "alt": "FEN · DENEME · ETÜT · KİTAP · BAŞARI · TAKİP",
+  "cevap": "Kelimeler listede verildi: FEN, DENEME, ETÜT, KİTAP, BAŞARI, TAKİP"
+ },
+ "soru": "Bir sayının 3 katının 5 fazlası 26'dır. Bu sayı kaçtır?",
+ "soru_cevap": "7",
+ "soz": "Damlaya damlaya göl olur."
+}

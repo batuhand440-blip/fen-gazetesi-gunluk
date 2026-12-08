@@ -1,0 +1,26 @@
+{
+ "kose": {
+  "etiket": "PDR KÖŞESİ",
+  "baslik": "Beklenti ile Destek Arasındaki Çizgi",
+  "metin": "Her aile çocuğunun en iyisini ister. Ancak beklenti, çocuğun gerçek yeteneklerinin üzerine çıktığında baskıya dönüşür. Çocuğunuzu iyi tanımak, onun güçlü ve zayıf yanlarını bilmek, ona uygun hedef koymanın ilk şartıdır. Evde düzen, yeterli uyku ve sevgi, her ders çalışmasından daha önemli bir zemin hazırlar. Çocuğunuzun görüşünü sorun; dinlenmek, çoğu zaman en büyük destektir."
+ },
+ "tefrika": {
+  "bolum": 11,
+  "baslik": "Akşam Sofrası",
+  "metin": "Elif defteri eve getirdi. Annesi sayfalardan birini fark etti: kenara küçük bir not yazılmıştı. “Annem yanımda oturdu, ben yalnız değilim.” Annesi sessizce o satıra baktı. Sonra Elif'in omzuna dokundu. “Ben de yanında oturayım mı?” diye sordu. O akşam masada iki kişi vardı. Elif, defterin sahibine içinden teşekkür etti. Kimdi bu kişi, bilmiyordu ama kendisini anlıyordu."
+ },
+ "bulmaca": {
+  "tur": "EKSİK HARFLER",
+  "yonerge": "Aile ve destek kavramlarını tamamla.",
+  "satirlar": [
+   "V _ L _",
+   "_ L _ T _ Ş _ M",
+   "S _ V G _",
+   "D _ S T _ K"
+  ],
+  "cevap": "VELİ, İLETİŞİM, SEVGİ, DESTEK"
+ },
+ "soru": "Ali'nin yaşı babasının yaşının dörtte biridir. Babası 44 yaşındaysa Ali kaç yaşındadır?",
+ "soru_cevap": "11",
+ "soz": "Çocuğa verilen en değerli şey, dinlenmiş olduğunu hissettirmektir."
+}

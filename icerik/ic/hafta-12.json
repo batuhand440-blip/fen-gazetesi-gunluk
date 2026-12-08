@@ -1,0 +1,32 @@
+{
+ "kose": {
+  "etiket": "FİZİK KÖŞESİ",
+  "baslik": "Neden Sorusu, Formülden Önce Gelir",
+  "metin": "Kuvvet, hız, ivme gibi kavramlar formül olarak kolay ezberlenir. Ama bir cismin neden hızlandığını bilmeyen öğrenci, soru biraz değişince takılır. Biz önce olayı gözlüyoruz: kutu neden kaydı, top neden zıpladı? Sonra formülü bu gözlemin kısa yazılışı olarak görüyoruz. Anlayarak öğrenen öğrenci, soru tipi değişse bile yolunu bulur. Fen, bir ezber dersi değil, bir bakış biçimidir."
+ },
+ "tefrika": {
+  "bolum": 12,
+  "baslik": "Defterin Arkası",
+  "metin": "Defterin son sayfalarında deney çizimleri vardı: bir mıknatıs, iki bobin, küçük bir ampul. Altında bir cümle: “Önce anla, sonra çöz.” Kerem çizimi dikkatle inceledi. Elif'e dönüp “Bunu yapabiliriz,” dedi. O öğleden sonra etüt salonunun köşesinde iki arkadaş, kâğıttan bobinle küçük bir devre kurdu. Ampul yanmadı ama ikisi de neden yanmadığını tartışmaya başladı. Defter, onlara feni sevdirmişti."
+ },
+ "bulmaca": {
+  "tur": "KELİME AVI",
+  "yonerge": "Fen dünyasından 6 kelime gizli. Bulabilir misin?",
+  "izgara": [
+   "NGUNÖGZKÜ",
+   "ÜSESKSTİA",
+   "IÜRZÖEEMF",
+   "ENERJİŞYİ",
+   "DKESZNHAZ",
+   "IEBRAŞÜAİ",
+   "TLNYSSCTK",
+   "YOÜEOUROO",
+   "ITNKYEEMR"
+  ],
+  "alt": "FİZİK · KİMYA · DENEY · ATOM · HÜCRE · ENERJİ",
+  "cevap": "Kelimeler listede verildi: FİZİK, KİMYA, DENEY, ATOM, HÜCRE, ENERJİ"
+ },
+ "soru": "Kütlesi 2 kg olan bir cisme 10 N net kuvvet uygulanırsa ivmesi kaç m/s² olur?",
+ "soru_cevap": "5 m/s²",
+ "soz": "Merak, bilginin kapısını çalan ilk elin sesidir."
+}

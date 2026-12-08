@@ -1,0 +1,26 @@
+{
+ "kose": {
+  "etiket": "KURUM KÖŞESİ",
+  "baslik": "Bir Bina Değil, Bir Ortam",
+  "metin": "Bir kurumu kurum yapan şey duvarları değil, içindeki havadır. Öğrenci kapıdan girdiğinde adıyla karşılanıyorsa, yapamadığı soruyu sormaktan çekinmiyorsa ve çalışmanın karşılığını görüyorsa orası onun için bir ortamdır. Sevgi olmadan disiplin katı kalır, disiplin olmadan sevgi dağılır. Biz ikisini birlikte tutmaya çalışıyoruz; çünkü başarı, kendini güvende hisseden öğrencinin düzenli emeğinden doğar."
+ },
+ "tefrika": {
+  "bolum": 4,
+  "baslik": "Kapaktaki İz",
+  "metin": "Elif defterin mavi kapağını ışığa tuttu. Sağ alt köşede silinmiş bir çıkartmanın izi vardı; yalnızca kıvrık bir yaprak şekli seçiliyordu. Koridora çıktı, duvardaki kurum logosuna baktı. Aynı yaprak. “Demek bu defter buradan hiç çıkmamış,” diye düşündü. Kerem omzunun üzerinden baktı. “Ya da hep buraya geri dönmüş.” İkisi de bir süre sustu."
+ },
+ "bulmaca": {
+  "tur": "EKSİK HARFLER",
+  "yonerge": "Kurum kültürümüzün kelimelerini tamamla.",
+  "satirlar": [
+   "_ _ D _ Y _ T",
+   "D _ S _ P L _ N",
+   "G _ L _ Ş _ M",
+   "G _ V _ N"
+  ],
+  "cevap": "AİDİYET, DİSİPLİN, GELİŞİM, GÜVEN"
+ },
+ "soru": "Bir üçgenin iç açıları toplamı kaç derecedir?",
+ "soru_cevap": "180°",
+ "soz": "Sevgiyle başlayan iş, düzenle tamamlanır."
+}

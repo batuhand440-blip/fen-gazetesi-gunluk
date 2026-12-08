@@ -9,7 +9,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from tarih import ILK_GUN, SON_SAYI, sayi_no, sayi_tarihi  # noqa: E402
+from tarih import ILK_GUN, SON_SAYI, sayi_no, sayi_tarihi, tr_baslik  # noqa: E402
 
 KOK = Path(__file__).resolve().parents[1]
 CSV = KOK / "takvim.csv"
@@ -168,11 +168,14 @@ def plan_satirlari() -> list[dict]:
     for no in range(1, SON_SAYI + 1):
         t = sayi_tarihi(no)
         r = rows[t]
-        hazir = no <= 22
+        icerik = icerik_oku(r, no)
+        if icerik:
+            r["konu"] = zengin_konu(r, icerik)
+        hazir = video_var(no) and (r["tur"] == "mevcut" or icerik is not None)
         out.append(dict(
             sayi=no, tarih=t.isoformat(), tur=r["tur"], konu=r["konu"], kaynak=r["kaynak"],
             muzik=r["muzik"], sayac=sayac(t),
-            aciklama=aciklama(no, r["konu"]) if hazir else "",
+            aciklama=aciklama(no, r, icerik) if hazir else "",
             durum="hazir" if hazir else "bekliyor", medya_id="",
             not_="Deneme tarihi önerisi: gerçek tarihle değiştir" if t in DENEME_ONERISI
             else ("LGS tarihi MEB kılavuzuyla doğrulanacak" if t == LGS else ""),
@@ -185,10 +188,49 @@ def plan_satirlari() -> list[dict]:
 ETIKETLER = "#fenbilimleri #fenbilimlerigazetesi #keçiören #aktepe #lgs #yks"
 
 
-def aciklama(no: int, konu: str) -> str:
-    return (f"📰 Fen Bilimleri Gazetesi · Sayı {no}/{SON_SAYI}\n\n"
-            f"{konu}\n\n"
-            f"Her gün 19.00'da yeni sayı. Takipte kalın!\n"
+def video_var(no: int) -> bool:
+    return (KOK / "medya" / f"sayi-{no:03d}.mp4").exists()
+
+
+def icerik_oku(r: dict, no: int) -> dict | None:
+    import json
+    import re
+    if r["tur"] in ("kose", "tefrika", "bulmaca"):
+        h = int(re.match(r"hafta-(\d+)", r["kaynak"]).group(1))
+        p = KOK / "icerik" / "ic" / f"hafta-{h:02d}.json"
+    elif r["tur"] in ("ozel", "ipucu"):
+        p = KOK / "icerik" / "ozel" / f"sayi-{no:03d}.json"
+    else:
+        return None
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+
+
+def zengin_konu(r: dict, ic: dict) -> str:
+    if r["tur"] == "kose":
+        return f"{tr_baslik(ic['kose']['etiket'])}: {ic['kose']['baslik']}"
+    if r["tur"] == "tefrika":
+        return f"Tefrika {ic['tefrika']['bolum']}. bölüm: {ic['tefrika']['baslik']}"
+    if r["tur"] == "bulmaca":
+        return f"Bulmaca ({tr_baslik(ic['bulmaca']['tur'])}) + günün sorusu"
+    return r["konu"]
+
+
+def aciklama(no: int, r: dict, ic: dict | None = None) -> str:
+    bas = f"📰 Fen Bilimleri Gazetesi · Sayı {no}/{SON_SAYI}\n\n"
+    tur = r["tur"]
+    if tur == "kose" and ic:
+        govde = f"✍️ {r['konu']}\n\n“{ic['soz']}”"
+    elif tur == "tefrika" and ic:
+        govde = (f"📖 Defterin Son Sayfası · {ic['tefrika']['bolum']}. bölüm: {ic['tefrika']['baslik']}\n\n"
+                 "Devamı bir sonraki bölümde. Kişi ve olaylar kurgudur.")
+    elif tur == "bulmaca" and ic:
+        govde = (f"🧩 {tr_baslik(ic['bulmaca']['tur'])}\n❓ Günün sorusu: {ic['soru']}\n\n"
+                 "Cevabını yorumlara yaz! Cevaplar bir sonraki bulmaca sayısında.")
+    elif ic:
+        govde = f"{ic['baslik']}\n\n{ic['metin']}" + (f"\n\n{ic['alt']}" if ic.get("alt") else "")
+    else:
+        govde = r["konu"]
+    return (bas + govde + "\n\nHer gün 19.00'da yeni sayı. Takipte kalın!\n"
             f"📞 0552 208 98 81 · 0552 208 98 82\n\n{ETIKETLER}")
 
 

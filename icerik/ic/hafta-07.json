@@ -1,0 +1,32 @@
+{
+ "kose": {
+  "etiket": "FEN BİLİMLERİ KÖŞESİ",
+  "baslik": "Yeni Nesil Soru Korkulacak Şey Değil",
+  "metin": "Yeni nesil sorular uzun metinler ve günlük hayat örnekleriyle gelir. Uzunluğu insanı yıldırır ama gerçekte aranan şey bellek değil, okuma ve yorumlama becerisidir. Önce soruyu oku, sonra neyin istendiğini işaretle, ardından verilenleri ayır. Bu üç adımı alışkanlık hâline getiren öğrenci, soru uzadıkça panikle değil sakinlikle ilerler. Düzenli deneme çözmenin en büyük faydası da burada ortaya çıkar."
+ },
+ "tefrika": {
+  "bolum": 7,
+  "baslik": "İkinci Oturum",
+  "metin": "Elif defterde LGS'ye ait bir bölüm buldu. Sayısal ve sözel oturum için ayrı sayfalar açılmıştı. Her ders için küçük bir tablo vardı: “Bugün çalıştım / bugün yapamadım.” Sözel oturum tablosunun altında yazan not dikkatini çekti: “İngilizceyi küçümseme, on soru az değildir.” Elif İngilizce sayfasına bir bakış attı. Sonra defterine başlığı yazdı: Bu hafta İngilizce de var."
+ },
+ "bulmaca": {
+  "tur": "KELİME AVI",
+  "yonerge": "LGS dersleri sayfada gizlenmiş. 6 kelimeyi bul.",
+  "izgara": [
+   "ZZBKEÖYİS",
+   "ÜYGUFŞLLA",
+   "YSÖZELTÇY",
+   "GÇMRNİÜTI",
+   "MBÜGBÖRAS",
+   "SNANIÇKZA",
+   "ODLMKMÇİL",
+   "RLIÖNSENŞ",
+   "UÜBLGSİŞM"
+  ],
+  "alt": "LGS · SAYISAL · SÖZEL · TÜRKÇE · FEN · SORU",
+  "cevap": "Kelimeler listede verildi: LGS, SAYISAL, SÖZEL, TÜRKÇE, FEN, SORU"
+ },
+ "soru": "LGS'de sayısal oturumda 40, sözel oturumda 50 soru vardır. Toplam kaç soru çözülür?",
+ "soru_cevap": "90 soru",
+ "soz": "Hayatta en hakiki mürşit ilimdir, fendir."
+}

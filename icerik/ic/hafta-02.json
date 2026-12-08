@@ -1,0 +1,27 @@
+{
+ "kose": {
+  "etiket": "TÜRKÇE KÖŞESİ",
+  "baslik": "Kadroda Herkesin Bir Rolü Var",
+  "metin": "Bir sınıfın başarısı yalnızca iyi anlatılan konuya bağlı değildir. Matematikte ortaya çıkan bir eksik Türkçedeki paragraf hızıyla, fizikteki bir zorluk matematikteki işlem becerisiyle ilişkilidir. Bu yüzden öğretmenlerimiz birbirinden habersiz çalışmaz. Bir öğrencideki gelişim ya da takılma, kadro içinde konuşulur. Sınıfta duyduğunuz ses bir öğretmene ait olsa da arkasında on iki kişilik bir ekip vardır."
+ },
+ "tefrika": {
+  "bolum": 2,
+  "baslik": "Tanıdık El Yazısı",
+  "metin": "Ertesi gün Elif defteri on ikinci sınıftan Kerem'e gösterdi. Kerem sayfaları hızla çevirdi. “Bu bizim kurumdan biri,” dedi, “her sayfada hata analizi var, deneme sonrası tutulmuş notlar bunlar.” Defterin köşelerinde numaralar dikkat çekiyordu: 7, 14, 21. Kerem bir an durup güldü. “Bunlar sayfa numarası değil. Haftalık bir plan gibi duruyor.” Elif'in gözleri parladı. Gizem yeni başlıyordu."
+ },
+ "bulmaca": {
+  "tur": "ŞİFRE ÇÖZ",
+  "yonerge": "Her sayı, alfabedeki sırasına denk gelen harfi gösterir (A=1, B=2 … Z=29).",
+  "kutular": [
+   "14",
+   "1",
+   "5",
+   "21",
+   "18"
+  ],
+  "cevap": "KADRO"
+ },
+ "soru": "Sabit 20 m/s hızla giden bir araç 3 saniyede kaç metre yol alır?",
+ "soru_cevap": "60 metre",
+ "soz": "Bir elin nesi var, iki elin sesi var."
+}
