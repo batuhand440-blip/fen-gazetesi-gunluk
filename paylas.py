@@ -20,7 +20,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-API_SURUM = "v21.0"
+API_SURUM = "v27.0"
 DENEME_SAYISI = 3
 BEKLEME_SN = 10
 EN_UZUN_BEKLEME_SN = 300
@@ -77,7 +77,8 @@ def _taban(ortam: dict) -> str:
 
 def _bir_deneme(satir: dict, ortam: dict, http, bekle) -> str:
     taban = _taban(ortam)
-    tok = ortam["IG_TOKEN"]
+    # Kasaya kopyalarken araya giren satır sonu / BOM gibi görünmez karakterleri at
+    tok = "".join(ch for ch in ortam["IG_TOKEN"] if ch.isascii() and ch.isalnum())
     kap = http.post(f"{taban}/{ortam['IG_USER_ID']}/media", {
         "media_type": "REELS",
         "video_url": video_url(satir, ortam),
