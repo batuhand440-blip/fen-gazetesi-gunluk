@@ -15,6 +15,9 @@ jobs:
           VARLIK_ID: "400530546479386"
         run: |
           G=https://graph.facebook.com/v21.0
+          T=$(printf %s "$IG_TOKEN" | LC_ALL=C tr -cd 'A-Za-z0-9')
+          echo "anahtar uzunluğu: ham ${#IG_TOKEN}, temiz ${#T}"
+          IG_TOKEN=$T
           echo "--- anahtarın sahibi"
           curl -s "$G/me?fields=id,name&access_token=$IG_TOKEN"; echo
           echo "--- işletmenin Instagram hesapları"
