@@ -1,0 +1,116 @@
+import csv
+import sys
+from datetime import date, datetime, timezone
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import paylas
+
+ORTAM = {"IG_USER_ID": "111", "IG_TOKEN": "tok", "VIDEO_TABAN_URL": "https://ornek.github.io/gazete"}
+
+
+class SahteHttp:
+    def __init__(self, durumlar=("FINISHED",), olustur_hata=0):
+        self.durumlar = list(durumlar)
+        self.olustur_hata = olustur_hata
+        self.postlar = []
+
+    def post(self, url, data):
+        self.postlar.append((url, data))
+        if url.endswith("/media"):
+            if self.olustur_hata:
+                self.olustur_hata -= 1
+                raise paylas.Hata("geçici")
+            return {"id": "C1"}
+        if url.endswith("/media_publish"):
+            return {"id": "M99"}
+        raise AssertionError(url)
+
+    def get(self, url, params):
+        d = self.durumlar.pop(0) if len(self.durumlar) > 1 else self.durumlar[0]
+        return {"status_code": d}
+
+
+def satirlar():
+    return [
+        {"sayi": "1", "tarih": "2026-12-09", "aciklama": "Sayı 1", "durum": "hazir", "medya_id": ""},
+        {"sayi": "2", "tarih": "2026-12-10", "aciklama": "Sayı 2", "durum": "paylasildi", "medya_id": "X"},
+        {"sayi": "3", "tarih": "2026-12-11", "aciklama": "", "durum": "bekliyor", "medya_id": ""},
+    ]
+
+
+def test_bugunun_satiri():
+    assert paylas.bugunun_satiri(satirlar(), date(2026, 12, 9))["sayi"] == "1"
+    assert paylas.bugunun_satiri(satirlar(), date(2027, 1, 1)) is None
+
+
+def test_video_url():
+    assert paylas.video_url({"sayi": "7"}, ORTAM) == "https://ornek.github.io/gazete/medya/sayi-007.mp4"
+
+
+def test_yayinla_basarili():
+    h = SahteHttp(durumlar=("IN_PROGRESS", "FINISHED"))
+    mid = paylas.yayinla(satirlar()[0], ORTAM, h, bekle=lambda s: None)
+    assert mid == "M99"
+    url, data = h.postlar[0]
+    assert data["media_type"] == "REELS" and data["share_to_feed"] == "true"
+    assert data["video_url"].endswith("sayi-001.mp4") and data["caption"] == "Sayı 1"
+
+
+def test_konteyner_error_uc_deneme_sonra_hata():
+    h = SahteHttp(durumlar=("ERROR",))
+    with pytest.raises(paylas.Hata):
+        paylas.yayinla(satirlar()[0], ORTAM, h, bekle=lambda s: None)
+    assert len([p for p in h.postlar if p[0].endswith("/media")]) == 3
+
+
+def test_gecici_hata_sonra_basari():
+    h = SahteHttp(olustur_hata=2)
+    assert paylas.yayinla(satirlar()[0], ORTAM, h, bekle=lambda s: None) == "M99"
+
+
+def test_istanbul_tarihi():
+    # 16:00 UTC = 19:00 İstanbul; 21:30 UTC = ertesi gün 00:30 İstanbul
+    assert paylas.istanbul_bugun(datetime(2026, 12, 9, 21, 30, tzinfo=timezone.utc)) == date(2026, 12, 10)
+
+
+def _csv_yaz(yol, rows):
+    with open(yol, "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0]))
+        w.writeheader(); w.writerows(rows)
+
+
+def test_main_paylasilmis_gun_atlanir(tmp_path):
+    yol = tmp_path / "t.csv"; _csv_yaz(yol, satirlar())
+    h = SahteHttp()
+    assert paylas.main(["--tarih", "2026-12-10", "--takvim", str(yol)], http=h, ortam=ORTAM) == 0
+    assert h.postlar == []
+
+
+def test_main_hazir_degil_hata(tmp_path):
+    yol = tmp_path / "t.csv"; _csv_yaz(yol, satirlar())
+    assert paylas.main(["--tarih", "2026-12-11", "--takvim", str(yol)], http=SahteHttp(), ortam=ORTAM) == 1
+    assert paylas.main(["--tarih", "2027-12-11", "--takvim", str(yol)], http=SahteHttp(), ortam=ORTAM) == 1
+
+
+def test_main_deneme_post_yapmaz(tmp_path):
+    yol = tmp_path / "t.csv"; _csv_yaz(yol, satirlar())
+    h = SahteHttp()
+    assert paylas.main(["--deneme", "--tarih", "2026-12-09", "--takvim", str(yol)], http=h, ortam=ORTAM) == 0
+    assert h.postlar == []
+
+
+def test_main_basarida_csv_guncellenir(tmp_path):
+    yol = tmp_path / "t.csv"; _csv_yaz(yol, satirlar())
+    assert paylas.main(["--tarih", "2026-12-09", "--takvim", str(yol)], http=SahteHttp(), ortam=ORTAM,
+                       bekle=lambda s: None) == 0
+    r = list(csv.DictReader(open(yol, encoding="utf-8-sig")))[0]
+    assert r["durum"] == "paylasildi" and r["medya_id"] == "M99"
+
+
+def test_anahtar_uyarisi():
+    assert paylas.anahtar_uyarisi("2026-12-15", date(2026, 12, 9))
+    assert paylas.anahtar_uyarisi("2027-02-01", date(2026, 12, 9)) is None
+    assert paylas.anahtar_uyarisi("", date(2026, 12, 9)) is None
