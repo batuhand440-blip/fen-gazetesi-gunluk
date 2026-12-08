@@ -14,11 +14,11 @@ jobs:
           ISLETME_ID: "1311391261152098"
           VARLIK_ID: "400530546479386"
         run: |
-          G=https://graph.facebook.com/v21.0
+          G=https://graph.facebook.com/v27.0
           T=$(printf %s "$IG_TOKEN" | LC_ALL=C tr -cd 'A-Za-z0-9')
           echo "anahtar uzunluğu: ham ${#IG_TOKEN}, temiz ${#T}"
           IG_TOKEN=$T
-          for Y in "me/instagram_accounts?fields=id,username" "me/accounts?fields=id,name,instagram_business_account" "me?fields=id,name,instagram_accounts{id,username}" "$VARLIK_ID?fields=id" "$VARLIK_ID?fields=ig_id,username" "me/assigned_pages?fields=id" "debug_token?input_token=$IG_TOKEN"; do
+          for Y in "me/assigned_instagram_accounts?fields=id,username" "me/accounts?fields=id,name,instagram_business_account" "me?fields=id,name,instagram_accounts{id,username}" "$VARLIK_ID?fields=id" "$VARLIK_ID?fields=ig_id,username" "me/assigned_pages?fields=id" "debug_token?input_token=$IG_TOKEN"; do
             echo "--- $(echo "$Y" | sed -E 's/input_token=[A-Za-z0-9]+/input_token=X/')"
             curl -s "$G/$Y&access_token=$IG_TOKEN" | sed -E 's/EAA[A-Za-z0-9]+/X/g'; echo
           done
