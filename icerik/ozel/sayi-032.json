@@ -1,6 +1,8 @@
 {
- "etiket": "Bursluluk sınavı · 1. gün",
- "baslik": "Bugün Senin Günün",
- "metin": "Derin bir nefes al. Soruları sırayla oku, emin olduklarınla başla, takıldığın soruda fazla oyalanma. Hazırlandın; şimdi bildiğini göstermenin zamanı.",
- "alt": "Tüm adaylarımıza başarılar!"
+ "etiket": "Bursluluk sınavına",
+ "buyuk": "1",
+ "buyuk_alt": "gün kaldı",
+ "baslik": "Yarın senin günün",
+ "metin": "Bugün yeni bir şey öğrenmeye çalışma. Kısa bir tekrar, hafif bir akşam yemeği ve erken uyku. Yarın sakin ve hazır olacaksın.",
+ "alt": "Hepinize başarılar diliyoruz."
 }

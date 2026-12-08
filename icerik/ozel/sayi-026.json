@@ -1,8 +1,8 @@
 {
  "etiket": "Bursluluk sınavına",
- "buyuk": "6",
+ "buyuk": "7",
  "buyuk_alt": "gün kaldı",
- "baslik": "Eksik değil, fırsat",
- "metin": "Son denemende yanlış yaptığın soruları yeniden çöz. Her yanlış, sınav gününden önce kapatılmış bir kapıdır.",
- "alt": "Bugünün görevi: yanlışlarını tekrar çöz."
+ "baslik": "Bir hafta, bir plan",
+ "metin": "Kalan yedi günü yedi küçük hedefe böl. Her gün tek bir konu, kısa bir tekrar ve bir deneme bölümü. Büyük işler, küçük ve düzenli adımlarla biter.",
+ "alt": "Bugünün görevi: haftalık planını yaz."
 }

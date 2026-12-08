@@ -1,8 +1,8 @@
 {
  "etiket": "Bursluluk sınavına",
- "buyuk": "1",
+ "buyuk": "2",
  "buyuk_alt": "gün kaldı",
- "baslik": "Yarın senin günün",
- "metin": "Bugün yeni bir şey öğrenmeye çalışma. Kısa bir tekrar, hafif bir akşam yemeği ve erken uyku. Yarın sakin ve hazır olacaksın.",
- "alt": "Hepinize başarılar diliyoruz."
+ "baslik": "Hazırlık listesi",
+ "metin": "Kimlik belgen, kalemlerin, silgin, suyun. Sınava gideceğin yolu ve süreyi şimdiden planla ki sabah hiçbir şey seni şaşırtmasın.",
+ "alt": "Bugünün görevi: çantanı hazırla."
 }

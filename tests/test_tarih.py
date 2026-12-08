@@ -9,9 +9,9 @@ from tarih import sayi_no, sayi_tarihi, tarih_metni, tr_baslik, tr_buyuk
 
 
 def test_sayi_no():
-    assert sayi_no(date(2026, 12, 9)) == 1
-    assert sayi_no(date(2027, 1, 9)) == 32
-    assert sayi_no(date(2027, 6, 25)) == 199
+    assert sayi_no(date(2026, 12, 8)) == 1
+    assert sayi_no(date(2027, 1, 9)) == 33
+    assert sayi_no(date(2027, 6, 25)) == 200
 
 
 def test_seri_disi():
@@ -20,12 +20,12 @@ def test_seri_disi():
 
 
 def test_ters():
-    assert sayi_tarihi(187) == date(2027, 6, 13)
+    assert sayi_tarihi(188) == date(2027, 6, 13)
 
 
 def test_tarih_metni():
     assert tarih_metni(date(2027, 1, 9)) == "9 OCAK 2027 CUMARTESİ"
-    assert tarih_metni(date(2026, 12, 9)) == "9 ARALIK 2026 ÇARŞAMBA"
+    assert tarih_metni(date(2026, 12, 8)) == "8 ARALIK 2026 SALI"
 
 
 def test_turkce_harf_donusumu():

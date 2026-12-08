@@ -7,20 +7,20 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "araclar"))
 from takvim_olustur import plan_satirlari
 
 
-def test_199_ardisik_gun():
+def test_200_ardisik_gun():
     s = plan_satirlari()
-    assert len(s) == 199
+    assert len(s) == 200
     for i, r in enumerate(s):
         assert r["sayi"] == i + 1
-        assert r["tarih"] == (date(2026, 12, 9) + timedelta(days=i)).isoformat()
+        assert r["tarih"] == (date(2026, 12, 8) + timedelta(days=i)).isoformat()
 
 
 def test_ozel_gunler():
     s = {r["sayi"]: r for r in plan_satirlari()}
-    assert "Bursluluk" in s[32]["konu"] and "Bursluluk" in s[33]["konu"]
-    assert "LGS" in s[187]["konu"]
-    assert "TYT" in s[193]["konu"] and "AYT" in s[194]["konu"]
-    assert "Final" in s[199]["konu"]
+    assert "Bursluluk" in s[33]["konu"] and "Bursluluk" in s[34]["konu"]
+    assert "LGS" in s[188]["konu"]
+    assert "TYT" in s[194]["konu"] and "AYT" in s[195]["konu"]
+    assert "Final" in s[200]["konu"]
 
 
 def test_ic_sayfa_her_parca_bir_kez():
@@ -42,4 +42,4 @@ def test_bulmaca_aciklamasi_soruyu_icerir(monkeypatch):
     monkeypatch.setattr(t, "video_var", lambda no: True)
     s = {r["sayi"]: r for r in t.plan_satirlari()}
     assert "26'dır" in s[37]["aciklama"] and s[37]["durum"] == "hazir"
-    assert "Kapıdan İçeri Adım At" in s[35]["konu"]
+    assert "Kapıdan İçeri Adım At" in s[23]["konu"]

@@ -1,8 +1,8 @@
 """Sayı numarası ve Türkçe tarih metni."""
 from datetime import date
 
-ILK_GUN = date(2026, 12, 9)
-SON_SAYI = 199
+ILK_GUN = date(2026, 12, 8)
+SON_SAYI = 200
 AYLAR = ["OCAK", "ŞUBAT", "MART", "NİSAN", "MAYIS", "HAZİRAN", "TEMMUZ",
          "AĞUSTOS", "EYLÜL", "EKİM", "KASIM", "ARALIK"]
 GUNLER = ["PAZARTESİ", "SALI", "ÇARŞAMBA", "PERŞEMBE", "CUMA", "CUMARTESİ", "PAZAR"]

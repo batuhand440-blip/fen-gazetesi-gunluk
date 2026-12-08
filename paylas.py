@@ -3,7 +3,7 @@
 Kullanım:
   python paylas.py              # bugünün sayısını paylaş
   python paylas.py --deneme     # hiçbir şey paylaşmadan ne olacağını göster
-  python paylas.py --tarih 2026-12-09
+  python paylas.py --tarih 2026-12-08
 
 Ortam değişkenleri (GitHub Secrets / Variables):
   IG_USER_ID, IG_TOKEN           Instagram hesap kimliği ve erişim anahtarı

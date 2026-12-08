@@ -35,14 +35,14 @@ class SahteHttp:
 
 def satirlar():
     return [
-        {"sayi": "1", "tarih": "2026-12-09", "aciklama": "Sayı 1", "durum": "hazir", "medya_id": ""},
+        {"sayi": "1", "tarih": "2026-12-08", "aciklama": "Sayı 1", "durum": "hazir", "medya_id": ""},
         {"sayi": "2", "tarih": "2026-12-10", "aciklama": "Sayı 2", "durum": "paylasildi", "medya_id": "X"},
         {"sayi": "3", "tarih": "2026-12-11", "aciklama": "", "durum": "bekliyor", "medya_id": ""},
     ]
 
 
 def test_bugunun_satiri():
-    assert paylas.bugunun_satiri(satirlar(), date(2026, 12, 9))["sayi"] == "1"
+    assert paylas.bugunun_satiri(satirlar(), date(2026, 12, 8))["sayi"] == "1"
     assert paylas.bugunun_satiri(satirlar(), date(2027, 1, 1)) is None
 
 
@@ -98,19 +98,19 @@ def test_main_hazir_degil_hata(tmp_path):
 def test_main_deneme_post_yapmaz(tmp_path):
     yol = tmp_path / "t.csv"; _csv_yaz(yol, satirlar())
     h = SahteHttp()
-    assert paylas.main(["--deneme", "--tarih", "2026-12-09", "--takvim", str(yol)], http=h, ortam=ORTAM) == 0
+    assert paylas.main(["--deneme", "--tarih", "2026-12-08", "--takvim", str(yol)], http=h, ortam=ORTAM) == 0
     assert h.postlar == []
 
 
 def test_main_basarida_csv_guncellenir(tmp_path):
     yol = tmp_path / "t.csv"; _csv_yaz(yol, satirlar())
-    assert paylas.main(["--tarih", "2026-12-09", "--takvim", str(yol)], http=SahteHttp(), ortam=ORTAM,
+    assert paylas.main(["--tarih", "2026-12-08", "--takvim", str(yol)], http=SahteHttp(), ortam=ORTAM,
                        bekle=lambda s: None) == 0
     r = list(csv.DictReader(open(yol, encoding="utf-8-sig")))[0]
     assert r["durum"] == "paylasildi" and r["medya_id"] == "M99"
 
 
 def test_anahtar_uyarisi():
-    assert paylas.anahtar_uyarisi("2026-12-15", date(2026, 12, 9))
-    assert paylas.anahtar_uyarisi("2027-02-01", date(2026, 12, 9)) is None
-    assert paylas.anahtar_uyarisi("", date(2026, 12, 9)) is None
+    assert paylas.anahtar_uyarisi("2026-12-15", date(2026, 12, 8))
+    assert paylas.anahtar_uyarisi("2027-02-01", date(2026, 12, 8)) is None
+    assert paylas.anahtar_uyarisi("", date(2026, 12, 8)) is None

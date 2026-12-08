@@ -18,7 +18,7 @@ KAYNAK = KOK.parent / "fen-bilimleri-gazetesi-38-hafta-videolar"
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--bas", type=int, default=1)
-    ap.add_argument("--son", type=int, default=199)
+    ap.add_argument("--son", type=int, default=200)
     a = ap.parse_args(argv)
     with (KOK / "takvim.csv").open(encoding="utf-8-sig") as f:
         rows = list(csv.DictReader(f))

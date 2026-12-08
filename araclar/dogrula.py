@@ -1,6 +1,6 @@
 """medya/ altındaki videoları Instagram Reels ölçütlerine göre denetler.
 
-Kullanım: python araclar/dogrula.py [--bas 1] [--son 199]
+Kullanım: python araclar/dogrula.py [--bas 1] [--son 200]
 Çıkış kodu: sorun varsa 1.
 """
 import argparse
@@ -36,7 +36,7 @@ def denetle(yol: Path) -> list[str]:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--bas", type=int, default=1)
-    ap.add_argument("--son", type=int, default=199)
+    ap.add_argument("--son", type=int, default=200)
     ap.add_argument("--eksik-say", action="store_true", help="olmayan dosyaları da sorun say")
     a = ap.parse_args(argv)
     hatali, tamam, yok = 0, 0, 0

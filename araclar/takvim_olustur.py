@@ -1,4 +1,4 @@
-"""199 günlük yayın takvimini (takvim.csv) üretir. Tek gerçek kaynak budur.
+"""200 günlük yayın takvimini (takvim.csv) üretir. Tek gerçek kaynak budur.
 
 Kullanım: python araclar/takvim_olustur.py
 Not: Var olan takvim.csv'deki `durum`, `medya_id` ve elle yazılmış `aciklama` korunur.
