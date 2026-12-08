@@ -1,0 +1,31 @@
+{
+ "bolum": "DENEY HABERİ",
+ "baslik": [
+  "Fen, Deneyle",
+  "Anlaşılır"
+ ],
+ "spot": "Fizik, Kimya ve Biyoloji derslerinde deney mantığıyla ilerleyen anlatım.",
+ "liste": {
+  "baslik": "DENEY MANTIĞI",
+  "maddeler": [
+   "Gözlem",
+   "Soru",
+   "Deney",
+   "Sonuç"
+  ]
+ },
+ "bolumler": [
+  [
+   "YAKLAŞIMIMIZ",
+   "Formülü ezberlemek yerine nedenini anlamak: olay önce gözlenir, sonra yorumlanır, en sonda soruya dönüşür."
+  ],
+  [
+   "EVDE DENE",
+   "Bir tarağı saçında sürt, küçük kâğıt parçalarına yaklaştır. Parçalar neden tarağa yapışıyor? Cevap: statik elektrik."
+  ],
+  [
+   "SINIFLAR",
+   "Ortaokul Fen Bilimleri 5–8. sınıflar için, Fizik-Kimya-Biyoloji ise lise düzeyi için ayrı programlarla veriliyor."
+  ]
+ ]
+}

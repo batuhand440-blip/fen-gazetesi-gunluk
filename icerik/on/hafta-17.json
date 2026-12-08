@@ -1,0 +1,30 @@
+{
+ "bolum": "KURUM HABERİ",
+ "baslik": [
+  "Etüt Saati:",
+  "Sessiz Güç"
+ ],
+ "spot": "Dersin kalıcı olması, dersten sonra yapılan çalışmaya bağlıdır.",
+ "liste": {
+  "baslik": "ETÜTTE ÜÇ İŞ",
+  "maddeler": [
+   "Yapamadığın soruyu sor",
+   "Günün konusunu tekrar et",
+   "Yarının planını yaz"
+  ]
+ },
+ "bolumler": [
+  [
+   "ETÜT NEDİR?",
+   "Öğrencinin dersten sonra, öğretmen desteğiyle kendi eksiği üzerinde çalıştığı zamandır."
+  ],
+  [
+   "NE YAPILIR?",
+   "Yapılamayan sorular sorulur, konu tekrarı yapılır, ödevler tamamlanır."
+  ],
+  [
+   "NEDEN ÖNEMLİ?",
+   "Soru sormaya çekinen öğrenci, etütte rahatça sorar."
+  ]
+ ]
+}

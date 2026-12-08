@@ -1,0 +1,31 @@
+{
+ "bolum": "DÖNEM HABERİ",
+ "baslik": [
+  "İkinci Yarı",
+  "Başladı"
+ ],
+ "spot": "Yeni dönem, yeni plan: hedefler gözden geçirildi, sıra uygulamada.",
+ "liste": {
+  "baslik": "İKİNCİ DÖNEM",
+  "maddeler": [
+   "Hedefi güncelle",
+   "Eksik listeni çıkar",
+   "Haftalık planı yenile",
+   "Deneme temposunu artır"
+  ]
+ },
+ "bolumler": [
+  [
+   "HEDEF",
+   "Birinci dönemin sonuçlarına bakılarak her öğrenciyle hedef yeniden konuşulur."
+  ],
+  [
+   "TEMPO",
+   "İkinci dönemde deneme sıklığı ve tekrar çalışmaları artar."
+  ],
+  [
+   "DEVAM",
+   "Düzenli gelmek, ikinci dönemin en basit ve en etkili kuralıdır."
+  ]
+ ]
+}

@@ -96,10 +96,10 @@ def cubuk_grafik(g, gen):
     for i, (ad, v) in enumerate(g["veri"]):
         y = 62 + i * satir
         d.text((0, y), ad, font=fl, fill=MUREKKEP)
-        bx0, bx1 = 254, gen - 40
+        bx0, bx1 = 254, gen - 56
         d.rectangle([bx0, y + 6, bx1, y + 28], fill=(236, 233, 226))
         d.rectangle([bx0, y + 6, bx0 + (bx1 - bx0) * v / en_cok, y + 28], fill=RENKLER[i % len(RENKLER)])
-        d.text((gen - 26, y), str(v), font=fs, fill=MUREKKEP)
+        d.text((gen - 40, y), str(v), font=fs, fill=MUREKKEP)
     d.text((0, yuk - 44), g["alt"], font=f("FRABK.TTF", 27), fill=(60, 60, 60))
     return im
 
@@ -139,13 +139,30 @@ def sahne_on(no, ic):
     y += 14
     s.cizgi(y, renk=CIZGI, x0=X0, x1=X1, kalin=2)
     y += 16
-    y = s.paragraf(ic["spot"], f("GeorgiaPro-SemiBold.ttf", 36), (60, 60, 60), X0, y, X1 - X0, 48, orta=True)
-    y += 10
-    s.cizgi(y, renk=CIZGI, x0=X0, x1=X1, kalin=1)
+    if ic.get("spot"):
+        y = s.paragraf(ic["spot"], f("GeorgiaPro-SemiBold.ttf", 36), (60, 60, 60), X0, y, X1 - X0, 48, orta=True)
+        y += 10
+        s.cizgi(y, renk=CIZGI, x0=X0, x1=X1, kalin=1)
     y += 34
+    if not (ic.get("grafik") or ic.get("liste") or ic.get("rakam")):
+        from govde import govde_gorsel
+        stil = dict(metin=("GeorgiaPro-Regular.ttf", 44), kalin="GeorgiaPro-CondBlack.ttf",
+                    sayi="GeorgiaPro-CondBlack.ttf", yazi=MUREKKEP, ikinci=GRI, vurgu=KIRMIZI,
+                    hucre=(240, 236, 226), kart=None, ilk_harf=True)
+        s.ekle(govde_gorsel(ic, X1 - X0, stil), X0, y, 0.6)
+        return s
     # iki sütun: solda grafik, sağda bölümler, arada dikey çizgi
     sol_gen = 400
-    s.ekle(cubuk_grafik(ic["grafik"], sol_gen) if ic.get("grafik") else liste_kutusu(ic["liste"], sol_gen), X0, y, 0.6)
+    if ic.get("grafik"):
+        sol = cubuk_grafik(ic["grafik"], sol_gen)
+    elif ic.get("rakam"):
+        from govde import rakam_kutusu
+        sol = rakam_kutusu(ic["rakam"], sol_gen, dict(metin=("GeorgiaPro-Italic.ttf", 30), kalin="FRADM.TTF",
+                                                   sayi="GeorgiaPro-CondBlack.ttf", yazi=MUREKKEP, ikinci=GRI,
+                                                   vurgu=KIRMIZI, hucre=(240, 236, 226)))
+    else:
+        sol = liste_kutusu(ic["liste"], sol_gen)
+    s.ekle(sol, X0, y, 0.6)
     ara_x = X0 + sol_gen + 26
     s.ekle(Image.new("RGBA", (1, 1660 - y), CIZGI + (255,)), ara_x, y, 0.1)
     sx = ara_x + 26
@@ -174,7 +191,7 @@ def kapak(no, ic, cikti):
     y += 30
     d.line([W / 2 - 160, y, W / 2 + 160, y], fill=KIRMIZI, width=5)
     y += 40
-    for s in sar_metin(ic["spot"], f("GeorgiaPro-Italic.ttf", 44), X1 - X0 - 80):
+    for s in sar_metin(ic.get("spot") or "", f("GeorgiaPro-Italic.ttf", 44), X1 - X0 - 80) if ic.get("spot") else []:
         fi = f("GeorgiaPro-Italic.ttf", 44)
         d.text(((W - d.textlength(s, font=fi)) / 2, y), s, font=fi, fill=GRI)
         y += 58
@@ -220,11 +237,10 @@ def sahne_arka(no, arka):
     y = 318
     s.metin("— SON SAYFA —", f("FRADM.TTF", 30), KIRMIZI, "orta", y, aralik=4)
     y += 60
-    gen = (X1 - X0 - 2 * 26) // 3
-    for i, (ad, gun, renk) in enumerate(SINAVLAR):
-        kalan = (gun - t).days
-        if kalan >= 0:
-            s.ekle(sayac_kutusu(ad, kalan, renk, gen), X0 + i * (gen + 26), y, 0.3)
+    aktif = [(ad, gun, renk) for ad, gun, renk in SINAVLAR if (gun - t).days > 0]
+    gen = (X1 - X0 - (len(aktif) - 1) * 26) // len(aktif)
+    for i, (ad, gun, renk) in enumerate(aktif):
+        s.ekle(sayac_kutusu(ad, (gun - t).days, renk, gen), X0 + i * (gen + 26), y, 0.3)
     y += 150 + 34
     kutular = [("GÜNÜN SORUSU", [arka["soru"]], KIRMIZI)]
     if arka.get("dunun_cevabi"):

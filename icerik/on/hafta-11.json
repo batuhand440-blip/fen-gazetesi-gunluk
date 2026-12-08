@@ -1,0 +1,31 @@
+{
+ "bolum": "VELİ HABERİ",
+ "baslik": [
+  "Veliler Bu Hafta",
+  "Masada"
+ ],
+ "spot": "Aileye öneriler bölümü yayında: dört başlıkta çocuğa destek rehberi.",
+ "liste": {
+  "baslik": "AİLEYE ÖNERİLER",
+  "maddeler": [
+   "Günlük düzen",
+   "İletişim ve sevgi",
+   "Başarı ve beklenti",
+   "Sosyal gelişim"
+  ]
+ },
+ "bolumler": [
+  [
+   "NELER ÖNERİLİYOR?",
+   "Günlük düzen, iletişim ve sevgi, başarı ve beklenti, sosyal gelişim: dört başlıkta aileler için kısa öneriler."
+  ],
+  [
+   "İLETİŞİM",
+   "Kurumumuz öğrenci durumu hakkında veliyle düzenli iletişim kurar, hızlı geri bildirim verir."
+  ],
+  [
+   "GÖRÜŞME",
+   "Aklınıza takılanlar için telefon, WhatsApp ya da yüz yüze görüşme seçenekleri açık."
+  ]
+ ]
+}

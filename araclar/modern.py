@@ -9,6 +9,7 @@ from PIL import Image, ImageDraw
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from tasarim_secenek import KOK, SINAVLAR, H, W, f, orta  # noqa: E402
 from sablon import sar_metin  # noqa: E402
+from govde import govde_gorsel, rakam_kutusu  # noqa: E402
 from tarih import SON_SAYI, sayi_tarihi, tarih_metni  # noqa: E402
 
 LACI = (15, 23, 42)       # koyu yazı
@@ -84,7 +85,15 @@ def on_sayfa(no, ic):
                 ilk = False
             d.text((64, y), s, font=fb, fill=LACI)
             y += 108
-    y = yaz(d, 64, y + 14, ic["spot"], f(NORMAL_F, 36), ARDUVAZ, W - 128, 48) + 34
+    if ic.get("spot"):
+        y = yaz(d, 64, y + 14, ic["spot"], f(NORMAL_F, 36), ARDUVAZ, W - 128, 48)
+    y += 34
+    if not (ic.get("grafik") or ic.get("liste") or ic.get("rakam")):
+        stil = dict(metin=(NORMAL_F, 41), kalin=SIYAH_F, sayi=SIYAH_F, yazi=LACI, ikinci=ARDUVAZ,
+                    vurgu=INDIGO, hucre=KART, kart=KART, ilk_harf=False)
+        g = govde_gorsel(ic, W - 128, stil)
+        im.paste(g, (64, y), g)
+        return im
     if ic.get("grafik"):
         g = ic["grafik"]
         kart_yuk = 420
@@ -98,6 +107,12 @@ def on_sayfa(no, ic):
             yy = ly + sat * 58
             d.rounded_rectangle([x, yy + 8, x + 26, yy + 34], 8, fill=RENK[i % len(RENK)])
             d.text((x + 38, yy), f"{ad.split('/')[0]}  {v}", font=f(YARI_F, 28), fill=LACI)
+    elif ic.get("rakam"):
+        st = dict(metin=(NORMAL_F, 30), kalin=KALIN_F, sayi=SIYAH_F, yazi=LACI, ikinci=ARDUVAZ,
+                  vurgu=INDIGO, hucre=KART, kart=KART)
+        rk = rakam_kutusu(ic["rakam"], W - 128, st, yatay=True)
+        im.paste(rk, (64, y), rk)
+        kart_yuk = rk.height
     else:  # numaralı liste: iki sütunda renkli rozetler
         l = ic["liste"]
         m = l["maddeler"]
@@ -128,22 +143,27 @@ def arka_sayfa(no, a):
     kunye(d, no)
     cip(d, 64, 300, "SON SAYFA", RENK[0])
     y = 384
-    gen = (W - 128 - 40) // 3
-    for i, (ad, gun) in enumerate(SINAVLAR):
+    aktif = [(ad, gun) for ad, gun in SINAVLAR if (gun - sayi_tarihi(no)).days > 0]
+    kayma = 3 - len(aktif)
+    gen = (W - 128 - 20 * (len(aktif) - 1)) // len(aktif)
+    for i, (ad, gun) in enumerate(aktif):
+        i_r = i + kayma
         x = 64 + i * (gen + 20)
         kalan = (gun - sayi_tarihi(no)).days
         d.rounded_rectangle([x, y, x + gen, y + 300], 36, fill=KART)
         cx, cy, r = x + gen / 2, y + 140, 100
         d.arc([cx - r, cy - r, cx + r, cy + r], 0, 360, fill=(226, 232, 240), width=18)
         oran = max(0.04, 1 - kalan / 200)
-        d.arc([cx - r, cy - r, cx + r, cy + r], -90, -90 + 360 * oran, fill=RENK[[1, 0, 4][i]], width=18)
+        d.arc([cx - r, cy - r, cx + r, cy + r], -90, -90 + 360 * oran, fill=RENK[[1, 0, 4][i_r]], width=18)
         orta(d, cy - 50, str(kalan), f(SIYAH_F, 66), LACI, x, x + gen)
         orta(d, cy + 22, "gün", f(YARI_F, 24), ARDUVAZ, x, x + gen)
-        orta(d, y + 252, ad, f(KALIN_F, 28), RENK[[1, 0, 4][i]], x, x + gen)
+        orta(d, y + 252, ad, f(KALIN_F, 28), RENK[[1, 0, 4][i_r]], x, x + gen)
     y += 336
-    for i, (bas, metin) in enumerate([("Günün sorusu", a["soru"]), ("Dünkü cevap", a["dunun_cevabi"]),
-                                      ("Bu hafta deneme", a["deneme"][0]), ("Kadromuzdan", a["kadro"])]):
-        renk = RENK[[1, 2, 4, 6][i]]
+    kartlar = [("Günün sorusu", a["soru"], RENK[1]), ("Dünkü cevap", a["dunun_cevabi"], RENK[2])]
+    if a.get("deneme"):
+        kartlar.append(("Bu hafta deneme", a["deneme"][0], RENK[4]))
+    kartlar.append(("Kadromuzdan", a["kadro"], RENK[6]))
+    for i, (bas, metin, renk) in enumerate(kartlar):
         satirlar = sar_metin(metin, f(NORMAL_F, 31), W - 128 - 140)
         yuk = 64 + 42 * len(satirlar) + 28
         d.rounded_rectangle([64, y, W - 64, y + yuk], 30, fill=KART)

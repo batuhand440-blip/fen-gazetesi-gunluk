@@ -1,0 +1,31 @@
+{
+ "bolum": "YKS DOSYASI",
+ "baslik": [
+  "TYT'nin Dört Kapısı",
+  "Aralandı"
+ ],
+ "spot": "Türkçe, Matematik, Fen ve Sosyal: Temel Yeterlilik Testi'ne bir bakış.",
+ "liste": {
+  "baslik": "TYT'NİN DÖRT KAPISI",
+  "maddeler": [
+   "Türkçe",
+   "Matematik-Geometri",
+   "Fen: Fizik, Kimya, Biyoloji",
+   "Sosyal: Tarih, Coğrafya, Felsefe, Din"
+  ]
+ },
+ "bolumler": [
+  [
+   "TYT'DE NE VAR?",
+   "Türkçe, Matematik-Geometri, Fen (Fizik, Kimya, Biyoloji) ve Sosyal Bilimler (Tarih, Coğrafya, Felsefe, Din Kültürü) testleri."
+  ],
+  [
+   "AYT'DE NE VAR?",
+   "Sayısal, Eşit Ağırlık ve Sözel alanlara göre ayrışan, alan derslerini ölçen testler."
+  ],
+  [
+   "PROGRAMIMIZ",
+   "TYT ve AYT için konu konu ilerleyen, deneme sınavlarıyla desteklenen çalışma düzeni."
+  ]
+ ]
+}

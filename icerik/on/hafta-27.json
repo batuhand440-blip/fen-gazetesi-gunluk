@@ -1,0 +1,31 @@
+{
+ "bolum": "YORUMLAR",
+ "baslik": [
+  "Söz Öğrencide,",
+  "Söz Velide"
+ ],
+ "spot": "Sitemizdeki öğrenci ve veli yorumlarından öne çıkanlar.",
+ "liste": {
+  "baslik": "YORUMLARDA ÖNE ÇIKANLAR",
+  "maddeler": [
+   "İlgili öğretmenler",
+   "Disiplinli ortam",
+   "Koçluk sistemi",
+   "Hızlı veli geri bildirimi"
+  ]
+ },
+ "bolumler": [
+  [
+   "ÖĞRETMENLER",
+   "Yorumlarda en çok öğretmenlerin ilgisi, tecrübesi ve takıldıkları konularda verdikleri destek anılıyor."
+  ],
+  [
+   "DÜZEN",
+   "Öğrenciler kurumun disiplin ve çalışma düzeni kazandırdığını belirtiyor."
+  ],
+  [
+   "VELİLER",
+   "Veliler hızlı geri bildirim aldıklarını, koçluk sistemini olumlu bulduklarını yazıyor."
+  ]
+ ]
+}

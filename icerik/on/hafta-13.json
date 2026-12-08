@@ -1,0 +1,31 @@
+{
+ "bolum": "DERS DOSYASI",
+ "baslik": [
+  "Problem Çözmenin",
+  "Dört Adımı"
+ ],
+ "spot": "Matematikte hız, önce doğru anlamaktan gelir.",
+ "liste": {
+  "baslik": "DÖRT ADIM",
+  "maddeler": [
+   "Problemi anla",
+   "Plan yap",
+   "Planı uygula",
+   "Sonucu kontrol et"
+  ]
+ },
+ "bolumler": [
+  [
+   "ÖNCE ANLA",
+   "Soruyu iki kez oku; ne verilmiş, ne isteniyor, kendi cümlenle söyle."
+  ],
+  [
+   "SONRA PLANLA",
+   "Denklem mi, şekil mi, tablo mu? Yolu seçmeden işleme başlama."
+  ],
+  [
+   "EN SON KONTROL",
+   "Bulduğun sonucu soruya geri koy; mantıklı mı diye bak."
+  ]
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "bolum": "REHBERLİK",
+ "baslik": [
+  "Çalışma Masasında",
+  "Beş Kural"
+ ],
+ "spot": "Verimli ders çalışma teknikleri sunumu rehberlik bölümümüzde yayında.",
+ "liste": {
+  "baslik": "BEŞ KURAL",
+  "maddeler": [
+   "Programla",
+   "Süreyi belirle",
+   "Ortamı düzenle",
+   "Motive ol",
+   "Hedef koy"
+  ]
+ },
+ "bolumler": [
+  [
+   "SUNUM NE ANLATIYOR?",
+   "7 slayt; programlama, çalışma süresi, çalışma ortamı, motivasyon ve hedef belirleme başlıklarını içeriyor."
+  ],
+  [
+   "ÇEVRİM İÇİ TEST",
+   "Verimli Ders Çalışma Kontrol Çizelgesi 46 maddeden oluşuyor ve yaklaşık 8 dakikada dolduruluyor."
+  ],
+  [
+   "NEREDE?",
+   "Tüm sunum ve testler web sitemizdeki Rehberlik sayfasında, herkese açık."
+  ]
+ ]
+}

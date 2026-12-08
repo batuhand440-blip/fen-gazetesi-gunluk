@@ -1,0 +1,31 @@
+{
+ "bolum": "DERS DOSYASI",
+ "baslik": [
+  "Geçmişi Bilen,",
+  "Geleceği Okur"
+ ],
+ "spot": "Tarih, Coğrafya, Felsefe ve Din Kültürü: sosyal bilimler testinin dört dersi.",
+ "liste": {
+  "baslik": "SOSYAL BİLİMLER",
+  "maddeler": [
+   "Tarih",
+   "Coğrafya",
+   "Felsefe",
+   "Din Kültürü"
+  ]
+ },
+ "bolumler": [
+  [
+   "TARİH",
+   "Olayları tek tek ezberleme; neden ve sonuç zinciriyle öğren."
+  ],
+  [
+   "COĞRAFYA",
+   "Harita, grafik ve tablo okumak bu dersin yarısıdır."
+  ],
+  [
+   "FELSEFE",
+   "Metni dikkatle oku; cevap çoğu zaman paragrafın içindedir."
+  ]
+ ]
+}

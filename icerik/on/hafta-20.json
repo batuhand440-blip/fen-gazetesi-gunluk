@@ -1,0 +1,31 @@
+{
+ "bolum": "TATİL REHBERİ",
+ "baslik": [
+  "Tatilde Dinlen,",
+  "Ama Kopma"
+ ],
+ "spot": "İki haftalık ara, hem nefes almak hem eksik kapatmak için fırsat.",
+ "liste": {
+  "baslik": "TATİL PLANI",
+  "maddeler": [
+   "Sabah: 2 saat çalışma",
+   "Öğleden sonra: serbest zaman",
+   "Akşam: 20 sayfa kitap",
+   "Gece: düzenli uyku"
+  ]
+ },
+ "bolumler": [
+  [
+   "DİNLEN",
+   "Uyku düzenini koru, arkadaşlarınla vakit geçir, hareket et."
+  ],
+  [
+   "EKSİK KAPAT",
+   "Birinci dönemde zorlandığın iki konuyu seç; yalnızca onlara çalış."
+  ],
+  [
+   "OKU",
+   "Tatil, yarım kalan kitabı bitirmenin en iyi zamanıdır."
+  ]
+ ]
+}

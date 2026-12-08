@@ -1,0 +1,27 @@
+{
+ "bolum": "DERS DOSYASI",
+ "baslik": [
+  "Okuyan Öğrenci",
+  "Bir Adım Önde"
+ ],
+ "spot": "Paragraf, dil bilgisi ve kitap: Türkçe her dersin anahtarıdır.",
+ "rakam": {
+  "sayi": "20",
+  "alt": "SAYFA · HER GÜN",
+  "not": "Günde yirmi sayfa, bir yılda yirmiden fazla kitap demektir."
+ },
+ "bolumler": [
+  [
+   "PARAGRAF",
+   "Her gün kısa bir metin oku, ana düşünceyi tek cümleyle yaz."
+  ],
+  [
+   "DİL BİLGİSİ",
+   "Kuralı ezberleme; örnek cümle üzerinde gör, kendi örneğini kur."
+  ],
+  [
+   "KİTAP",
+   "Günde yirmi sayfa okuyan öğrenci, soru metinlerinden yorulmaz."
+  ]
+ ]
+}

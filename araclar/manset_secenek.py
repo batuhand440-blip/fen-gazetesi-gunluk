@@ -8,6 +8,7 @@ from PIL import Image, ImageDraw
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from tasarim_secenek import KOK, SINAVLAR, H, W, f, orta, paragraf  # noqa: E402
 from sablon import sar_metin  # noqa: E402
+from govde import govde_gorsel, rakam_kutusu, tr_buyuk  # noqa: E402
 from tarih import SON_SAYI, sayi_tarihi, tarih_metni  # noqa: E402
 
 BEYAZ, SIYAH, GRI = (255, 255, 255), (17, 17, 17), (90, 90, 90)
@@ -73,15 +74,23 @@ def on_sayfa(no, ic, t):
     y = 420
     fb = f("FRAHV.TTF", 108)
     for b in ic["baslik"]:
-        for s in sar_metin(b.upper(), fb, W - 128):
+        for s in sar_metin(tr_buyuk(b), fb, W - 128):
             d.text((64, y), s, font=fb, fill=SIYAH)
             y += 118
     y += 10
     spot_renk = t["ana"] if t["ana"] != SIYAH else t["koyu"]
-    y = paragraf(d, 64, y, ic["spot"], f("FRADM.TTF", 38), spot_renk, W - 128, 48) + 24
+    if ic.get("spot"):
+        y = paragraf(d, 64, y, ic["spot"], f("FRADM.TTF", 38), spot_renk, W - 128, 48)
+    y += 24
     d.line([64, y, W - 64, y], fill=SIYAH, width=3)
     y += 30
     gx0, gx1 = 64, 500
+    if not (ic.get("grafik") or ic.get("liste") or ic.get("rakam")):
+        stil = dict(metin=("georgia.ttf", 44), kalin="FRAHV.TTF", sayi="FRAHV.TTF", yazi=SIYAH, ikinci=GRI,
+                    vurgu=spot_renk, hucre=(245, 245, 245), kart=None, ilk_harf=True)
+        g = govde_gorsel(ic, W - 128, stil)
+        im.paste(g, (64, y), g)
+        return im
     if ic.get("grafik"):
         g = ic["grafik"]
         d.rectangle([gx0, y, gx1, y + 70 + 60 * len(g["veri"]) + 50], fill=(245, 245, 245))
@@ -96,6 +105,12 @@ def on_sayfa(no, ic, t):
             d.text((gx1 - 40, yy), str(v), font=f("FRAHV.TTF", 28), fill=SIYAH)
             yy += 60
         d.text((gx0 + 20, yy + 2), g["alt"], font=f("FRABK.TTF", 26), fill=GRI)
+    elif ic.get("rakam"):
+        st = dict(metin=("georgia.ttf", 30), kalin="FRAHV.TTF", sayi="FRAHV.TTF", yazi=SIYAH, ikinci=GRI,
+                  vurgu=spot_renk, hucre=(245, 245, 245), kutu_zemin=(245, 245, 245))
+        rk = rakam_kutusu(ic["rakam"], gx1 - gx0, st)
+        d.rectangle([gx0, y, gx1, y + 8], fill=spot_renk)
+        im.paste(rk, (gx0, y + 8), rk)
     else:
         l = ic["liste"]
         fm = f("FRADM.TTF", 30)
@@ -128,14 +143,17 @@ def arka_sayfa(no, a, t):
     vurgu = t["ana"] if t["ana"] != SIYAH else t["koyu"]
     orta(d, 340, "SON SAYFA", f("FRAHV.TTF", 44), vurgu)
     y = 414
-    gen = (W - 128 - 40) // 3
+    aktif = [(ad, gun) for ad, gun in SINAVLAR if (gun - sayi_tarihi(no)).days > 0]
+    gen = (W - 128 - 20 * (len(aktif) - 1)) // len(aktif)
     renkler = [vurgu, CANLI[1] if vurgu != CANLI[1] else CANLI[0], CANLI[2] if vurgu != CANLI[2] else CANLI[3]]
     if t["kunye"] == "sol" and t["vurgu"][0] == 255 and t["ana"] != SIYAH:
         renkler = [CANLI[0], t["ana"], CANLI[2]] if t["ana"][2] > t["ana"][0] else [t["ana"], CANLI[1], CANLI[2]]
-    for i, (ad, gun) in enumerate(SINAVLAR):
+    if len(aktif) < 3:
+        renkler = renkler[3 - len(aktif):]
+    for i, (ad, gun) in enumerate(aktif):
         x = 64 + i * (gen + 20)
         kalan = str((gun - sayi_tarihi(no)).days)
-        if t["sayac"] == "daire":
+        if t["sayac"] == "daire" or False:
             d.ellipse([x + gen / 2 - 108, y, x + gen / 2 + 108, y + 216], fill=renkler[i])
             orta(d, y + 32, ad, f("FRAHV.TTF", 24), BEYAZ, x, x + gen)
             orta(d, y + 64, kalan, f("FRAHV.TTF", 88), BEYAZ, x, x + gen)
@@ -147,9 +165,11 @@ def arka_sayfa(no, a, t):
             orta(d, y + 62, kalan, f("FRAHV.TTF", 96), BEYAZ, x, x + gen)
             orta(d, y + 172, "GÜN KALDI", f("FRAHV.TTF", 24), BEYAZ, x, x + gen)
     y += 256
-    bloklar = [("GÜNÜN SORUSU", a["soru"]), ("DÜNKÜ CEVAP", a["dunun_cevabi"]),
-               ("BU HAFTA DENEME", a["deneme"][0]), ("KADROMUZDAN", a["kadro"])]
-    for (bas, metin), renk in zip(bloklar, [vurgu, CANLI[1], CANLI[2], CANLI[4]]):
+    bloklar = [("GÜNÜN SORUSU", a["soru"], vurgu), ("DÜNKÜ CEVAP", a["dunun_cevabi"], CANLI[1])]
+    if a.get("deneme"):
+        bloklar.append(("BU HAFTA DENEME", a["deneme"][0], CANLI[2]))
+    bloklar.append(("KADROMUZDAN", a["kadro"], CANLI[4]))
+    for bas, metin, renk in bloklar:
         d.rectangle([64, y, 76, y + 44], fill=renk)
         d.text((92, y), bas, font=f("FRAHV.TTF", 34), fill=renk)
         y = paragraf(d, 64, y + 56, metin, f("georgia.ttf", 33), SIYAH, W - 128, 44) + 30

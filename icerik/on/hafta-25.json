@@ -1,0 +1,31 @@
+{
+ "bolum": "SINAV TAKVİMİ",
+ "baslik": [
+  "Takvim Asıldı,",
+  "Planlar Hazır"
+ ],
+ "spot": "2026–2027 eğitim yılı deneme sınavı takvimi sitemizde yayında.",
+ "liste": {
+  "baslik": "DENEME TÜRLERİ",
+  "maddeler": [
+   "TYT",
+   "AYT",
+   "LGS",
+   "Ara sınıf"
+  ]
+ },
+ "bolumler": [
+  [
+   "HANGİ SINAVLAR?",
+   "TYT, AYT, LGS ve ara sınıf deneme sınavları aylık tablolar hâlinde sitede yer alıyor."
+  ],
+  [
+   "GÜNCEL KALIN",
+   "Tarihler güncel sınav planına göre hazırlanıyor; değişiklik olursa kurumdan duyurulur."
+  ],
+  [
+   "YAYINEVLERİ",
+   "Hangi denemelerin hangi yayınevinden çözüleceği “Deneme Yayınevleri” sayfasında."
+  ]
+ ]
+}

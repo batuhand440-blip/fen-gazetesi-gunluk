@@ -1,0 +1,30 @@
+{
+ "bolum": "YKS DOSYASI",
+ "baslik": [
+  "AYT'de Üç Yol,",
+  "Bir Karar"
+ ],
+ "spot": "Sayısal, Eşit Ağırlık, Sözel: alanını bilen öğrenci neye çalışacağını da bilir.",
+ "liste": {
+  "baslik": "AYT ALANLARI",
+  "maddeler": [
+   "Sayısal: Matematik, Fizik, Kimya, Biyoloji",
+   "Eşit Ağırlık: Matematik, Edebiyat, Tarih-1, Coğrafya-1",
+   "Sözel: Edebiyat ve Sosyal Bilimler"
+  ]
+ },
+ "bolumler": [
+  [
+   "SAYISAL",
+   "Matematik, Fizik, Kimya ve Biyoloji testleri bu alanın temelini oluşturur."
+  ],
+  [
+   "EŞİT AĞIRLIK",
+   "Matematiğin yanında Türk Dili ve Edebiyatı, Tarih-1 ve Coğrafya-1 öne çıkar."
+  ],
+  [
+   "SÖZEL",
+   "Edebiyat ve Sosyal Bilimler testleri belirleyicidir; okuma ve yorum gücü ister."
+  ]
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "bolum": "DİL HABERİ",
+ "baslik": [
+  "A1'den C1'e",
+  "Merdiven Kuruldu"
+ ],
+ "spot": "İngilizce hazırlık programı, seviye bazlı ilerliyor.",
+ "liste": {
+  "baslik": "SEVİYE MERDİVENİ",
+  "maddeler": [
+   "A1 · Başlangıç",
+   "A2 · Temel",
+   "B1 · Orta",
+   "B2 · Orta üstü",
+   "C1 · İleri"
+  ]
+ },
+ "bolumler": [
+  [
+   "PROGRAM NASIL?",
+   "Seviye bazlı program: A1'den C1'e kadar adım adım; dilbilgisi, kelime ve dört beceri bir arada."
+  ],
+  [
+   "DÖRT BECERİ",
+   "Dinleme, konuşma, okuma ve yazma: dilin her yönü düzenli olarak çalışılıyor."
+  ],
+  [
+   "KİMLER İÇİN?",
+   "Ortaokuldan mezun grubuna, İngilizceyi hem sınav hem de hayat için öğrenmek isteyen herkes."
+  ]
+ ]
+}

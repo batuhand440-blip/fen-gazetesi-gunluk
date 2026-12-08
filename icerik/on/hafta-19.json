@@ -1,0 +1,27 @@
+{
+ "bolum": "DÖNEM BİLANÇOSU",
+ "baslik": [
+  "Dönemin Yarısı",
+  "Geride Kaldı"
+ ],
+ "spot": "Karne gününde yarı yolda kısa bir değerlendirme.",
+ "rakam": {
+  "sayi": "½",
+  "alt": "DÖNEMİN YARISI GERİDE",
+  "not": "Hedefe giden yolun ilk yarısı tamamlandı. Şimdi plan zamanı."
+ },
+ "bolumler": [
+  [
+   "NELER YAPILDI?",
+   "Deneme sınavları, konu tekrarları, rehberlik çalışmaları ve veli bilgilendirmeleri düzenli olarak sürdürüldü."
+  ],
+  [
+   "NELER SIRADA?",
+   "İkinci yarıda daha yoğun deneme programı, alan ve ders bazlı tekrarlar ve hedef belirleme çalışmaları var."
+  ],
+  [
+   "KARNE VE ANALİZ",
+   "Karne sonrası öğrencilerimizle hedef gözden geçirilir; eksik konular için birlikte yeni plan yapılır."
+  ]
+ ]
+}

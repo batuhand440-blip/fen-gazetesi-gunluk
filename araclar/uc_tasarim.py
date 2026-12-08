@@ -51,6 +51,24 @@ def _durgun_video(on_png: Path, arka_png: Path, cikti: Path, muzik: Path) -> Non
         check=True)
 
 
+def tasma_kontrol(im, ad: str, y0: int = 1700, y1: int = 1722) -> None:
+    """Alt bandın hemen üstü boş olmalı; yazı taşarsa üretimi durdur."""
+    rgb = im.convert("RGB")
+    zemin = rgb.getpixel((5, 1712))
+    for y in range(y0, y1, 3):
+        for x in range(40, 1040, 4):
+            if rgb.getpixel((x, y)) != zemin:
+                raise ValueError(f"{ad}: içerik alt banda taşıyor (y={y})")
+
+
+def durgun(sahne):
+    """Klasik sahnenin son hâlini tek kare olarak verir (kontrol/kapak için)."""
+    im = sahne.taban.copy()
+    for o in sahne.ogeler:
+        im.paste(o.img, (o.x, o.y), o.img)
+    return im
+
+
 def uret(no: int, on: dict, arka: dict, cikti: Path, muzik: Path = MUZIK) -> str:
     t = tasarim(no)
     kapak = cikti.with_name(f"kapak-{no:03d}.jpg")
@@ -63,6 +81,8 @@ def uret(no: int, on: dict, arka: dict, cikti: Path, muzik: Path = MUZIK) -> str
         on_im, arka_im = manset.on_sayfa(no, on, tema), manset.arka_sayfa(no, arka, tema)
     else:
         on_im, arka_im = modern.on_sayfa(no, on), modern.arka_sayfa(no, arka)
+    tasma_kontrol(on_im, f"Sayı {no} ön")
+    tasma_kontrol(arka_im, f"Sayı {no} arka")
     with tempfile.TemporaryDirectory() as td:
         o, a = Path(td) / "on.png", Path(td) / "arka.png"
         on_im.save(o)

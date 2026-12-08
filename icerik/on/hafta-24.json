@@ -1,0 +1,27 @@
+{
+ "bolum": "ANKET HABERİ",
+ "baslik": [
+  "Bir Dakikalık",
+  "Ayna"
+ ],
+ "spot": "“Kendimi Değerlendiriyorum” anketi, altı madde ile zaman kullanımını ölçüyor.",
+ "rakam": {
+  "sayi": "6",
+  "alt": "MADDE · 1 DAKİKA",
+  "not": "Haftalık anket: Bu hafta zamanımı ne kadar verimli kullandım?"
+ },
+ "bolumler": [
+  [
+   "NEDİR?",
+   "Haftalık, 6 maddelik bir anket. Zamanı ne kadar verimli kullandığını gösterir."
+  ],
+  [
+   "NE KADAR SÜRER?",
+   "Yaklaşık 1 dakika. Sonuçlar ekranda görüntülenir, Excel veya PDF olarak kaydedilebilir."
+  ],
+  [
+   "NE ZAMAN?",
+   "Her hafta aynı gün doldurmak, gelişimi karşılaştırmak için en iyi yol."
+  ]
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "bolum": "REHBERLİK HABERİ",
+ "baslik": [
+  "Her Öğrenciye",
+  "Bir Yol Arkadaşı"
+ ],
+ "spot": "Bireysel koçluk: hedefi birlikte koymak, yolu birlikte izlemek.",
+ "liste": {
+  "baslik": "KOÇLUK DÖNGÜSÜ",
+  "maddeler": [
+   "Hedef koy",
+   "Haftalık plan yap",
+   "Uygula ve kaydet",
+   "Birlikte değerlendir"
+  ]
+ },
+ "bolumler": [
+  [
+   "KOÇLUK NEDİR?",
+   "Öğrencinin hedefini, programını ve gelişimini birebir izleyen düzenli görüşmelerdir."
+  ],
+  [
+   "NE KONUŞULUR?",
+   "Haftalık plan, deneme sonuçları, takılınan konular ve motivasyon."
+  ],
+  [
+   "VELİ NEREDE?",
+   "Gelişim veliyle paylaşılır; ev ve kurum aynı yöne bakar."
+  ]
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "bolum": "SINAV HABERİ",
+ "baslik": [
+  "İlk Deneme",
+  "Heyecanı"
+ ],
+ "spot": "Dönemin ilk deneme sınavı yapıldı; asıl iş, sınavdan sonra başlıyor.",
+ "liste": {
+  "baslik": "DENEME SONRASI 4 ADIM",
+  "maddeler": [
+   "Netini kaydet",
+   "Yanlışları ve boşları ayır",
+   "Nedenini bul",
+   "Tekrar çöz"
+  ]
+ },
+ "bolumler": [
+  [
+   "NEDEN DENEME?",
+   "Deneme sınavı, öğrencinin hangi konuda ne durumda olduğunu gösteren dürüst bir aynadır."
+  ],
+  [
+   "SONUÇ NE ZAMAN?",
+   "Önemli olan netten çok analizdir. Yanlışlar ve boşlar, öğretmen eşliğinde konu konu incelenir."
+  ],
+  [
+   "VELİYE BİLGİ",
+   "Deneme sonuçları düzenli olarak veli ile paylaşılır, gelişim birlikte izlenir."
+  ]
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "bolum": "REHBERLİK HABERİ",
+ "baslik": [
+  "Meslek Seçerken",
+  "Kendini Tanı"
+ ],
+ "spot": "Holland Mesleki Tercih Envanteri, rehberlik sayfamızda çevrim içi doldurulabiliyor.",
+ "rakam": {
+  "sayi": "90",
+  "alt": "ETKİNLİK",
+  "not": "Yaklaşık 15 dakikada ilgi alanını ve uygun meslek gruplarını keşfet."
+ },
+ "bolumler": [
+  [
+   "ENVANTER NEDİR?",
+   "90 etkinlikten oluşan, yaklaşık 15 dakika süren bu envanter ilgi alanlarını ve kişilik tipini belirler."
+  ],
+  [
+   "SONUÇ NE VERİYOR?",
+   "Sonuçta size uygun meslek gruplarına dair ipuçları çıkıyor. Sonuçlar Excel veya PDF olarak indirilebiliyor."
+  ],
+  [
+   "KİMLER ÇÖZMELİ?",
+   "Özellikle bölüm ve meslek seçimi öncesindeki lise öğrencileri ve mezun grupları."
+  ]
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "bolum": "HİZMET HABERİ",
+ "baslik": [
+  "Netini Gir,",
+  "Puanını Gör"
+ ],
+ "spot": "Sitemizde YKS ve LGS puan hesaplama araçları kullanıma açık.",
+ "liste": {
+  "baslik": "PUAN HESABI",
+  "maddeler": [
+   "Doğru–yanlış sayını gir",
+   "Sınav türünü seç",
+   "Neti ve puanı gör",
+   "Hedefinle karşılaştır"
+  ]
+ },
+ "bolumler": [
+  [
+   "NASIL ÇALIŞIR?",
+   "Doğru ve yanlış sayılarını gir; araç net ve tahmini puanı hesaplasın."
+  ],
+  [
+   "NE İŞE YARAR?",
+   "Deneme sonuçlarını puana çevirir, hedef bölüm ya da okulla aradaki mesafeyi görmeni sağlar."
+  ],
+  [
+   "DİKKAT",
+   "Hesaplanan puan tahminidir; gerçek sınavda sıralama ve katsayılar sonucu etkiler."
+  ]
+ ]
+}

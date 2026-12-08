@@ -1,0 +1,31 @@
+{
+ "bolum": "SINAV HABERİ",
+ "baslik": [
+  "Farklı Deneme,",
+  "Farklı Bakış"
+ ],
+ "spot": "Deneme yayınevleri sayfası sitemizde: hangi deneme, hangi kaynaktan?",
+ "liste": {
+  "baslik": "BİR DENEMENİN YOLU",
+  "maddeler": [
+   "Takvimde tarihine bak",
+   "Sınava gerçek gibi gir",
+   "Sonucunu analiz et",
+   "Eksiğini etütte kapat"
+  ]
+ },
+ "bolumler": [
+  [
+   "NEDEN FARKLI YAYIN?",
+   "Farklı kaynaklardan çözülen denemeler, öğrenciyi tek bir soru tarzına alışmaktan korur."
+  ],
+  [
+   "NEREDE GÖRÜLÜR?",
+   "Sitemizdeki “Deneme Yayınevleri” sayfasında, deneme takvimiyle birlikte."
+  ],
+  [
+   "NASIL KULLANILIR?",
+   "Sınava hangi denemeyle gireceğini önceden bil, hazırlığını ona göre yap."
+  ]
+ ]
+}

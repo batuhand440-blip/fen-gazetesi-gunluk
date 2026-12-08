@@ -1,0 +1,52 @@
+{
+ "bolum": "LGS DOSYASI",
+ "baslik": [
+  "LGS'nin Haritası",
+  "Çıkarıldı"
+ ],
+ "spot": "İki oturum, altı ders, 90 soru: ortaokul öğrencileri için yol haritası.",
+ "grafik": {
+  "baslik": "LGS SORU DAĞILIMI",
+  "veri": [
+   [
+    "Matematik",
+    20
+   ],
+   [
+    "Fen Bilimleri",
+    20
+   ],
+   [
+    "Türkçe",
+    20
+   ],
+   [
+    "İnkılap Tarihi",
+    10
+   ],
+   [
+    "Din Kültürü",
+    10
+   ],
+   [
+    "İngilizce",
+    10
+   ]
+  ],
+  "alt": "Toplam: 90 soru"
+ },
+ "bolumler": [
+  [
+   "SAYISAL OTURUM",
+   "40 soru: Matematik 20, Fen Bilimleri 20. Problem çözme ve yorumlama ön planda."
+  ],
+  [
+   "SÖZEL OTURUM",
+   "50 soru: Türkçe 20, İnkılap Tarihi 10, Din Kültürü 10, İngilizce 10."
+  ],
+  [
+   "ÖNERİMİZ",
+   "Her derse düzenli çalışın; küçük görülen derslerin soruları da sıralamayı değiştirir."
+  ]
+ ]
+}
