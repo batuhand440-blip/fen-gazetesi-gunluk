@@ -14,6 +14,10 @@ on:
       tarih:
         description: "Tarih (YYYY-AA-GG), boşsa bugün"
         required: false
+      yeniden:
+        description: "Paylaşılmış sayıyı yeni videoyla tekrar paylaş"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -42,6 +46,7 @@ jobs:
           ARGS=""
           if [ "${{ inputs.deneme }}" = "true" ]; then ARGS="$ARGS --deneme"; fi
           if [ -n "${{ inputs.tarih }}" ]; then ARGS="$ARGS --tarih ${{ inputs.tarih }}"; fi
+          if [ "${{ inputs.yeniden }}" = "true" ]; then ARGS="$ARGS --yeniden"; fi
           python paylas.py $ARGS
       - name: Takvimi kaydet
         if: always()

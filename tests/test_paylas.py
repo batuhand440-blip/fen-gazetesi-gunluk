@@ -168,3 +168,23 @@ def test_hikaye_hatasi_gonderiyi_bozmaz(tmp_path):
     _, s = paylas._oku(yol)
     assert s[0]["durum"] == "paylasildi" and s[0]["medya_id"] == "M99"
     assert "hikaye hata" in s[0]["not"]
+
+
+SATIR = "sayi,tarih,durum,medya_id,aciklama,not" + chr(10) + "1,2026-12-08,paylasildi,111,x," + chr(10)
+
+
+def test_yeniden_bayragi_olmadan_paylasilmis_atlanir(tmp_path):
+    import paylas
+    p = tmp_path / "t.csv"
+    p.write_text(SATIR, encoding="utf-8")
+    assert paylas.main(["--takvim", str(p), "--tarih", "2026-12-08", "--deneme"], ortam={}) == 0
+    assert "paylasildi" in p.read_text(encoding="utf-8")
+
+
+def test_yeniden_bayragi_deneme_modunda_takvimi_bozmaz(tmp_path, capsys):
+    import paylas
+    p = tmp_path / "t.csv"
+    p.write_text(SATIR, encoding="utf-8")
+    assert paylas.main(["--takvim", str(p), "--tarih", "2026-12-08", "--deneme", "--yeniden"], ortam={}) == 0
+    assert "Yeniden paylaşım" in capsys.readouterr().out
+    assert "paylasildi" in p.read_text(encoding="utf-8")

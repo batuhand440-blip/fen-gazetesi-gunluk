@@ -93,7 +93,7 @@ def _deneme(gun: date) -> list[str] | None:
 def arka_icerik(no: int, tk: dict) -> dict:
     """Sayı 2-4 elle yazıldı; 5'ten itibaren bankadan sırayla."""
     elle = IC / "arka" / f"sayi-{no:03d}.json"
-    if no <= 4 and elle.exists():
+    if no <= 4 and elle.exists():  # Sayı 1-4 elle yazıldı
         return _json(elle)
     b = _json(IC / "arka-bankasi.json")
     soru, _ = b["sorular"][no - 4]

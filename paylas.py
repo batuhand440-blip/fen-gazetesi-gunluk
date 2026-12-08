@@ -151,6 +151,8 @@ def main(argv=None, http=None, ortam=None, bekle=time.sleep) -> int:
     ap.add_argument("--deneme", action="store_true")
     ap.add_argument("--tarih", type=date.fromisoformat)
     ap.add_argument("--takvim", type=Path, default=VARSAYILAN_TAKVIM)
+    ap.add_argument("--yeniden", action="store_true",
+                    help="Paylaşılmış sayıyı yeni videosuyla bir kez daha paylaş (yalnızca elle)")
     a = ap.parse_args(argv)
     ortam = ortam if ortam is not None else os.environ
     bugun = a.tarih or istanbul_bugun()
@@ -164,6 +166,10 @@ def main(argv=None, http=None, ortam=None, bekle=time.sleep) -> int:
     if satir is None:
         print(f"HATA: {bugun} için takvimde satır yok.", file=sys.stderr)
         return 1
+    if satir["durum"] == "paylasildi" and a.yeniden:
+        print(f"Yeniden paylaşım: Sayı {satir['sayi']} (önceki medya {satir['medya_id']}).")
+        satir["not"] = f"onceki medya {satir['medya_id']}"
+        satir["durum"] = "hazir"
     if satir["durum"] == "paylasildi":
         print(f"Sayı {satir['sayi']} zaten paylaşılmış (medya {satir['medya_id']}). Bir şey yapılmadı.")
         return 0
