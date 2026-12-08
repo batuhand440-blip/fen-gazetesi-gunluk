@@ -75,17 +75,14 @@ def _taban(ortam: dict) -> str:
     return f"https://{ortam.get('IG_API_HOST') or 'graph.instagram.com'}/{API_SURUM}"
 
 
-def _bir_deneme(satir: dict, ortam: dict, http, bekle) -> str:
+def _bir_deneme(satir: dict, ortam: dict, http, bekle, tur: str = "REELS") -> str:
     taban = _taban(ortam)
     # Kasaya kopyalarken araya giren satır sonu / BOM gibi görünmez karakterleri at
     tok = "".join(ch for ch in ortam["IG_TOKEN"] if ch.isascii() and ch.isalnum())
-    kap = http.post(f"{taban}/{ortam['IG_USER_ID']}/media", {
-        "media_type": "REELS",
-        "video_url": video_url(satir, ortam),
-        "caption": satir["aciklama"],
-        "share_to_feed": "true",
-        "access_token": tok,
-    })["id"]
+    govde = {"media_type": tur, "video_url": video_url(satir, ortam), "access_token": tok}
+    if tur == "REELS":
+        govde.update(caption=satir["aciklama"], share_to_feed="true")
+    kap = http.post(f"{taban}/{ortam['IG_USER_ID']}/media", govde)["id"]
     gecen = 0
     while True:
         durum = http.get(f"{taban}/{kap}", {"fields": "status_code", "access_token": tok})["status_code"]
@@ -101,11 +98,11 @@ def _bir_deneme(satir: dict, ortam: dict, http, bekle) -> str:
                      {"creation_id": kap, "access_token": tok})["id"]
 
 
-def yayinla(satir: dict, ortam: dict, http, bekle=time.sleep) -> str:
+def yayinla(satir: dict, ortam: dict, http, bekle=time.sleep, tur: str = "REELS") -> str:
     son = None
     for i in range(DENEME_SAYISI):
         try:
-            return _bir_deneme(satir, ortam, http, bekle)
+            return _bir_deneme(satir, ortam, http, bekle, tur)
         except Hata as e:
             son = e
             print(f"Deneme {i + 1}/{DENEME_SAYISI} başarısız: {e}", file=sys.stderr)
@@ -130,7 +127,7 @@ def _oku(yol: Path) -> tuple[list[str], list[dict]]:
 
 def _yaz(yol: Path, alanlar: list[str], satirlar: list[dict]) -> None:
     with yol.open("w", encoding="utf-8-sig", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=alanlar)
+        w = csv.DictWriter(f, fieldnames=alanlar, extrasaction="ignore")
         w.writeheader()
         w.writerows(satirlar)
 
@@ -182,6 +179,16 @@ def main(argv=None, http=None, ortam=None, bekle=time.sleep) -> int:
     satir["medya_id"] = mid
     _yaz(a.takvim, alanlar, satirlar)
     print(f"Paylaşıldı: Sayı {satir['sayi']} · medya {mid}")
+
+    # Aynı video hikâye olarak da. Hikâye başarısız olursa gönderi yine paylaşılmış sayılır.
+    try:
+        hid = yayinla(satir, ortam, http or Http(), bekle, tur="STORIES")
+        satir["not"] = f"hikaye {hid}"
+        print(f"Hikâye paylaşıldı: medya {hid}")
+    except Hata as e:
+        satir["not"] = f"hikaye hata: {e}"[:200]
+        print(f"UYARI: Hikâye paylaşılamadı: {e}", file=sys.stderr)
+    _yaz(a.takvim, alanlar, satirlar)
     return 0
 
 

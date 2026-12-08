@@ -114,3 +114,32 @@ def test_anahtar_uyarisi():
     assert paylas.anahtar_uyarisi("2026-12-15", date(2026, 12, 8))
     assert paylas.anahtar_uyarisi("2027-02-01", date(2026, 12, 8)) is None
     assert paylas.anahtar_uyarisi("", date(2026, 12, 8)) is None
+
+
+def test_main_hikaye_de_paylasilir(tmp_path):
+    yol = tmp_path / "t.csv"; _csv_yaz(yol, [dict(r, **{"not": ""}) for r in satirlar()])
+    h = SahteHttp()
+    assert paylas.main(["--tarih", "2026-12-08", "--takvim", str(yol)], http=h, ortam=ORTAM,
+                       bekle=lambda s: None) == 0
+    turler = [d["media_type"] for u, d in h.postlar if u.endswith("/media")]
+    assert turler == ["REELS", "STORIES"]
+    hikaye = [d for u, d in h.postlar if u.endswith("/media") and d["media_type"] == "STORIES"][0]
+    assert "caption" not in hikaye
+    _, s = paylas._oku(yol)
+    assert s[0]["durum"] == "paylasildi" and s[0]["not"].startswith("hikaye ")
+
+
+def test_hikaye_hatasi_gonderiyi_bozmaz(tmp_path):
+    yol = tmp_path / "t.csv"; _csv_yaz(yol, [dict(r, **{"not": ""}) for r in satirlar()])
+
+    class HikayeHata(SahteHttp):
+        def post(self, url, data):
+            if data.get("media_type") == "STORIES":
+                raise paylas.Hata("hikaye olmadı")
+            return super().post(url, data)
+
+    assert paylas.main(["--tarih", "2026-12-08", "--takvim", str(yol)], http=HikayeHata(), ortam=ORTAM,
+                       bekle=lambda s: None) == 0
+    _, s = paylas._oku(yol)
+    assert s[0]["durum"] == "paylasildi" and s[0]["medya_id"] == "M99"
+    assert "hikaye hata" in s[0]["not"]
