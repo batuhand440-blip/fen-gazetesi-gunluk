@@ -59,6 +59,31 @@ def test_yayinla_basarili():
     assert data["video_url"].endswith("sayi-001.mp4") and data["caption"] == "Sayı 1"
 
 
+def test_kapak_varsa_cover_url_gider(tmp_path, monkeypatch):
+    k = tmp_path / "kapak-001.jpg"
+    k.write_bytes(b"x")
+    monkeypatch.setattr(paylas, "kapak_yolu", lambda satir: k)
+    h = SahteHttp()
+    paylas.yayinla(satirlar()[0], ORTAM, h, bekle=lambda s: None)
+    assert h.postlar[0][1]["cover_url"] == "https://ornek.github.io/gazete/medya/kapak-001.jpg"
+
+
+def test_kapak_yoksa_cover_url_yok(tmp_path, monkeypatch):
+    monkeypatch.setattr(paylas, "kapak_yolu", lambda satir: tmp_path / "yok.jpg")
+    h = SahteHttp()
+    paylas.yayinla(satirlar()[0], ORTAM, h, bekle=lambda s: None)
+    assert "cover_url" not in h.postlar[0][1]
+
+
+def test_hikayede_cover_url_yok(tmp_path, monkeypatch):
+    k = tmp_path / "kapak-001.jpg"
+    k.write_bytes(b"x")
+    monkeypatch.setattr(paylas, "kapak_yolu", lambda satir: k)
+    h = SahteHttp()
+    paylas.yayinla(satirlar()[0], ORTAM, h, bekle=lambda s: None, tur="STORIES")
+    assert "cover_url" not in h.postlar[0][1]
+
+
 def test_konteyner_error_uc_deneme_sonra_hata():
     h = SahteHttp(durumlar=("ERROR",))
     with pytest.raises(paylas.Hata):

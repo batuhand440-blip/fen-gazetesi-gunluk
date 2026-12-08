@@ -1,0 +1,15 @@
+{
+ "bolum": "KADRO HABERİ",
+ "baslik": ["12 Kişilik Kadro", "Göreve Başladı"],
+ "spot": "Matematikten fiziğe, Türkçeden İngilizceye her branşta uzman öğretmenler sınıfta.",
+ "grafik": {
+  "baslik": "BRANŞLARA GÖRE KADRO",
+  "veri": [["Matematik", 3], ["Türkçe", 2], ["Fizik", 1], ["Kimya", 1], ["Biyoloji", 1], ["İngilizce", 1], ["Tarih", 1], ["Coğrafya", 1], ["Rehberlik/Felsefe", 1]],
+  "alt": "Toplam: 12 öğretmen"
+ },
+ "bolumler": [
+  ["KİMLER VAR?", "Kadromuzda 3 matematik, 2 Türkçe öğretmeni; fizik, kimya, biyoloji, İngilizce, tarih ve coğrafya öğretmenlerimiz ile rehberlik ve felsefe uzmanımız yer alıyor."],
+  ["KİM YÖNETİYOR?", "Biyoloji öğretmenimiz Fatih Yazıcı, aynı zamanda kurumumuzun müdür yardımcısı olarak görev yapıyor."],
+  ["ÖĞRENCİYE NE KATIYOR?", "Her branşta aynı öğretmenle çalışmak, öğrencinin eksiğini erken fark etmeyi kolaylaştırıyor."]
+ ]
+}

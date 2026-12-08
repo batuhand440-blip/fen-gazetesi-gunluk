@@ -71,6 +71,17 @@ def video_url(satir: dict, ortam: dict) -> str:
     return f"{ortam['VIDEO_TABAN_URL'].rstrip('/')}/medya/sayi-{int(satir['sayi']):03d}.mp4"
 
 
+def kapak_yolu(satir: dict) -> Path:
+    return Path(__file__).resolve().parent / "medya" / f"kapak-{int(satir['sayi']):03d}.jpg"
+
+
+def kapak_url(satir: dict, ortam: dict) -> str | None:
+    """Sayının kapak fotoğrafı depoda varsa Pages adresi, yoksa None."""
+    if not kapak_yolu(satir).exists():
+        return None
+    return f"{ortam['VIDEO_TABAN_URL'].rstrip('/')}/medya/kapak-{int(satir['sayi']):03d}.jpg"
+
+
 def _taban(ortam: dict) -> str:
     return f"https://{ortam.get('IG_API_HOST') or 'graph.instagram.com'}/{API_SURUM}"
 
@@ -82,6 +93,9 @@ def _bir_deneme(satir: dict, ortam: dict, http, bekle, tur: str = "REELS") -> st
     govde = {"media_type": tur, "video_url": video_url(satir, ortam), "access_token": tok}
     if tur == "REELS":
         govde.update(caption=satir["aciklama"], share_to_feed="true")
+        kapak = kapak_url(satir, ortam)
+        if kapak:
+            govde["cover_url"] = kapak
     kap = http.post(f"{taban}/{ortam['IG_USER_ID']}/media", govde)["id"]
     gecen = 0
     while True:

@@ -1,0 +1,11 @@
+{
+ "bolum": "ÖZEL DOSYA",
+ "baslik": ["Kurumun Pusulası:", "Altı İlke"],
+ "spot": "Takip, hakkaniyet, empati, anlayarak öğrenme, düzenli ölçme ve veli bilgilendirme.",
+ "liste": {"baslik": "ALTI İLKE", "maddeler": ["Takip", "Hakkaniyet", "Empati", "Anlayarak öğrenme", "Düzenli ölçme", "Veli bilgilendirme"]},
+ "bolumler": [
+  ["TAKİP NEDİR?", "Öğrenme eksiklerini erken fark etmek ve zamanında müdahale etmek. Sorun büyümeden çözülür."],
+  ["ÖLÇME VE VELİ", "Düzenli ölçme ilerlemeyi gösterir; veli bilgilendirme ise sürecin ortak yürütülmesini sağlar."],
+  ["“HEPSİ ÖZELDİR”", "Her öğrencinin farklılığını gözeten, sorumluluk ve zaman yönetimini önemseyen bir yaklaşım."]
+ ]
+}

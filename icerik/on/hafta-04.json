@@ -1,0 +1,11 @@
+{
+ "bolum": "KURUM DOSYASI",
+ "baslik": ["Üç Sütun Üzerinde", "Bir Kurum"],
+ "spot": "Sevgi ve aidiyet, disiplin ve akademik ciddiyet, gelişim ve başarı kültürü.",
+ "liste": {"baslik": "ÜÇ SÜTUN", "maddeler": ["Sevgi ve aidiyet", "Disiplin ve akademik ciddiyet", "Gelişim ve başarı kültürü"]},
+ "bolumler": [
+  ["SEVGİ VE AİDİYET", "Öğrenci kendini ait hissettiği yerde daha rahat soru sorar, daha kolay öğrenir."],
+  ["DİSİPLİN VE CİDDİYET", "Düzenli ders, düzenli deneme, düzenli takip: akademik ciddiyet her günün işidir."],
+  ["GELİŞİM VE BAŞARI", "Sınav hazırlığının yanında öz güven, zaman yönetimi ve sorumluluk kazandırmak hedeflenir."]
+ ]
+}
