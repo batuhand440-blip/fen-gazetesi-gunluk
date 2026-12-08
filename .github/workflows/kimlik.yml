@@ -1,0 +1,24 @@
+name: Instagram hesap kimliğini bul
+
+# Bir kere elle çalıştırılır. Anahtarı yazdırmaz; yalnızca hesap kimliklerini gösterir.
+on:
+  workflow_dispatch:
+
+jobs:
+  kimlik:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kimlikleri listele
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          ISLETME_ID: "1311391261152098"
+          VARLIK_ID: "400530546479386"
+        run: |
+          G=https://graph.facebook.com/v21.0
+          echo "--- anahtarın sahibi"
+          curl -s "$G/me?fields=id,name&access_token=$IG_TOKEN"; echo
+          echo "--- işletmenin Instagram hesapları"
+          curl -s "$G/$ISLETME_ID/owned_instagram_accounts?fields=id,username&access_token=$IG_TOKEN"; echo
+          curl -s "$G/$ISLETME_ID/instagram_business_accounts?fields=id,username&access_token=$IG_TOKEN"; echo
+          echo "--- varlık kimliği ile"
+          curl -s "$G/$VARLIK_ID?fields=id,username&access_token=$IG_TOKEN"; echo
