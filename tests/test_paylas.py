@@ -72,7 +72,7 @@ def test_gecici_hata_sonra_basari():
 
 
 def test_istanbul_tarihi():
-    # 16:00 UTC = 19:00 İstanbul; 21:30 UTC = ertesi gün 00:30 İstanbul
+    # 15:30 UTC = 18:30 İstanbul; 21:30 UTC = ertesi gün 00:30 İstanbul
     assert paylas.istanbul_bugun(datetime(2026, 12, 9, 21, 30, tzinfo=timezone.utc)) == date(2026, 12, 10)
 
 

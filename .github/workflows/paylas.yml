@@ -2,7 +2,7 @@ name: Günlük gazete paylaşımı
 
 on:
   schedule:
-    - cron: "0 16 * * *"   # her gün 19.00 Türkiye saati
+    - cron: "30 15 * * *"   # her gün 18.30 Türkiye saati
   workflow_dispatch:
     inputs:
       deneme:

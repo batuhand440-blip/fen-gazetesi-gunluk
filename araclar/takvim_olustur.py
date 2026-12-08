@@ -230,7 +230,7 @@ def aciklama(no: int, r: dict, ic: dict | None = None) -> str:
         govde = f"{ic['baslik']}\n\n{ic['metin']}" + (f"\n\n{ic['alt']}" if ic.get("alt") else "")
     else:
         govde = r["konu"]
-    return (bas + govde + "\n\nHer gün 19.00'da yeni sayı. Takipte kalın!\n"
+    return (bas + govde + "\n\nHer gün 18.30'da yeni sayı. Takipte kalın!\n"
             f"📞 0552 208 98 81 · 0552 208 98 82\n\n{ETIKETLER}")
 
 

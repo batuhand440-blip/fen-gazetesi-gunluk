@@ -84,7 +84,7 @@ def ozet_sayfasi(wb, son):
         ("İlk sayı", "9 Aralık 2026 Çarşamba"),
         ("Son sayı (final)", "25 Haziran 2027 Cuma · karne günü"),
         ("Toplam sayı", f"=COUNTA(Takvim!A2:A{son})"),
-        ("Paylaşım saati", "Her gün 19.00 (Türkiye) · otomatik"),
+        ("Paylaşım saati", "Her gün 18.30 (Türkiye) · otomatik"),
         ("Video ölçüsü", "1080×1920 (Reels) · 20 sn · müzikli"),
         ("Bursluluk sınavı", "9–10 Ocak 2027 (Sayı 32–33)"),
         ("LGS", "13 Haziran 2027 (Sayı 187) · MEB kılavuzuyla doğrulanacak"),

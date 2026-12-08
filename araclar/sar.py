@@ -48,7 +48,7 @@ def kimlik_ciz(im: Image.Image, no: int, tarih: date, sayac: str = "") -> None:
     _orta(d, 196, f"SAYI {no:03d}/{SON_SAYI}  ·  {ek}", _f("segoeuib.ttf", 34 if not sayac else 30), MAVI, aralik=3)
     _orta(d, 242, tarih_metni(tarih), _f("segoeuib.ttf", 30), KREM, aralik=3)
     alt = VIDEO_Y + 1350
-    _orta(d, alt + 28, "Her gün 19.00'da yeni sayı", _f("georgiai.ttf", 40), KREM)
+    _orta(d, alt + 28, "Her gün 18.30'da yeni sayı", _f("georgiai.ttf", 40), KREM)
     _orta(d, alt + 92, "0552 208 98 81  ·  0552 208 98 82", _f("segoeuib.ttf", 32), MAVI)
     _orta(d, alt + 140, "@aktepefenbilimleri  ·  aktepefenbilimleri.com", _f("segoeui.ttf", 28), KREM)
 

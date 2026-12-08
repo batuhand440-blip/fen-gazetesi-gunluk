@@ -1,6 +1,6 @@
 # Kurulum — Günlük Gazete Otomasyonu
 
-Bir kere yapılır, yaklaşık 30–45 dakika sürer. Bitince sistem her gün 19.00'da (bazen 19.15'e kadar gecikebilir) takvimdeki sayıyı Instagram'a Reels olarak paylaşır. Bu sırada bilgisayarının açık olması gerekmez.
+Bir kere yapılır, yaklaşık 30–45 dakika sürer. Bitince sistem her gün 18.30'da (bazen 18.45'e kadar gecikebilir) takvimdeki sayıyı Instagram'a Reels olarak paylaşır. Bu sırada bilgisayarının açık olması gerekmez.
 
 Bu rehberde Facebook sayfası gerektirmeyen yol anlatılıyor: **Instagram girişli API**.
 
@@ -45,4 +45,4 @@ Bitişe 10 gün kala iş çıktısında UYARI görünür. Yenilemek için taray�
 Ya da Claude'a "anahtarı yenile" demen yeterli.
 
 ## Yedek: otomasyon hazır değilse
-Videoyu `medya/sayi-XXX.mp4` klasöründen al, açıklamayı takvimden kopyala. Instagram'dan ya da Meta Business Suite'ten 19.00'a zamanlayarak paylaş. Sonra takvimde o satırı `paylasildi` olarak işaretle.
+Videoyu `medya/sayi-XXX.mp4` klasöründen al, açıklamayı takvimden kopyala. Instagram'dan ya da Meta Business Suite'ten 18.30'a zamanlayarak paylaş. Sonra takvimde o satırı `paylasildi` olarak işaretle.
