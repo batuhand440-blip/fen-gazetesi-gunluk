@@ -215,17 +215,46 @@ def zengin_konu(r: dict, ic: dict) -> str:
     return r["konu"]
 
 
+def gunun_sorusu(no: int) -> str:
+    """Videonun son sayfasındaki soru (arka-bankasi, Sayı 5'ten itibaren sırayla)."""
+    import json
+    b = json.loads((KOK / "icerik" / "arka-bankasi.json").read_text(encoding="utf-8"))
+    return b["sorular"][no - 4][0]
+
+
+def guncelle() -> None:
+    """Paylaşılmamış satırların açıklamasını yeniden üretir; videosu olanları 'hazir' yapar.
+    Paylaşılmış satırlara ve not sütununa dokunmaz."""
+    with CSV.open(encoding="utf-8-sig") as f:
+        satirlar = list(csv.DictReader(f))
+    for r in satirlar:
+        if r["durum"] not in ("hazir", "bekliyor"):
+            continue
+        no = int(r["sayi"])
+        ic = icerik_oku(r, no)
+        if ic:
+            r["konu"] = zengin_konu(r, ic)
+        if video_var(no) and (r["tur"] == "mevcut" or ic is not None):
+            r["aciklama"] = aciklama(no, r, ic)
+            r["durum"] = "hazir"
+    with CSV.open("w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=SUTUNLAR)
+        w.writeheader()
+        w.writerows(satirlar)
+
+
 def aciklama(no: int, r: dict, ic: dict | None = None) -> str:
     bas = f"📰 Fen Bilimleri Gazetesi · Sayı {no}/{SON_SAYI}\n\n"
     tur = r["tur"]
     if tur == "kose" and ic:
         govde = f"✍️ {r['konu']}\n\n“{ic['soz']}”"
     elif tur == "tefrika" and ic:
-        govde = (f"📖 Defterin Son Sayfası · {ic['tefrika']['bolum']}. bölüm: {ic['tefrika']['baslik']}\n\n"
-                 "Devamı bir sonraki bölümde. Kişi ve olaylar kurgudur.")
+        son = ("Hikâyenin son bölümü. Kişi ve olaylar kurgudur." if ic["tefrika"].get("son")
+               else "Devamı bir sonraki bölümde. Kişi ve olaylar kurgudur.")
+        govde = f"📖 Defterin Son Sayfası · {ic['tefrika']['bolum']}. bölüm: {ic['tefrika']['baslik']}\n\n{son}"
     elif tur == "bulmaca" and ic:
-        govde = (f"🧩 {tr_baslik(ic['bulmaca']['tur'])}\n❓ Günün sorusu: {ic['soru']}\n\n"
-                 "Cevabını yorumlara yaz! Cevaplar bir sonraki bulmaca sayısında.")
+        govde = (f"🧩 {tr_baslik(ic['bulmaca']['tur'])}\n❓ Günün sorusu: {gunun_sorusu(no)}\n\n"
+                 "Cevabını yorumlara yaz! Bulmacanın ve sorunun cevabı yarınki sayıda.")
     elif ic:
         govde = f"{ic['baslik']}\n\n{ic['metin']}" + (f"\n\n{ic['alt']}" if ic.get("alt") else "")
     else:
@@ -254,6 +283,9 @@ def yaz(satirlar: list[dict]) -> None:
 
 
 if __name__ == "__main__":
+    if "--guncelle" in sys.argv:
+        guncelle()
+        sys.exit(0)
     s = plan_satirlari()
     yaz(s)
     from collections import Counter
