@@ -41,5 +41,7 @@ def test_bulmaca_aciklamasi_soruyu_icerir(monkeypatch):
     import takvim_olustur as t
     monkeypatch.setattr(t, "video_var", lambda no: True)
     s = {r["sayi"]: r for r in t.plan_satirlari()}
-    assert "26'dır" in s[37]["aciklama"] and s[37]["durum"] == "hazir"
+    # Açıklamadaki soru, videonun son sayfasındaki soruyla (arka-bankasi) aynı olmalı
+    assert t.gunun_sorusu(37) in s[37]["aciklama"] and s[37]["durum"] == "hazir"
+    assert "yarınki sayıda" in s[37]["aciklama"]
     assert "Kapıdan İçeri Adım At" in s[23]["konu"]
