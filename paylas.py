@@ -44,8 +44,11 @@ class Http:
         except ValueError:
             veri = {}
         if r.status_code >= 400 or "error" in veri:
-            mesaj = veri.get("error", {}).get("message", r.text[:300])
-            raise Hata(f"HTTP {r.status_code}: {mesaj}")
+            h = veri.get("error", {})
+            mesaj = h.get("message", r.text[:300])
+            ek = " · ".join(f"{k}={h[k]}" for k in ("type", "code", "error_subcode", "error_user_title",
+                                                    "error_user_msg", "fbtrace_id") if h.get(k))
+            raise Hata(f"HTTP {r.status_code}: {mesaj}" + (f" ({ek})" if ek else ""))
         return veri
 
     def post(self, url, data):
@@ -146,11 +149,30 @@ def _yaz(yol: Path, alanlar: list[str], satirlar: list[dict]) -> None:
         w.writerows(satirlar)
 
 
+def tani(ortam: dict, http) -> int:
+    """Hesaba erişimi sınar; anahtarı asla yazdırmaz."""
+    taban = _taban(ortam)
+    print(f"API: {taban} · hesap kimliği uzunluğu {len(ortam.get('IG_USER_ID', ''))}")
+    sonuc = 0
+    for ad, yol, alanlar in (("Hesap", ortam.get("IG_USER_ID", ""), "id,username"),
+                             ("Paylaşım kotası", f"{ortam.get('IG_USER_ID', '')}/content_publishing_limit",
+                              "config,quota_usage")):
+        try:
+            v = http.get(f"{taban}/{yol}", {"fields": alanlar, "access_token": ortam.get("IG_TOKEN", "")})
+            print(f"{ad}: TAMAM {v}")
+        except Hata as e:
+            print(f"{ad}: HATA {e}")
+            sonuc = 1
+    return sonuc
+
+
 def main(argv=None, http=None, ortam=None, bekle=time.sleep) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--deneme", action="store_true")
     ap.add_argument("--tarih", type=date.fromisoformat)
     ap.add_argument("--takvim", type=Path, default=VARSAYILAN_TAKVIM)
+    ap.add_argument("--tani", action="store_true",
+                    help="Paylaşmadan yalnızca API erişimini sına")
     ap.add_argument("--yeniden", action="store_true",
                     help="Paylaşılmış sayıyı yeni videosuyla bir kez daha paylaş (yalnızca elle)")
     a = ap.parse_args(argv)
@@ -160,6 +182,9 @@ def main(argv=None, http=None, ortam=None, bekle=time.sleep) -> int:
     uyari = anahtar_uyarisi(ortam.get("IG_TOKEN_BITIS", ""), bugun)
     if uyari:
         print(uyari)
+
+    if a.tani:
+        return tani(ortam, http or Http())
 
     alanlar, satirlar = _oku(a.takvim)
     satir = bugunun_satiri(satirlar, bugun)

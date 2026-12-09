@@ -18,6 +18,10 @@ on:
         description: "Paylaşılmış sayıyı yeni videoyla tekrar paylaş"
         type: boolean
         default: false
+      tani:
+        description: "Yalnızca API erişimini sına (paylaşmaz)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -47,6 +51,7 @@ jobs:
           if [ "${{ inputs.deneme }}" = "true" ]; then ARGS="$ARGS --deneme"; fi
           if [ -n "${{ inputs.tarih }}" ]; then ARGS="$ARGS --tarih ${{ inputs.tarih }}"; fi
           if [ "${{ inputs.yeniden }}" = "true" ]; then ARGS="$ARGS --yeniden"; fi
+          if [ "${{ inputs.tani }}" = "true" ]; then ARGS="$ARGS --tani"; fi
           python paylas.py $ARGS
       - name: Takvimi kaydet
         if: always()
