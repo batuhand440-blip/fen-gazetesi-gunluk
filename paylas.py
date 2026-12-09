@@ -158,7 +158,7 @@ def tani(ortam: dict, http) -> int:
                              ("Paylaşım kotası", f"{ortam.get('IG_USER_ID', '')}/content_publishing_limit",
                               "config,quota_usage")):
         try:
-            v = http.get(f"{taban}/{yol}", {"fields": alanlar, "access_token": ortam.get("IG_TOKEN", "")})
+            v = http.get(f"{taban}/{yol}", {"fields": alanlar, "access_token": "".join(ch for ch in ortam.get("IG_TOKEN", "") if ch.isascii() and ch.isalnum())})
             print(f"{ad}: TAMAM {v}")
         except Hata as e:
             print(f"{ad}: HATA {e}")
