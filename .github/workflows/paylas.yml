@@ -2,9 +2,9 @@ name: Günlük gazete paylaşımı
 
 on:
   schedule:
-    # 09.03, 09.13, 09.23 ve 09.33 (Türkiye, UTC+3); saat başı GitHub'da en yoğun an, atlanabiliyor. GitHub zamanlayıcısı gecikebildiği için birkaç kez dener;
+    # 18.03, 18.13, 18.23 ve 18.33 (Türkiye); saat başı GitHub'da en yoğun an, atlanabiliyor. GitHub zamanlayıcısı gecikebildiği için birkaç kez dener;
     # ilk çalışan paylaşır, sonrakiler o günün paylaşıldığını görüp hiçbir şey yapmaz.
-    - cron: "3,13,23,33 6 * * *"
+    - cron: "3,13,23,33 15 * * *"
   workflow_dispatch:
     inputs:
       deneme:
