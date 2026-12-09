@@ -188,3 +188,16 @@ def test_yeniden_bayragi_deneme_modunda_takvimi_bozmaz(tmp_path, capsys):
     assert paylas.main(["--takvim", str(p), "--tarih", "2026-12-08", "--deneme", "--yeniden"], ortam={}) == 0
     assert "Yeniden paylaşım" in capsys.readouterr().out
     assert "paylasildi" in p.read_text(encoding="utf-8")
+
+
+def test_ozel_video_ve_kapak_sutunu():
+    s = {"sayi": "basvuru", "video": "basvuru-2026-12.mp4", "kapak": "yok.jpg"}
+    assert paylas.video_url(s, ORTAM) == "https://ornek.github.io/gazete/medya/basvuru-2026-12.mp4"
+    assert paylas.kapak_url(s, ORTAM) is None
+
+
+def test_yoksa_gec(tmp_path):
+    t = tmp_path / "ek.csv"
+    t.write_text("sayi,tarih,video,kapak,aciklama,durum,medya_id,not\n", encoding="utf-8")
+    assert paylas.main(["--takvim", str(t), "--tarih", "2026-12-20", "--yoksa-gec"], ortam={}) == 0
+    assert paylas.main(["--takvim", str(t), "--tarih", "2026-12-20"], ortam={}) == 1

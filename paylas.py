@@ -71,18 +71,24 @@ def bugunun_satiri(satirlar: list[dict], bugun: date) -> dict | None:
 
 
 def video_url(satir: dict, ortam: dict) -> str:
-    return f"{ortam['VIDEO_TABAN_URL'].rstrip('/')}/medya/sayi-{int(satir['sayi']):03d}.mp4"
+    """Satırda 'video' sütunu doluysa medya/<video>, yoksa medya/sayi-NNN.mp4."""
+    ad = satir.get("video") or f"sayi-{int(satir['sayi']):03d}.mp4"
+    return f"{ortam['VIDEO_TABAN_URL'].rstrip('/')}/medya/{ad}"
+
+
+def _kapak_adi(satir: dict) -> str:
+    return satir.get("kapak") or f"kapak-{int(satir['sayi']):03d}.jpg"
 
 
 def kapak_yolu(satir: dict) -> Path:
-    return Path(__file__).resolve().parent / "medya" / f"kapak-{int(satir['sayi']):03d}.jpg"
+    return Path(__file__).resolve().parent / "medya" / _kapak_adi(satir)
 
 
 def kapak_url(satir: dict, ortam: dict) -> str | None:
     """Sayının kapak fotoğrafı depoda varsa Pages adresi, yoksa None."""
     if not kapak_yolu(satir).exists():
         return None
-    return f"{ortam['VIDEO_TABAN_URL'].rstrip('/')}/medya/kapak-{int(satir['sayi']):03d}.jpg"
+    return f"{ortam['VIDEO_TABAN_URL'].rstrip('/')}/medya/{_kapak_adi(satir)}"
 
 
 def _taban(ortam: dict) -> str:
@@ -173,6 +179,8 @@ def main(argv=None, http=None, ortam=None, bekle=time.sleep) -> int:
     ap.add_argument("--takvim", type=Path, default=VARSAYILAN_TAKVIM)
     ap.add_argument("--tani", action="store_true",
                     help="Paylaşmadan yalnızca API erişimini sına")
+    ap.add_argument("--yoksa-gec", action="store_true",
+                    help="Takvimde bugün için satır yoksa hata vermeden çık (ek paylaşım takvimleri için)")
     ap.add_argument("--yeniden", action="store_true",
                     help="Paylaşılmış sayıyı yeni videosuyla bir kez daha paylaş (yalnızca elle)")
     a = ap.parse_args(argv)
@@ -188,6 +196,9 @@ def main(argv=None, http=None, ortam=None, bekle=time.sleep) -> int:
 
     alanlar, satirlar = _oku(a.takvim)
     satir = bugunun_satiri(satirlar, bugun)
+    if satir is None and a.yoksa_gec:
+        print(f"{bugun} için bu takvimde paylaşım yok.")
+        return 0
     if satir is None:
         print(f"HATA: {bugun} için takvimde satır yok.", file=sys.stderr)
         return 1
