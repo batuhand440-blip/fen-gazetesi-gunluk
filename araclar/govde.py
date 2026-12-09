@@ -139,6 +139,9 @@ def bulmaca_blok(b, gen, stil):
 def _etiketler(kelimeler, gen, stil):
     fk = f(stil["kalin"], 30)
     d0 = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+    # tek satıra sığsın diye gerekirse küçült (en fazla 22 pt)
+    while fk.size > 22 and sum(d0.textlength(k, font=fk) + 44 for k in kelimeler) + 14 * (len(kelimeler) - 1) > gen:
+        fk = f(stil["kalin"], fk.size - 1)
     satirlar, sat, gx = [[]], 0, 0
     for k in kelimeler:
         w = d0.textlength(k, font=fk) + 44
@@ -155,7 +158,8 @@ def _etiketler(kelimeler, gen, stil):
         x = (gen - top) / 2
         for k, w in s:
             d.rounded_rectangle([x, r * 66, x + w, r * 66 + 52], 26, fill=RENKLI[i % len(RENKLI)])
-            d.text((x + 22, r * 66 + 7), k, font=fk, fill=(255, 255, 255))
+            bb = d.textbbox((0, 0), k, font=fk)
+            d.text((x + 22, r * 66 + 26 - (bb[1] + bb[3]) / 2), k, font=fk, fill=(255, 255, 255))
             x += w + 14
             i += 1
     return im
