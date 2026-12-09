@@ -1,0 +1,33 @@
+{
+ "bolum": "ORTAOKUL HABERİ",
+ "baslik": [
+  "Küçük Adımlar,",
+  "Büyük Hedefler"
+ ],
+ "spot": "5–8. sınıf programı: temel dersler, düzenli takip ve LGS'ye giden sağlam zemin.",
+ "liste": {
+  "baslik": "ORTAOKUL DERSLERİ",
+  "maddeler": [
+   "Matematik",
+   "Türkçe",
+   "Fen Bilimleri",
+   "Sosyal Bilgiler",
+   "İngilizce",
+   "Din Kültürü"
+  ]
+ },
+ "bolumler": [
+  [
+   "HANGİ DERSLER?",
+   "Matematik, Türkçe, Fen Bilimleri, Sosyal Bilgiler, İngilizce ve Din Kültürü için ayrı programlar."
+  ],
+  [
+   "NASIL ÇALIŞILIYOR?",
+   "Küçük gruplar, birebir takip ve düzenli deneme: her öğrenci kendi hızında ilerler."
+  ],
+  [
+   "VELİYE NE SUNULUYOR?",
+   "Düzenli bilgilendirme ve hızlı geri bildirim; gelişim birlikte takip edilir."
+  ]
+ ]
+}

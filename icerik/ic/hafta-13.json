@@ -1,0 +1,26 @@
+{
+ "kose": {
+  "etiket": "MATEMATİK KÖŞESİ",
+  "baslik": "İşlem Hatası Kader Değildir",
+  "metin": "“Biliyordum ama işlem hatası yaptım” cümlesini çok duyarız. İşlem hatası dikkatsizlik değil, çoğu zaman alışkanlık eksikliğidir. İşlemleri kâğıdın rastgele köşelerine yazan, basamakları atlayan öğrenci hataya davet çıkarır. Çözümü düzenli, alt alta ve okunaklı yazın. Her gün on dakikalık işlem çalışması yapın. Bir ay sonra hem hızınızın arttığını hem de o cümleyi daha az kurduğunuzu göreceksiniz."
+ },
+ "tefrika": {
+  "bolum": 13,
+  "baslik": "Yarım Kalan Problem",
+  "metin": "Bir sayfada çözümü yarıda bırakılmış bir problem vardı. Altında not: “Bugün yapamadım. Yarın yine bakacağım.” Sonraki sayfada aynı problem tekrar yazılmış, bu kez sonuna kadar çözülmüş ve yanına küçük bir yıldız konmuştu. Elif iki sayfa arasında gidip geldi. Aradaki tek fark bir gündü. O akşam çözemediği soruyu silmedi; yanına yarının tarihini yazdı."
+ },
+ "bulmaca": {
+  "tur": "HARF KARIŞIKLIĞI",
+  "yonerge": "Matematik kelimelerini bul.",
+  "satirlar": [
+   "MKENDEL  →  _ _ _ _ _ _ _",
+   "NRAO  →  _ _ _ _",
+   "KİERS  →  _ _ _ _ _",
+   "ÇAI  →  _ _ _"
+  ],
+  "cevap": "DENKLEM, ORAN, KESİR, AÇI"
+ },
+ "soru": "Bir işi 6 işçi 10 günde bitiriyor. Aynı işi 12 işçi kaç günde bitirir?",
+ "soru_cevap": "5 gün",
+ "soz": "Anlamadan çözülen soru, tekrar karşına çıkar."
+}

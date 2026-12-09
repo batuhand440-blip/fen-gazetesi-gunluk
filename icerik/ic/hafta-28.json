@@ -1,0 +1,26 @@
+{
+ "kose": {
+  "etiket": "REHBERLİK KÖŞESİ",
+  "baslik": "Sistemi Bilmeden Strateji Kurulmaz",
+  "metin": "On ikinci sınıfa gelmiş pek çok öğrenci, hangi testin puanını ne kadar etkilediğini tam bilmez. Oysa strateji buradan başlar. Hedefiniz hangi puan türüyle öğrenci alıyor? O puan türünde hangi testin ağırlığı yüksek? Okul notlarınız puanınıza ne kadar katkı veriyor? Bu soruların cevabını bilen öğrenci, zamanını en çok karşılık alacağı yere harcar."
+ },
+ "tefrika": {
+  "bolum": 28,
+  "baslik": "Kerem'in Gecesi",
+  "metin": "Sınav yaklaştıkça Kerem'in uykusu kaçıyordu. Bir gece defteri açtı ve okul notlarıyla ilgili bir sayfa buldu: “Diplomam da puanım. Okul derslerini bırakmıyorum.” Kerem, ihmal ettiği yazılıları düşündü. Ertesi sabah okul çantasını her zamankinden özenli hazırladı. Elif'e yalnızca şunu söyledi: “Defter yine haklı çıktı.”"
+ },
+ "bulmaca": {
+  "tur": "EKSİK HARFLER",
+  "yonerge": "YKS kelimelerini tamamla.",
+  "satirlar": [
+   "_ T _ R _ M",
+   "P _ _ N",
+   "T _ R C _ H",
+   "D _ P L _ M _"
+  ],
+  "cevap": "OTURUM, PUAN, TERCİH, DİPLOMA"
+ },
+ "soru": "İstiklal Marşı'nın şairi kimdir?",
+ "soru_cevap": "Mehmet Akif Ersoy",
+ "soz": "Oyunun kuralını bilen, hamlesini de bilir."
+}

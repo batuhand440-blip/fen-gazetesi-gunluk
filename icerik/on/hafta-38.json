@@ -1,0 +1,27 @@
+{
+ "bolum": "SON SAYI",
+ "baslik": [
+  "Başarı Burada",
+  "Başlıyor"
+ ],
+ "spot": "Fen Bilimleri Gazetesi'nin dönem finali: teşekkürler, yeni kayıtlar ve ilk sayfa.",
+ "rakam": {
+  "sayi": "200",
+  "alt": "SAYI · BİR DÖNEM",
+  "not": "8 Aralık'tan 25 Haziran'a her gün bir sayı."
+ },
+ "bolumler": [
+  [
+   "TEŞEKKÜRLER",
+   "Öğrencilerimize, velilerimize ve on iki kişilik öğretmen kadromuza; bu dönemi birlikte yazdığımız için."
+  ],
+  [
+   "YENİ DÖNEM KAYITLARI",
+   "Bir sonraki dönem için ön kayıtlar sürüyor. Telefonla, Instagram'dan, kurumumuza gelerek ya da web sitemizden."
+  ],
+  [
+   "BİZİ TAKİP EDİN",
+   "Gelişmeler için Instagram'da @aktepefenbilimleri, her türlü soru için WhatsApp hattımız açık."
+  ]
+ ]
+}

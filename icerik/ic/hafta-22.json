@@ -1,0 +1,26 @@
+{
+ "kose": {
+  "etiket": "PDR KÖŞESİ",
+  "baslik": "Bölüm Seçmek, Kendini Tanımakla Başlar",
+  "metin": "Her yıl pek çok öğrenci puanını görmeden önce bölüm seçmeye çalışır; ama doğru soru önce “ne yapmaktan keyif alırım?” olmalıdır. İlgi alanı, kişilik ve yetenek aynı yerde buluştuğunda motivasyon da kalıcı olur. Envanterler kesin hüküm vermez, yön gösterir. Sonuçlarınızı bir rehber öğretmenle konuşmak, onların anlamını netleştirir. Meslek yarışta kazanılan bir ödül değil, uzun süre yaşanacak bir hayattır."
+ },
+ "tefrika": {
+  "bolum": 22,
+  "baslik": "Holland",
+  "metin": "Kerem envanteri çözdü. Sonuçlar ekrana düştüğünde en yüksek puan “araştırmacı” tipindeydi. Şaşırmadı. Elif defteri açıp sol alt köşeyi gösterdi: o da bir envanter sonucu yapıştırılmıştı. Tipi aynıydı. “Defterin sahibi araştırmacıymış,” dedi Elif. “Bir yerde, bir laboratuvarda çalışıyor olabilir.” Kerem ilk kez geleceğini hayal edebildi."
+ },
+ "bulmaca": {
+  "tur": "EKSİK HARFLER",
+  "yonerge": "Meslek ve gelecek kelimelerini tamamla.",
+  "satirlar": [
+   "M _ S L _ K",
+   "K _ R _ Y _ R",
+   "_ L G _",
+   "H _ D _ F"
+  ],
+  "cevap": "MESLEK, KARİYER, İLGİ, HEDEF"
+ },
+ "soru": "Türkiye'nin en büyük gölü hangisidir?",
+ "soru_cevap": "Van Gölü",
+ "soz": "Ne olacağını değil, ne yapmaktan keyif alacağını sor."
+}

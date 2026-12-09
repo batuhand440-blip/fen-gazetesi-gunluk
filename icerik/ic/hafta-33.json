@@ -1,0 +1,26 @@
+{
+ "kose": {
+  "etiket": "FELSEFE KÖŞESİ",
+  "baslik": "Kimse Görmezken Doğru Davranmak",
+  "metin": "Felsefede eski bir soru vardır: kimsenin görmediği yerde de doğru davranır mıyız? Deneme sınavında cevap anahtarına bakmak çok kolaydır ve kimse fark etmez. Ama o sınavın tek amacı size gerçek durumunuzu göstermektir. Kendini kandıran öğrenci, asıl sınavda yalnız kalır. Dürüstlük başkasına karşı bir görev olmadan önce, insanın kendine verdiği bir sözdür."
+ },
+ "tefrika": {
+  "bolum": 33,
+  "baslik": "Kolay Yol",
+  "metin": "Kerem bir deneme öncesi cevap anahtarının ortalıkta dolaştığını duymuştu. Zeynep'e yarı şaka sordu: “Siz hiç bakmadınız mı?” Zeynep defteri açtı, bir sayfayı gösterdi: çok düşük bir net ve altında bir cümle. “Kötü ama benim.” Kerem sustu. Zeynep ekledi: “O düşük net bana eksiğimi gösterdi. Yalan bir net hiçbir şey göstermezdi.”"
+ },
+ "bulmaca": {
+  "tur": "HARF KARIŞIKLIĞI",
+  "yonerge": "Kurum kültürümüzün kelimelerini bul.",
+  "satirlar": [
+   "GASIY  →  _ _ _ _ _",
+   "EKME  →  _ _ _ _",
+   "TÜÜRDS  →  _ _ _ _ _ _",
+   "ARUKL  →  _ _ _ _ _"
+  ],
+  "cevap": "SAYGI, EMEK, DÜRÜST, KURAL"
+ },
+ "soru": "Dünya'nın tek doğal uydusu hangisidir?",
+ "soru_cevap": "Ay",
+ "soz": "Emek veren kazanır; kazanamasa da büyür."
+}

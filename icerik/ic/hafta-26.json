@@ -1,0 +1,32 @@
+{
+ "kose": {
+  "etiket": "KİMYA KÖŞESİ",
+  "baslik": "Zor Deneme Kötü Deneme Değildir",
+  "metin": "Bazı denemelerden düşük net çıkar ve öğrenci morali bozuk döner. Oysa zor bir deneme, bilginin sınırını gösterdiği için değerlidir. Kolay denemede fark edilmeyen eksik, zor denemede ortaya çıkar. Netinizi yalnızca kendi önceki netinizle değil, sınavın zorluğuyla birlikte değerlendirin. Önemli olan tek bir sonuç değil, aylar içindeki genel yöndür."
+ },
+ "tefrika": {
+  "bolum": 26,
+  "baslik": "Üst Raflar",
+  "metin": "Kitaplığın önüne geçtiler. Krokideki yıldızı hatırlayan Elif'ti, ama hangi köşe olduğundan emin değillerdi. Üst raflardan başladılar; kitapları tek tek çekip sayfalarını havalandırdılar. Arasından eski bir deneme kâğıdı, bir ayraç ve kurumuş bir çiçek çıktı. Yırtık sayfa yoktu. Etüt zili çaldı. Kerem tozlu ellerini pantolonuna sildi: “Yarın devam ederiz.”"
+ },
+ "bulmaca": {
+  "tur": "KELİME AVI",
+  "yonerge": "Deneme sınavı kelimeleri saklı. 6 kelimeyi bul.",
+  "izgara": [
+   "KALYAYIND",
+   "CİPOSOIVE",
+   "IETYPSKKN",
+   "YŞVAFTBZE",
+   "ĞFPAPJİYM",
+   "SKPNPÇDKE",
+   "BÜÇCDOIOŞ",
+   "UBRBKFİKP",
+   "UCYEOIÇKÜ"
+  ],
+  "alt": "DENEME · YAYIN · KİTAPÇIK · OPTİK · CEVAP · SÜRE",
+  "cevap": "Kelimeler listede verildi: DENEME, YAYIN, KİTAPÇIK, OPTİK, CEVAP, SÜRE"
+ },
+ "soru": "Periyodik tabloda simgesi “Fe” olan element hangisidir?",
+ "soru_cevap": "Demir",
+ "soz": "Zorlandığın soru, sana en çok öğreten sorudur."
+}

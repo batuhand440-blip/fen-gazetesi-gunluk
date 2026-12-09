@@ -1,0 +1,32 @@
+{
+ "kose": {
+  "etiket": "MATEMATİK KÖŞESİ",
+  "baslik": "Günde Kırk Dakikanın Hesabı",
+  "metin": "Bir öğrenci her gün yalnızca kırk dakikasını boşa harcasa bu, bir haftada dört buçuk saatten fazla eder. Bir ayda yaklaşık yirmi saat, yani iki tam günlük çalışma. Zaman büyük parçalar hâlinde kaybolmaz; küçük aralıklarla akıp gider. Servis yolunda beş kelime, teneffüste iki soru, yemekten önce bir paragraf. Küçük zamanları kullanan öğrenci, büyük zamanı kendiliğinden kazanır."
+ },
+ "tefrika": {
+  "bolum": 32,
+  "baslik": "Zeynep'in Saati",
+  "metin": "Zeynep artık haftada bir uğruyordu. Elif ona en çok merak ettiğini sordu: “Her şeye nasıl yetiştiniz?” Zeynep bileğindeki eski saati gösterdi. “Yetişmedim. Yalnızca her gün aynı saatte masaya oturdum. Canım istemese de.” Kerem araya girdi: “Motivasyon?” Zeynep güldü. “Motivasyon misafir gibidir; bazen gelir. Alışkanlık ise evde yaşar.”"
+ },
+ "bulmaca": {
+  "tur": "KELİME AVI",
+  "yonerge": "Zaman yönetimi kelimeleri saklı. 6 kelimeyi bul.",
+  "izgara": [
+   "UÜDNAMTUV",
+   "DÜZENFVHF",
+   "ÖNCELİKLH",
+   "CIÇZBNÇTE",
+   "SELAAKBBD",
+   "AOİMGELHE",
+   "ATMAEOVVF",
+   "TTHNPLANÖ",
+   "ÖÖCUBÖHGH"
+  ],
+  "alt": "ZAMAN · PLAN · SAAT · ÖNCELİK · DÜZEN · HEDEF",
+  "cevap": "Kelimeler listede verildi: ZAMAN, PLAN, SAAT, ÖNCELİK, DÜZEN, HEDEF"
+ },
+ "soru": "Saat 14.40'ta başlayan 75 dakikalık etüt saat kaçta biter?",
+ "soru_cevap": "15.55",
+ "soz": "Zamanı sen yönetmezsen, o seni yönetir."
+}

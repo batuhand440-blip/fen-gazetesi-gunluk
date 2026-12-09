@@ -133,8 +133,12 @@ def sahne_on(no, ic):
     y = 318
     s.metin(f"— {ic['bolum']} —", f("FRADM.TTF", 30), KIRMIZI, "orta", y, aralik=4)
     y += 54
+    fb = f("GeorgiaPro-CondBlack.ttf", 104)
+    olc = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+    while max(olc.textlength(b, font=fb) for b in ic["baslik"]) > X1 - X0 - 40 and fb.size > 70:
+        fb = f("GeorgiaPro-CondBlack.ttf", fb.size - 4)
     for b in ic["baslik"]:
-        s.metin(b, f("GeorgiaPro-CondBlack.ttf", 104), MUREKKEP, "orta", y, ara=0.35)
+        s.metin(b, fb, MUREKKEP, "orta", y, ara=0.35)
         y += 112
     y += 14
     s.cizgi(y, renk=CIZGI, x0=X0, x1=X1, kalin=2)
@@ -238,10 +242,10 @@ def sahne_arka(no, arka):
     s.metin("— SON SAYFA —", f("FRADM.TTF", 30), KIRMIZI, "orta", y, aralik=4)
     y += 60
     aktif = [(ad, gun, renk) for ad, gun, renk in SINAVLAR if (gun - t).days > 0]
-    gen = (X1 - X0 - (len(aktif) - 1) * 26) // len(aktif)
+    gen = (X1 - X0 - (len(aktif) - 1) * 26) // max(1, len(aktif))
     for i, (ad, gun, renk) in enumerate(aktif):
         s.ekle(sayac_kutusu(ad, (gun - t).days, renk, gen), X0 + i * (gen + 26), y, 0.3)
-    y += 150 + 34
+    y += (150 + 34) if aktif else 0
     kutular = [("GÜNÜN SORUSU", [arka["soru"]], KIRMIZI)]
     if arka.get("dunun_cevabi"):
         kutular.append(("DÜNKÜ SORUNUN CEVABI", [arka["dunun_cevabi"]], (31, 95, 139)))

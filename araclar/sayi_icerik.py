@@ -51,7 +51,7 @@ def on_icerik(no: int, tk: dict) -> dict:
     tur = r["tur"]
     if tur == "mevcut":
         return _json(IC / "on" / f"hafta-{_hafta(r['kaynak'])}.json")
-    if tur == "ozel":
+    if tur in ("ozel", "ipucu"):
         o = _json(IC / "ozel" / f"sayi-{no:03d}.json")
         on = {"bolum": o["etiket"].replace("i", "İ").replace("ı", "I").upper(), "baslik": iki_satir(o["baslik"]), "metin": o["metin"],
               "alt": o.get("alt")}
@@ -65,8 +65,11 @@ def on_icerik(no: int, tk: dict) -> dict:
     if tur == "tefrika":
         t = ic["tefrika"]
         sonraki = next((n for n in sorted(tk) if n > no and tk[n]["tur"] == "tefrika"), None)
-        alt = (f"Devamı {kisa_tarih(sayi_tarihi(sonraki))} sayısında." if sonraki
-               else "Hikâyenin devamı yakında.")
+        if t.get("son"):
+            alt = "SON. Kişi ve olaylar kurgudur."
+        else:
+            alt = (f"Devamı {kisa_tarih(sayi_tarihi(sonraki))} sayısında." if sonraki
+                   else "Hikâyenin devamı yakında.")
         return {"bolum": f"TEFRİKA · {t['bolum']}. BÖLÜM", "baslik": iki_satir(t["baslik"]),
                 "metin": t["metin"], "alt": alt}
     if tur == "bulmaca":

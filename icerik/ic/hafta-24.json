@@ -1,0 +1,27 @@
+{
+ "kose": {
+  "etiket": "REHBERLİK KÖŞESİ",
+  "baslik": "Haftalık Ayna Alışkanlığı",
+  "metin": "Başarılı öğrencilerin ortak bir alışkanlığı vardır: kendilerine düzenli olarak dönüp bakarlar. Bu bakış bir suçlama değil, bir ölçümdür. Haftada bir kez, aynı soruları aynı sakinlikle yanıtlamak, ilerlemeyi gözle görülür kılar. Altı soruluk kısa bir anket bile hangi gün düzenin bozulduğunu, hangi saatte verimin düştüğünü gösterebilir. Kendini tanıyan, kendini yönetir."
+ },
+ "tefrika": {
+  "bolum": 24,
+  "baslik": "Defterin Aynası",
+  "metin": "Defterde her cumartesi bir tablo vardı: altı satır, her satırda bir soru. “Telefon dikkatimi böldü mü?” “Planıma uydum mu?” Elif tabloya bakarken kendi telefonunu fark etti, ekranı yüz üstü çevirdi. “Ben de başlıyorum,” dedi. Kerem güldü: “Tam bir takipçi oldun.” Elif başını kaldırdı. “Hayır, yalnızca defterin sahibi gibi olmak istiyorum.”"
+ },
+ "bulmaca": {
+  "tur": "ŞİFRE ÇÖZ",
+  "yonerge": "Sayılar alfabedeki sırayı gösterir (A=1 … Z=29).",
+  "kutular": [
+   "29",
+   "1",
+   "16",
+   "1",
+   "17"
+  ],
+  "cevap": "ZAMAN"
+ },
+ "soru": "Kurtuluş Savaşı'nın başlangıcı sayılan Samsun'a çıkış hangi tarihte olmuştur?",
+ "soru_cevap": "19 Mayıs 1919",
+ "soz": "Kendine dürüstçe bakmak, değişmenin ilk adımıdır."
+}

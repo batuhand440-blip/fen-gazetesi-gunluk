@@ -1,0 +1,26 @@
+{
+ "kose": {
+  "etiket": "TÜRKÇE KÖŞESİ",
+  "baslik": "Soruyu Okumak da Bir Derstir",
+  "metin": "Fen sorusunu yanlış yapan öğrencinin sorunu bazen fen değildir; soruyu sonuna kadar okumamıştır. “Hangisi söylenemez”, “en az”, “yalnızca” gibi küçük ifadeler cevabı tümüyle değiştirir. Bu ifadelerin altını çizmek basit ama etkili bir alışkanlıktır. Okuma hızı ise bir günde kazanılmaz; her gün okuyan öğrencide kendiliğinden gelişir. Kitap okumayı ders çalışmanın dışında değil, tam ortasında görün."
+ },
+ "tefrika": {
+  "bolum": 14,
+  "baslik": "Kitap Listesi",
+  "metin": "Defterin arka sayfalarından birinde uzun bir liste vardı: okunan kitaplar. Her satırın yanında bir tarih, bazılarının yanında tek kelimelik yorumlar: “sevdim”, “zor”, “bir daha”. Kerem saydı; yirmi üç kitap. “Sınava hazırlanırken bunlara nasıl vakit bulmuş?” diye sordu. Elif listenin altındaki notu gösterdi: “Her gece yirmi sayfa. Yorgun olsam da.”"
+ },
+ "bulmaca": {
+  "tur": "EKSİK HARFLER",
+  "yonerge": "Türkçe dersinin kelimelerini tamamla.",
+  "satirlar": [
+   "P _ R _ G R _ F",
+   "C _ M L _",
+   "K _ T _ P",
+   "_ N L _ M"
+  ],
+  "cevap": "PARAGRAF, CÜMLE, KİTAP, ANLAM"
+ },
+ "soru": "“Siyah” kelimesinin eş anlamlısı nedir?",
+ "soru_cevap": "Kara",
+ "soz": "Okumak, başkasının yıllarını birkaç saatte öğrenmektir."
+}

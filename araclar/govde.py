@@ -37,7 +37,7 @@ def metin_blok(metin, gen, stil, alt=None, imza=None):
     ic_x = 36 if stil.get("kart") else 0
     ig = gen - 2 * ic_x
     satirlar, ilk = [], None
-    if stil.get("ilk_harf") and metin:
+    if stil.get("ilk_harf") and metin and metin[0].isalpha():
         ilk, metin = metin[0], metin[1:]
         fi = f(stil["kalin"], int(sat * 2.6))
         ilk_gen = int(ImageDraw.Draw(Image.new("RGB", (1, 1))).textlength(ilk, font=fi)) + 14

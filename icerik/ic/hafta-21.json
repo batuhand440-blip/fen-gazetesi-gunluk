@@ -1,0 +1,27 @@
+{
+ "kose": {
+  "etiket": "FİZİK KÖŞESİ",
+  "baslik": "Duran Cismi Hareket Ettirmek",
+  "metin": "Fizikte duran bir cismi harekete geçirmek, hareket hâlindeki cismi sürdürmekten daha fazla kuvvet ister. Tatil dönüşü çalışmaya başlamak da böyledir: en zor olan ilk gündür. Bu yüzden ilk hafta kendinizden büyük işler beklemeyin. Küçük ve kesin bir hedef koyun, örneğin her gün yirmi soru. Hareket başladıktan sonra hızlanmak kolaydır."
+ },
+ "tefrika": {
+  "bolum": 21,
+  "baslik": "Üçüncü El Yazısı",
+  "metin": "İkinci dönemin ilk günü Kerem defteri geri getirdi. “Bir şey buldum,” dedi. “İkinci Yarı” başlıklı bölümde iki değil, üç ayrı el yazısı vardı. Üçüncüsü küçük, dik ve çok düzenliydi. Altına tek bir harf atılmıştı: Z. Elif harfe uzun uzun baktı. “Z ile başlayan biri,” dedi. Kerem güldü: “Kurumda kaç kişi var, biliyor musun?”"
+ },
+ "bulmaca": {
+  "tur": "ŞİFRE ÇÖZ",
+  "yonerge": "Sayılar alfabedeki sırayı gösterir (A=1 … Z=29).",
+  "kutular": [
+   "24",
+   "6",
+   "16",
+   "20",
+   "18"
+  ],
+  "cevap": "TEMPO"
+ },
+ "soru": "5! (beş faktöriyel) kaçtır?",
+ "soru_cevap": "120",
+ "soz": "İlk adım en ağır olanıdır; gerisi alışkanlık."
+}

@@ -1,0 +1,27 @@
+{
+ "kose": {
+  "etiket": "FEN BİLİMLERİ KÖŞESİ",
+  "baslik": "Sekizinci Sınıfta Bahar",
+  "metin": "Bahar ayları sekizinci sınıflar için hem konuların bittiği hem de tekrarın başladığı dönemdir. Bu dönemde yeni kaynak almak yerine elinizdeki kaynakları bitirin. Yanlış yaptığınız soruları bir deftere toplayın; sınava yaklaşırken en değerli kaynağınız o defter olacak. Fen sorularında grafik ve tablo yorumuna ayrıca zaman ayırın. Deney düzeneği verilen sorularda önce neyin değiştirildiğine bakın."
+ },
+ "tefrika": {
+  "bolum": 29,
+  "baslik": "Başvuru Günü",
+  "metin": "Elif'in sınav başvurusu yapılmıştı. Annesiyle birlikte ekrandaki onay yazısına baktılar. Elif defterde aynı güne ait satırı aradı ve buldu: “Bugün başvurum yapıldı. Artık geri sayım gerçek.” Altına bir takvim çizilmiş, günler tek tek karalanmıştı. Elif kendi takvimini duvara astı. İlk kareyi karalarken eli titremedi."
+ },
+ "bulmaca": {
+  "tur": "ŞİFRE ÇÖZ",
+  "yonerge": "Sayılar alfabedeki sırayı gösterir (A=1 … Z=29).",
+  "kutular": [
+   "2",
+   "1",
+   "10",
+   "1",
+   "21"
+  ],
+  "cevap": "BAHAR"
+ },
+ "soru": "0,25 ondalık sayısı kesir olarak nasıl yazılır?",
+ "soru_cevap": "1/4",
+ "soz": "Son viraj, yavaşlama değil dikkat ister."
+}

@@ -1,0 +1,31 @@
+{
+ "bolum": "MEZUN HABERİ",
+ "baslik": [
+  "Mezunlar",
+  "Sayfası"
+ ],
+ "spot": "Mezun grubu öğrencileri için ikinci şans değil, ikinci güç.",
+ "liste": {
+  "baslik": "MEZUN PLANI",
+  "maddeler": [
+   "Eksik analizi",
+   "Konu tekrarı",
+   "Düzenli deneme",
+   "Moral ve hedef"
+  ]
+ },
+ "bolumler": [
+  [
+   "MEZUN NEDİR?",
+   "Liseyi bitirdikten sonra üniversite sınavına yeniden hazırlanan, hedefini yükseltmek isteyen öğrenciler."
+  ],
+  [
+   "PROGRAMIMIZ",
+   "Eksik analizi, konu tekrarı, deneme sınavları ve birebir takip; sınavın her aşamasına dair düzenli çalışma."
+  ],
+  [
+   "KAYIT",
+   "Mezun grubu için ön kayıt formunu web sitemizden doldurabilirsiniz."
+  ]
+ ]
+}

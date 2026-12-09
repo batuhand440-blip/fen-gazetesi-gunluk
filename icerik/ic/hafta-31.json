@@ -1,0 +1,32 @@
+{
+ "kose": {
+  "etiket": "MATEMATİK KÖŞESİ",
+  "baslik": "Temel Sağlam Olursa Çatı Güçlü Olur",
+  "metin": "Ortaokul yıllarında kurulan temel, lise boyunca bir öğrencinin neye ulaşabileceğini belirler. Çarpma tablosu, kesirler, oran-orantı gibi görünüşte küçük konular, ilerleyen yıllarda dev problemlerin parçası olur. Bu yüzden küçük yaştaki öğrencilerden hızlı değil, sağlam olmasını bekleriz. Her gün yirmi dakika düzenli çalışmak, haftada iki saat dağınık çalışmaktan daha güçlüdür."
+ },
+ "tefrika": {
+  "bolum": 31,
+  "baslik": "Zeynep Anlatıyor",
+  "metin": "Zeynep sandalyeye oturdu, defterin kapağını okşadı. “Sekizinci sınıftaydım,” dedi. “Burada, bu masada bulmuştum. Bir önceki öğrencinin notlarıyla dolu bir defterdi.” Elif ve Kerem birbirine baktı. Zeynep devam etti: “Ben de üzerine yazdım. Mezun olurken de burada bıraktım. Demek ki her yıl biri okumuş, biri eklemiş.” Defter bir kişinin değil, bir zincirindi."
+ },
+ "bulmaca": {
+  "tur": "KELİME AVI",
+  "yonerge": "Ortaokul derslerinden 6 kelime saklı.",
+  "izgara": [
+   "YRHÜFFÜKT",
+   "AİAKELİME",
+   "ZFRIRVGMB",
+   "MĞİISHIÖJ",
+   "AMTORARVI",
+   "FTAÇKÜYUH",
+   "ZEOPOUVIS",
+   "HCEFAÜMPİ",
+   "DENEYŞÇAS"
+  ],
+  "alt": "SAYI · KELİME · HARİTA · DENEY · OKUMA · YAZMA",
+  "cevap": "Kelimeler listede verildi: SAYI, KELİME, HARİTA, DENEY, OKUMA, YAZMA"
+ },
+ "soru": "Işığın boşluktaki hızı yaklaşık kaç km/s'dir?",
+ "soru_cevap": "300.000 km/s",
+ "soz": "Küçük adım atan, uzak yola çıkar."
+}

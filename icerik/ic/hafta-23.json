@@ -1,0 +1,32 @@
+{
+ "kose": {
+  "etiket": "MATEMATİK KÖŞESİ",
+  "baslik": "Net Nasıl Hesaplanır?",
+  "metin": "Net, doğru sayısından yanlışların belirli bir oranının çıkarılmasıyla bulunur. YKS'de dört yanlış, LGS'de üç yanlış bir doğruyu götürür. Bu yüzden boş bırakmak ile yanlış yapmak aynı şey değildir. Şansa bırakılan bir soru, doğru çıkarsa kazandırır, yanlış çıkarsa kaybettirir. Hangi soruyu bırakacağınızı bilmek de bir beceridir ve ancak deneme çözerek öğrenilir."
+ },
+ "tefrika": {
+  "bolum": 23,
+  "baslik": "Hedef Puan",
+  "metin": "Defterde bir sayfa vardı: “Hedef Puan.” Altında bir sayı, ama yanında hesap yapılmıştı: doğru, yanlış, net, puan. Elif sayfaya uzun uzun baktı. “Bu kişi hedefini önceden hesaplamış,” dedi. Kerem ekledi: “Hem de ulaşılabilir bir hedef.” Elif kendi netlerini sitedeki araca girdi. Hedefe uzak değildi. İlk kez içinde bir umut belirdi."
+ },
+ "bulmaca": {
+  "tur": "KELİME AVI",
+  "yonerge": "Puan ve sıralama dünyasından 6 kelime saklı.",
+  "izgara": [
+   "ÜYBÖİSEPP",
+   "NAFTİÖUUY",
+   "ENİÖHSIAB",
+   "TLDSÖCVNA",
+   "MIEOIŞMÖR",
+   "ÜŞLSĞRREA",
+   "EÜEOIRASJ",
+   "VNFÖÇCUÇK",
+   "BÖĞÖĞVÖIÇ"
+  ],
+  "alt": "PUAN · NET · DOĞRU · YANLIŞ · BARAJ · SIRA",
+  "cevap": "Kelimeler listede verildi: PUAN, NET, DOĞRU, YANLIŞ, BARAJ, SIRA"
+ },
+ "soru": "x² = 81 ve x pozitifse x kaçtır?",
+ "soru_cevap": "9",
+ "soz": "Hedefi sayıyla koy, sayıya adımlarla ulaş."
+}

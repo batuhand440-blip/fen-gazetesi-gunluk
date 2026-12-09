@@ -1,0 +1,26 @@
+{
+ "kose": {
+  "etiket": "REHBERLİK KÖŞESİ",
+  "baslik": "Dinlenmek de Programın Parçasıdır",
+  "metin": "Tatilde hiç çalışmayan öğrenci dönüşte zorlanır; her gün sekiz saat çalışmaya kalkan öğrenci ise üçüncü gün bırakır. Doğrusu ortadadır: günde iki saat, belirli bir saatte, belirli bir konu. Geri kalan zaman gerçekten sizin olsun. Suçluluk duymadan dinlenebilmek için önce günün küçük hedefini tamamlayın. Dinlenmiş bir zihin, yorgun bir zihinden çok daha hızlı yol alır."
+ },
+ "tefrika": {
+  "bolum": 20,
+  "baslik": "Tatil Nöbeti",
+  "metin": "Yarıyıl tatilinde defter sırayla ikisinde kaldı: ilk hafta Elif'te, ikinci hafta Kerem'de. Elif tatil sayfasını buldu: “Sabah iki saat, sonra gerçekten tatil.” O da öyle yaptı. Öğleden sonraları kar yağarken pencerenin önünde kitabını okudu. Defteri Kerem'e verirken içine küçük bir kâğıt sıkıştırdı: “İki konuyu bitirdim. Sıra sende.”"
+ },
+ "bulmaca": {
+  "tur": "EKSİK HARFLER",
+  "yonerge": "Tatil kelimelerini tamamla.",
+  "satirlar": [
+   "T _ T _ L",
+   "D _ N L _ N M _",
+   "_ Y K _",
+   "_ Y _ N"
+  ],
+  "cevap": "TATİL, DİNLENME, UYKU, OYUN"
+ },
+ "soru": "Bir yılda yaklaşık kaç hafta vardır?",
+ "soru_cevap": "52 hafta",
+ "soz": "İyi dinlenen, iyi başlar."
+}

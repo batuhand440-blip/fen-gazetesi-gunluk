@@ -1,0 +1,27 @@
+{
+ "kose": {
+  "etiket": "KURUM KÖŞESİ",
+  "baslik": "Karne Bir Son Değil, Bir Duraktır",
+  "metin": "Yarıyıl karnesi, çoğu zaman bir hüküm gibi okunur. Oysa o kâğıt, yalnızca şu ana kadar yapılanın özetidir. İyi giden dersler için memnuniyet, zayıf kalan dersler için plan vardır. Önemli olan, kâğıttaki sayıların öğrenciyi küçültmemesi, harekete geçirmesidir. İkinci yarıyılda herkesin elinde yeni bir fırsat var: düzen kurmak, yanlışı tekrar etmemek ve kendine güvenmek."
+ },
+ "tefrika": {
+  "bolum": 19,
+  "baslik": "Düşüş",
+  "metin": "Kerem'in notu beklediğinden düşük çıkmıştı. Etüt salonunda sessiz kaldı. Elif yanına oturdu, defteri açtı ve yüksek sesle bir satır okudu: “Düşüş, dönüm noktasıdır.” Kerem gülmeye çalıştı. “Kim yazmış bunu?” “Bilmiyorum,” dedi Elif. “Ama bence doğru söylüyor.” Birlikte bir sonraki haftanın planını yaptılar. Bu kez ikisinin el yazısı aynı sayfadaydı."
+ },
+ "bulmaca": {
+  "tur": "ŞİFRE ÇÖZ",
+  "yonerge": "Sayılar alfabedeki sırayı gösterir (A=1 … Z=29).",
+  "kutular": [
+   "14",
+   "1",
+   "21",
+   "17",
+   "6"
+  ],
+  "cevap": "KARNE"
+ },
+ "soru": "240 sayfalık bir kitabın %25'ini okuyan öğrenci kaç sayfa okumuştur?",
+ "soru_cevap": "60 sayfa",
+ "soz": "Yarı yolda durmak, yarım kalmak değildir; soluklanmaktır."
+}

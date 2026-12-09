@@ -1,0 +1,33 @@
+{
+ "kose": {
+  "etiket": "KURUM KÖŞESİ",
+  "baslik": "Defter Sizde, Sıra Sizde",
+  "metin": "Bu dönem boyunca bir kurumun nasıl bir ekip, bir aile ve bir yolculuk olduğunu birlikte gördük. Sınav sonuçları geldiğinde belki bazı hedefler tutacak, bazıları biraz daha zaman isteyecek. Ama ders çalışmayı bir düzene çevirmiş, kaygıyı yönetmeyi öğrenmiş, hatadan korkmamayı keşfetmiş bir öğrenci, sınavdan her zaman bir adım önde çıkar. Başarı, burada başlar; devamı sizde."
+ },
+ "tefrika": {
+  "bolum": 38,
+  "son": true,
+  "baslik": "Defterin Son Sayfası",
+  "metin": "Yırtık sayfada şunlar yazıyordu: “Bu defteri bulan kişiye: bu satırı okuyorsan, yalnız değilsin. Kimse yalnız çalışmaz. Defteri sen devral, bir sonrakine bırak. Başarı burada başlar.” Elif kalemini aldı, defterin ilk boş sayfasını açtı. Başına bugünün tarihini yazdı. Altına tek cümle ekledi: “Her soru bir kapıdır.” Sonra defteri, yeni bir öğrenci için masanın altına bıraktı."
+ },
+ "bulmaca": {
+  "tur": "KELİME AVI",
+  "yonerge": "Dönemin son avı: 6 kelimeyi bul.",
+  "izgara": [
+   "DEMÇFĞÇTD",
+   "ZGMHLECÇU",
+   "JHEEASNEİ",
+   "LKBLKYMHR",
+   "AĞEAEKAĞŞ",
+   "ŞZEŞŞCİLC",
+   "GNİTÖAEGH",
+   "TADMYYRKK",
+   "ZGÜİVCAIT"
+  ],
+  "alt": "BAŞARI · AZİM · EMEK · GELECEK · HAYAL · FEN",
+  "cevap": "Kelimeler listede verildi: BAŞARI, AZİM, EMEK, GELECEK, HAYAL, FEN"
+ },
+ "soru": "1 + 2 + 3 + … + 10 toplamı kaçtır?",
+ "soru_cevap": "55",
+ "soz": "Başarı burada başlar."
+}

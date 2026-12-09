@@ -1,156 +1,1592 @@
 {
  "not": "Sayı 5'ten itibaren sırayla kullanılır. Her sorunun cevabı ertesi günün son sayfasında çıkar.",
  "sorular": [
-  ["Bitkiler besinlerini hangi olayla üretir? Bu olay için hangi gaza ihtiyaç duyarlar?", "Fotosentez; karbondioksit (CO₂) gazına ihtiyaç duyarlar."],
-  ["Bir sayının 3 katının 5 fazlası 26'dır. Bu sayı kaçtır?", "7. Çünkü 3 · 7 + 5 = 26."],
-  ["Dünya kendi ekseni etrafındaki dönüşünü yaklaşık kaç saatte tamamlar?", "Yaklaşık 24 saatte. Gece ve gündüz bu dönüşle oluşur."],
-  ["Sabit 20 m/s hızla giden bir araç 3 saniyede kaç metre yol alır?", "60 metre. Yol = hız × zaman = 20 × 3."],
-  ["Bir kenarı 6 cm olan karenin alanı kaç cm²'dir?", "36 cm². Kare alanı = kenar × kenar = 6 × 6."],
-  ["Suyun kimyasal formülü nedir?", "H₂O: iki hidrojen, bir oksijen atomu."],
-  ["Ses boşlukta yayılabilir mi? Neden?", "Hayır. Ses yayılmak için madde (katı, sıvı ya da gaz) gerekir; boşlukta tanecik yoktur."],
-  ["Bir üçgenin iç açıları toplamı kaç derecedir?", "180°."],
-  ["“Kitaplık” kelimesinin kökü nedir? Aldığı ek ne tür bir ektir?", "Kök “kitap”; “-lık” yapım ekidir."],
-  ["Güneş sistemindeki en büyük gezegen hangisidir?", "Jüpiter."],
-  ["“Gözlük” kelimesinde kaç ünlü harf vardır?", "2 (ö, ü)."],
-  ["48'in %25'i kaçtır?", "12. Çünkü 48 ÷ 4 = 12."],
-  ["İnsan vücudunda kanı pompalayan organ hangisidir?", "Kalp."],
-  ["Bir canlı hücresinin “enerji santrali” olarak bilinen organeli hangisidir?", "Mitokondri."],
-  ["Mıknatısların aynı kutupları birbirini iter mi, çeker mi?", "İter. Zıt kutuplar birbirini çeker."],
-  ["3² + 4² işleminin sonucu kaçtır?", "25. Çünkü 9 + 16 = 25."],
-  ["LGS'de sayısal oturumda 40, sözel oturumda 50 soru vardır. Toplam kaç soru çözülür?", "90 soru."],
-  ["Maddenin katı hâlden doğrudan gaz hâline geçmesine ne ad verilir?", "Süblimleşme. Naftalin buna örnektir."],
-  ["Bir dikdörtgenin kısa kenarı 5 cm, uzun kenarı 8 cm'dir. Çevresi kaç cm'dir?", "26 cm. Çevre = 2 × (5 + 8)."],
-  ["2, 6, 18, 54, … dizisinin sonraki terimi kaçtır?", "162. Her terim bir öncekinin 3 katıdır."],
-  ["Ay'ın evrelerinden hangisinde Ay'ın Dünya'ya bakan yüzü tamamen aydınlıktır?", "Dolunay."],
-  ["“Göz” kelimesi “gözlükçü” kelimesine dönüşürken kaç yapım eki almıştır?", "2 yapım eki: “-lük” ve “-çü”."],
-  ["Saf su, deniz seviyesinde kaç °C'de kaynar?", "100 °C."],
-  ["(-3) · (-4) işleminin sonucu kaçtır?", "12. Aynı işaretli iki sayının çarpımı pozitiftir."],
-  ["Bitki hücresinde bulunup hayvan hücresinde bulunmayan iki yapı yazar mısın?", "Hücre duvarı ve kloroplast."],
-  ["Türkiye Cumhuriyeti hangi tarihte ilan edilmiştir?", "29 Ekim 1923."],
-  ["Bir kitabın 120 sayfasının 3/4'ünü okudun. Kaç sayfa okudun?", "90 sayfa. 120 ÷ 4 × 3 = 90."],
-  ["Işık bir aynaya 30°'lik gelme açısıyla çarparsa yansıma açısı kaç derece olur?", "30°. Gelme açısı yansıma açısına eşittir."],
-  ["Ali'nin yaşı babasının yaşının dörtte biridir. Babası 44 yaşındaysa Ali kaç yaşındadır?", "11. Çünkü 44 ÷ 4 = 11."],
-  ["Periyodik tabloda “Fe” sembolü hangi elementi gösterir?", "Demir."],
-  ["“Ağaç yaşken eğilir.” atasözü ne anlatır?", "İyi alışkanlıklar ve eğitim küçük yaşta daha kolay kazanılır."],
-  ["Kütlesi 2 kg olan bir cisme 10 N net kuvvet uygulanırsa ivmesi kaç m/s² olur?", "5 m/s². İvme = kuvvet ÷ kütle."],
-  ["1 saat kaç saniyedir?", "3600 saniye. 60 dakika × 60 saniye."],
-  ["Kalıtsal bilgiyi taşıyan molekülün kısa adı nedir?", "DNA."],
-  ["√81 + √16 işleminin sonucu kaçtır?", "13. Çünkü 9 + 4 = 13."],
-  ["Mevsimlerin oluşmasının temel sebebi nedir?", "Dünya'nın eksen eğikliği ve Güneş etrafındaki dolanımı."],
-  ["“Hızlı koşan çocuk yarışı kazandı.” cümlesinin yüklemi hangisidir?", "“Kazandı”."],
-  ["Bir sınıfta 12 kız ve 18 erkek öğrenci var. Kızların sınıfa oranı nedir?", "12/30 = 2/5."],
-  ["Asit çözeltileri turnusol kâğıdını hangi renge çevirir?", "Maviden kırmızıya."],
-  ["Bir otobüs 240 km'lik yolu 3 saatte gidiyor. Ortalama hızı kaç km/sa'dir?", "80 km/sa. 240 ÷ 3 = 80."],
-  ["Besinlerin sindirimi ağızda başlar mı, midede mi?", "Ağızda başlar; çiğneme ve tükürük sindirimi başlatır."],
-  ["7, 11, 13 ve 15 sayılarından hangisi asal değildir?", "15. Çünkü 15 = 3 × 5."],
-  ["Elektrik akımının birimi nedir?", "Amper (A)."],
-  ["“Kalem” kelimesinin çoğul hâli nedir ve hangi eki almıştır?", "“Kalemler”; “-ler” çoğul ekidir."],
-  ["Bir zarı attığında çift sayı gelme olasılığı kaçtır?", "3/6 = 1/2. Çift sayılar: 2, 4, 6."],
-  ["Depremin yer altında başladığı noktaya ne ad verilir?", "Odak (hiposantr). Yer yüzündeki en yakın noktası ise merkez üssüdür."],
-  ["2⁵ kaçtır?", "32."],
-  ["İnsanda solunum sırasında hangi gaz alınır, hangisi verilir?", "Oksijen alınır, karbondioksit verilir."],
-  ["“Bin bilsen de bir bilene danış.” atasözü ne anlatır?", "Ne kadar bilgili olursan ol, işin uzmanına danışmak gerekir."],
-  ["Bir dik üçgenin dik kenarları 6 cm ve 8 cm'dir. Hipotenüsü kaç cm'dir?", "10 cm. 6² + 8² = 100, √100 = 10."],
-  ["Sürtünme kuvveti hareketi kolaylaştırır mı, zorlaştırır mı?", "Harekete zıt yönde etki eder, yani hareketi zorlaştırır."],
-  ["Kesirleri topla: 1/2 + 1/4", "3/4."],
-  ["Yenilenebilir iki enerji kaynağı yazar mısın?", "Örneğin Güneş ve rüzgâr enerjisi."],
-  ["“Okul” kelimesi kaç heceden oluşur?", "2 hece: o-kul."],
-  ["Bir sayının yarısının 7 fazlası 15'tir. Bu sayı kaçtır?", "16. Yarısı 8 olmalı, sayı 16."],
-  ["Kan grubu olarak “genel verici” hangisidir?", "0 Rh(-)."],
-  ["Bir saatteki akrep ile yelkovan saat 3.00'te kaç derecelik açı yapar?", "90°."],
-  ["Basınç, aynı kuvvet daha küçük bir yüzeye uygulanırsa artar mı, azalır mı?", "Artar. Basınç = kuvvet ÷ yüzey alanı."],
-  ["“Çalışkan” kelimesi isim mi, sıfat mı?", "Genellikle sıfattır (çalışkan öğrenci); tek başına kullanıldığında adlaşabilir."],
-  ["5 kalem 40 TL ise 8 kalem kaç TL'dir?", "64 TL. Bir kalem 8 TL."],
-  ["Canlıların besin zincirinde ilk halkayı genellikle kimler oluşturur?", "Üreticiler, yani bitkiler ve fotosentez yapan canlılar."],
-  ["0,5 + 0,25 işleminin sonucu kaçtır?", "0,75."],
-  ["Gölgelerin oluşmasının sebebi nedir?", "Işığın doğrusal yolla yayılması ve saydam olmayan cisimlerden geçememesi."],
-  ["“Rüzgâr eken fırtına biçer.” atasözünün anlamı nedir?", "Kötülük yapan, daha büyük kötülükle karşılaşır."],
-  ["Bir küpün kaç yüzü vardır?", "6 yüzü vardır."],
-  ["DNA'nın yapı birimine ne ad verilir?", "Nükleotit."],
-  ["15 ile 20'nin en küçük ortak katı (EKOK) kaçtır?", "60."],
-  ["Hâl değişimi sırasında saf maddelerin sıcaklığı değişir mi?", "Değişmez; hâl değişimi boyunca sıcaklık sabit kalır."],
-  ["“Yağmur yağınca yollar ıslandı.” cümlesinde sebep hangi sözcük grubuyla verilmiştir?", "“Yağmur yağınca”."],
-  ["Bir kumbarada 25 kuruşluklardan 12 tane var. Toplam kaç TL eder?", "3 TL. 12 × 0,25 = 3."],
-  ["Dünya'ya en yakın yıldız hangisidir?", "Güneş."],
-  ["Bir sınavda 20 sorudan 15'ini doğru yaptın. Başarı yüzden kaçtır?", "%75. 15 ÷ 20 = 0,75."],
-  ["Bitkilerde suyu kökten yapraklara taşıyan yapıya ne denir?", "Odun boruları (ksilem)."],
-  ["“Öğrenmenin yaşı yoktur.” cümlesi öznel mi, nesnel mi?", "Özneldir; bir görüş bildirir."],
-  ["10'un 3 katından 4 eksik sayı kaçtır?", "26."]
+  [
+   "Bitkiler besinlerini hangi olayla üretir? Bu olay için hangi gaza ihtiyaç duyarlar?",
+   "Fotosentez; karbondioksit (CO₂) gazına ihtiyaç duyarlar."
+  ],
+  [
+   "Bir sayının 3 katının 5 fazlası 26'dır. Bu sayı kaçtır?",
+   "7. Çünkü 3 · 7 + 5 = 26."
+  ],
+  [
+   "Dünya kendi ekseni etrafındaki dönüşünü yaklaşık kaç saatte tamamlar?",
+   "Yaklaşık 24 saatte. Gece ve gündüz bu dönüşle oluşur."
+  ],
+  [
+   "Sabit 20 m/s hızla giden bir araç 3 saniyede kaç metre yol alır?",
+   "60 metre. Yol = hız × zaman = 20 × 3."
+  ],
+  [
+   "Bir kenarı 6 cm olan karenin alanı kaç cm²'dir?",
+   "36 cm². Kare alanı = kenar × kenar = 6 × 6."
+  ],
+  [
+   "Suyun kimyasal formülü nedir?",
+   "H₂O: iki hidrojen, bir oksijen atomu."
+  ],
+  [
+   "Ses boşlukta yayılabilir mi? Neden?",
+   "Hayır. Ses yayılmak için madde (katı, sıvı ya da gaz) gerekir; boşlukta tanecik yoktur."
+  ],
+  [
+   "Bir üçgenin iç açıları toplamı kaç derecedir?",
+   "180°."
+  ],
+  [
+   "“Kitaplık” kelimesinin kökü nedir? Aldığı ek ne tür bir ektir?",
+   "Kök “kitap”; “-lık” yapım ekidir."
+  ],
+  [
+   "Güneş sistemindeki en büyük gezegen hangisidir?",
+   "Jüpiter."
+  ],
+  [
+   "“Gözlük” kelimesinde kaç ünlü harf vardır?",
+   "2 (ö, ü)."
+  ],
+  [
+   "48'in %25'i kaçtır?",
+   "12. Çünkü 48 ÷ 4 = 12."
+  ],
+  [
+   "İnsan vücudunda kanı pompalayan organ hangisidir?",
+   "Kalp."
+  ],
+  [
+   "Bir canlı hücresinin “enerji santrali” olarak bilinen organeli hangisidir?",
+   "Mitokondri."
+  ],
+  [
+   "Mıknatısların aynı kutupları birbirini iter mi, çeker mi?",
+   "İter. Zıt kutuplar birbirini çeker."
+  ],
+  [
+   "3² + 4² işleminin sonucu kaçtır?",
+   "25. Çünkü 9 + 16 = 25."
+  ],
+  [
+   "LGS'de sayısal oturumda 40, sözel oturumda 50 soru vardır. Toplam kaç soru çözülür?",
+   "90 soru."
+  ],
+  [
+   "Maddenin katı hâlden doğrudan gaz hâline geçmesine ne ad verilir?",
+   "Süblimleşme. Naftalin buna örnektir."
+  ],
+  [
+   "Bir dikdörtgenin kısa kenarı 5 cm, uzun kenarı 8 cm'dir. Çevresi kaç cm'dir?",
+   "26 cm. Çevre = 2 × (5 + 8)."
+  ],
+  [
+   "2, 6, 18, 54, … dizisinin sonraki terimi kaçtır?",
+   "162. Her terim bir öncekinin 3 katıdır."
+  ],
+  [
+   "Ay'ın evrelerinden hangisinde Ay'ın Dünya'ya bakan yüzü tamamen aydınlıktır?",
+   "Dolunay."
+  ],
+  [
+   "“Göz” kelimesi “gözlükçü” kelimesine dönüşürken kaç yapım eki almıştır?",
+   "2 yapım eki: “-lük” ve “-çü”."
+  ],
+  [
+   "Saf su, deniz seviyesinde kaç °C'de kaynar?",
+   "100 °C."
+  ],
+  [
+   "(-3) · (-4) işleminin sonucu kaçtır?",
+   "12. Aynı işaretli iki sayının çarpımı pozitiftir."
+  ],
+  [
+   "Bitki hücresinde bulunup hayvan hücresinde bulunmayan iki yapı yazar mısın?",
+   "Hücre duvarı ve kloroplast."
+  ],
+  [
+   "Türkiye Cumhuriyeti hangi tarihte ilan edilmiştir?",
+   "29 Ekim 1923."
+  ],
+  [
+   "Bir kitabın 120 sayfasının 3/4'ünü okudun. Kaç sayfa okudun?",
+   "90 sayfa. 120 ÷ 4 × 3 = 90."
+  ],
+  [
+   "Işık bir aynaya 30°'lik gelme açısıyla çarparsa yansıma açısı kaç derece olur?",
+   "30°. Gelme açısı yansıma açısına eşittir."
+  ],
+  [
+   "Ali'nin yaşı babasının yaşının dörtte biridir. Babası 44 yaşındaysa Ali kaç yaşındadır?",
+   "11. Çünkü 44 ÷ 4 = 11."
+  ],
+  [
+   "Periyodik tabloda “Fe” sembolü hangi elementi gösterir?",
+   "Demir."
+  ],
+  [
+   "“Ağaç yaşken eğilir.” atasözü ne anlatır?",
+   "İyi alışkanlıklar ve eğitim küçük yaşta daha kolay kazanılır."
+  ],
+  [
+   "Kütlesi 2 kg olan bir cisme 10 N net kuvvet uygulanırsa ivmesi kaç m/s² olur?",
+   "5 m/s². İvme = kuvvet ÷ kütle."
+  ],
+  [
+   "1 saat kaç saniyedir?",
+   "3600 saniye. 60 dakika × 60 saniye."
+  ],
+  [
+   "Kalıtsal bilgiyi taşıyan molekülün kısa adı nedir?",
+   "DNA."
+  ],
+  [
+   "√81 + √16 işleminin sonucu kaçtır?",
+   "13. Çünkü 9 + 4 = 13."
+  ],
+  [
+   "Mevsimlerin oluşmasının temel sebebi nedir?",
+   "Dünya'nın eksen eğikliği ve Güneş etrafındaki dolanımı."
+  ],
+  [
+   "“Hızlı koşan çocuk yarışı kazandı.” cümlesinin yüklemi hangisidir?",
+   "“Kazandı”."
+  ],
+  [
+   "Bir sınıfta 12 kız ve 18 erkek öğrenci var. Kızların sınıfa oranı nedir?",
+   "12/30 = 2/5."
+  ],
+  [
+   "Asit çözeltileri turnusol kâğıdını hangi renge çevirir?",
+   "Maviden kırmızıya."
+  ],
+  [
+   "Bir otobüs 240 km'lik yolu 3 saatte gidiyor. Ortalama hızı kaç km/sa'dir?",
+   "80 km/sa. 240 ÷ 3 = 80."
+  ],
+  [
+   "Besinlerin sindirimi ağızda başlar mı, midede mi?",
+   "Ağızda başlar; çiğneme ve tükürük sindirimi başlatır."
+  ],
+  [
+   "7, 11, 13 ve 15 sayılarından hangisi asal değildir?",
+   "15. Çünkü 15 = 3 × 5."
+  ],
+  [
+   "Elektrik akımının birimi nedir?",
+   "Amper (A)."
+  ],
+  [
+   "“Kalem” kelimesinin çoğul hâli nedir ve hangi eki almıştır?",
+   "“Kalemler”; “-ler” çoğul ekidir."
+  ],
+  [
+   "Bir zarı attığında çift sayı gelme olasılığı kaçtır?",
+   "3/6 = 1/2. Çift sayılar: 2, 4, 6."
+  ],
+  [
+   "Depremin yer altında başladığı noktaya ne ad verilir?",
+   "Odak (hiposantr). Yer yüzündeki en yakın noktası ise merkez üssüdür."
+  ],
+  [
+   "2⁵ kaçtır?",
+   "32."
+  ],
+  [
+   "İnsanda solunum sırasında hangi gaz alınır, hangisi verilir?",
+   "Oksijen alınır, karbondioksit verilir."
+  ],
+  [
+   "“Bin bilsen de bir bilene danış.” atasözü ne anlatır?",
+   "Ne kadar bilgili olursan ol, işin uzmanına danışmak gerekir."
+  ],
+  [
+   "Bir dik üçgenin dik kenarları 6 cm ve 8 cm'dir. Hipotenüsü kaç cm'dir?",
+   "10 cm. 6² + 8² = 100, √100 = 10."
+  ],
+  [
+   "Sürtünme kuvveti hareketi kolaylaştırır mı, zorlaştırır mı?",
+   "Harekete zıt yönde etki eder, yani hareketi zorlaştırır."
+  ],
+  [
+   "Kesirleri topla: 1/2 + 1/4",
+   "3/4."
+  ],
+  [
+   "Yenilenebilir iki enerji kaynağı yazar mısın?",
+   "Örneğin Güneş ve rüzgâr enerjisi."
+  ],
+  [
+   "“Okul” kelimesi kaç heceden oluşur?",
+   "2 hece: o-kul."
+  ],
+  [
+   "Bir sayının yarısının 7 fazlası 15'tir. Bu sayı kaçtır?",
+   "16. Yarısı 8 olmalı, sayı 16."
+  ],
+  [
+   "Kan grubu olarak “genel verici” hangisidir?",
+   "0 Rh(-)."
+  ],
+  [
+   "Bir saatteki akrep ile yelkovan saat 3.00'te kaç derecelik açı yapar?",
+   "90°."
+  ],
+  [
+   "Basınç, aynı kuvvet daha küçük bir yüzeye uygulanırsa artar mı, azalır mı?",
+   "Artar. Basınç = kuvvet ÷ yüzey alanı."
+  ],
+  [
+   "“Çalışkan” kelimesi isim mi, sıfat mı?",
+   "Genellikle sıfattır (çalışkan öğrenci); tek başına kullanıldığında adlaşabilir."
+  ],
+  [
+   "5 kalem 40 TL ise 8 kalem kaç TL'dir?",
+   "64 TL. Bir kalem 8 TL."
+  ],
+  [
+   "Canlıların besin zincirinde ilk halkayı genellikle kimler oluşturur?",
+   "Üreticiler, yani bitkiler ve fotosentez yapan canlılar."
+  ],
+  [
+   "0,5 + 0,25 işleminin sonucu kaçtır?",
+   "0,75."
+  ],
+  [
+   "Gölgelerin oluşmasının sebebi nedir?",
+   "Işığın doğrusal yolla yayılması ve saydam olmayan cisimlerden geçememesi."
+  ],
+  [
+   "“Rüzgâr eken fırtına biçer.” atasözünün anlamı nedir?",
+   "Kötülük yapan, daha büyük kötülükle karşılaşır."
+  ],
+  [
+   "Bir küpün kaç yüzü vardır?",
+   "6 yüzü vardır."
+  ],
+  [
+   "DNA'nın yapı birimine ne ad verilir?",
+   "Nükleotit."
+  ],
+  [
+   "15 ile 20'nin en küçük ortak katı (EKOK) kaçtır?",
+   "60."
+  ],
+  [
+   "Hâl değişimi sırasında saf maddelerin sıcaklığı değişir mi?",
+   "Değişmez; hâl değişimi boyunca sıcaklık sabit kalır."
+  ],
+  [
+   "“Yağmur yağınca yollar ıslandı.” cümlesinde sebep hangi sözcük grubuyla verilmiştir?",
+   "“Yağmur yağınca”."
+  ],
+  [
+   "Bir kumbarada 25 kuruşluklardan 12 tane var. Toplam kaç TL eder?",
+   "3 TL. 12 × 0,25 = 3."
+  ],
+  [
+   "Dünya'ya en yakın yıldız hangisidir?",
+   "Güneş."
+  ],
+  [
+   "Bir sınavda 20 sorudan 15'ini doğru yaptın. Başarı yüzden kaçtır?",
+   "%75. 15 ÷ 20 = 0,75."
+  ],
+  [
+   "Bitkilerde suyu kökten yapraklara taşıyan yapıya ne denir?",
+   "Odun boruları (ksilem)."
+  ],
+  [
+   "“Öğrenmenin yaşı yoktur.” cümlesi öznel mi, nesnel mi?",
+   "Özneldir; bir görüş bildirir."
+  ],
+  [
+   "10'un 3 katından 4 eksik sayı kaçtır?",
+   "26."
+  ],
+  [
+   "Suyun deniz seviyesindeki kaynama sıcaklığı kaç °C'dir?",
+   "100 °C."
+  ],
+  [
+   "“Göz” kelimesinin mecaz anlamda kullanıldığı bir örnek: “Evin en güzel gözü burası.” Burada “göz” ne anlama gelir?",
+   "Oda, bölme."
+  ],
+  [
+   "2³ + 3² işleminin sonucu kaçtır?",
+   "17. Çünkü 8 + 9 = 17."
+  ],
+  [
+   "Türkiye Büyük Millet Meclisi hangi tarihte açılmıştır?",
+   "23 Nisan 1920."
+  ],
+  [
+   "“Apple” kelimesinin Türkçe karşılığı nedir?",
+   "Elma."
+  ],
+  [
+   "Bir dikdörtgenin kısa kenarı 4 cm, uzun kenarı 9 cm'dir. Alanı kaç cm²'dir?",
+   "36 cm²."
+  ],
+  [
+   "Maddenin katı hâlden doğrudan gaz hâline geçmesine ne denir?",
+   "Süblimleşme."
+  ],
+  [
+   "Türkiye'nin en uzun nehri hangisidir?",
+   "Kızılırmak."
+  ],
+  [
+   "%20'si 30 olan sayı kaçtır?",
+   "150."
+  ],
+  [
+   "Mıknatısın aynı kutupları birbirini iter mi, çeker mi?",
+   "İter."
+  ],
+  [
+   "“Kitap” kelimesi isim mi, sıfat mı, fiil mi?",
+   "İsimdir."
+  ],
+  [
+   "Cumhuriyet hangi tarihte ilan edilmiştir?",
+   "29 Ekim 1923."
+  ],
+  [
+   "Bir sayının yarısının 7 fazlası 19'dur. Bu sayı kaçtır?",
+   "24. Çünkü 24 ÷ 2 + 7 = 19."
+  ],
+  [
+   "Ses boşlukta yayılabilir mi?",
+   "Hayır. Ses yayılmak için bir maddeye (ortama) ihtiyaç duyar."
+  ],
+  [
+   "“Yağmur yağınca yollar ıslandı.” cümlesinde neden-sonuç ilişkisi var mıdır?",
+   "Evet. Yağmurun yağması neden, yolların ıslanması sonuçtur."
+  ],
+  [
+   "DNA hücrenin hangi bölümünde bulunur? (Hayvan hücresi)",
+   "Çekirdekte (az miktarda mitokondride de bulunur)."
+  ],
+  [
+   "Mustafa Kemal Atatürk'ün “Nutuk”u ilk kez hangi yıl okunmuştur?",
+   "1927."
+  ],
+  [
+   "“I ___ a student.” cümlesinde boşluğa hangi kelime gelir?",
+   "am."
+  ],
+  [
+   "Dünya'nın Güneş etrafındaki bir turu yaklaşık ne kadar sürer?",
+   "Yaklaşık 365 gün (bir yıl)."
+  ],
+  [
+   "Asit ve bazın tepkimesine ne ad verilir?",
+   "Nötrleşme tepkimesi."
+  ],
+  [
+   "“Damlaya damlaya göl olur.” atasözü ne anlatır?",
+   "Küçük birikimler zamanla büyük sonuçlar doğurur."
+  ],
+  [
+   "Bir saatte 60 km yol alan araç 2,5 saatte kaç km yol alır?",
+   "150 km."
+  ],
+  [
+   "Akciğerlerimizde kana geçen gaz hangisidir?",
+   "Oksijen."
+  ],
+  [
+   "Malazgirt Savaşı hangi yılda yapılmıştır?",
+   "1071."
+  ],
+  [
+   "√144 kaçtır?",
+   "12."
+  ],
+  [
+   "“Hızlıca” kelimesi hangi tür kelimedir?",
+   "Zarftır (belirteç); fiilin nasıl yapıldığını anlatır."
+  ],
+  [
+   "Bir paranın iki kez atılmasında iki kez yazı gelme olasılığı kaçtır?",
+   "1/4."
+  ],
+  [
+   "Bitki hücresinde olup hayvan hücresinde olmayan yapılardan biri nedir?",
+   "Hücre duvarı (ya da kloroplast)."
+  ],
+  [
+   "İstanbul hangi yılda fethedilmiştir?",
+   "1453."
+  ],
+  [
+   "“Yesterday” kelimesi hangi zamanı anlatır?",
+   "Geçmiş zamanı: dün."
+  ],
+  [
+   "Ardışık iki doğal sayının toplamı 41'dir. Büyük olan kaçtır?",
+   "21."
+  ],
+  [
+   "Suyun donma sıcaklığı kaç °C'dir?",
+   "0 °C."
+  ],
+  [
+   "Ekvator'a yaklaştıkça sıcaklık genel olarak artar mı, azalır mı?",
+   "Artar."
+  ],
+  [
+   "“Sabır acıdır, meyvesi tatlıdır.” cümlesinde karşıtlık var mıdır?",
+   "Evet: acı ve tatlı karşıt anlamlıdır."
+  ],
+  [
+   "3/4 + 1/8 işleminin sonucu kaçtır?",
+   "7/8."
+  ],
+  [
+   "Işığın düz bir yüzeyden geri dönmesine ne denir?",
+   "Yansıma."
+  ],
+  [
+   "Lozan Antlaşması hangi yıl imzalanmıştır?",
+   "1923."
+  ],
+  [
+   "Bir karenin bir kenarı 7 cm ise çevresi kaç cm'dir?",
+   "28 cm."
+  ],
+  [
+   "Sindirim en çok hangi organda tamamlanır?",
+   "İnce bağırsakta."
+  ],
+  [
+   "“Ev” kelimesinin çoğulu nasıl yazılır?",
+   "Evler."
+  ],
+  [
+   "Saatte 4 km yürüyen biri 10 km'yi kaç saatte yürür?",
+   "2,5 saatte."
+  ],
+  [
+   "Periyodik tabloda “O” simgesi hangi elementi gösterir?",
+   "Oksijen."
+  ],
+  [
+   "Türkiye'nin en yüksek dağı hangisidir?",
+   "Ağrı Dağı."
+  ],
+  [
+   "x + 3 = 2x − 5 ise x kaçtır?",
+   "8."
+  ],
+  [
+   "Kuvvetin birimi nedir?",
+   "Newton (N)."
+  ],
+  [
+   "“Göz kulak olmak” deyimi ne anlama gelir?",
+   "Korumak, gözetmek."
+  ],
+  [
+   "Bir sınıftaki 30 öğrencinin 2/5'i kızdır. Kaç kız öğrenci vardır?",
+   "12."
+  ],
+  [
+   "Ay'ın kendi ışığı var mıdır?",
+   "Hayır. Ay, Güneş'ten aldığı ışığı yansıtır."
+  ],
+  [
+   "Sakarya Meydan Muharebesi hangi yıl yapılmıştır?",
+   "1921."
+  ],
+  [
+   "“She ___ to school every day.” boşluğa “go” fiilinin hangi hâli gelir?",
+   "goes."
+  ],
+  [
+   "Bir üçgenin iki açısı 50° ve 60° ise üçüncü açı kaç derecedir?",
+   "70°."
+  ],
+  [
+   "Canlıların kalıtsal özelliklerini taşıyan birimlere ne denir?",
+   "Gen."
+  ],
+  [
+   "“Kalem kılıçtan keskindir.” sözünde anlatılmak istenen nedir?",
+   "Yazının, düşüncenin gücü zor kullanmaktan daha etkilidir."
+  ],
+  [
+   "5 kalemi 40 TL olan kalemlerden 8 tanesi kaç TL'dir?",
+   "64 TL."
+  ],
+  [
+   "Basıncın birimi nedir?",
+   "Pascal (Pa)."
+  ],
+  [
+   "TBMM'nin ilk başkanı kimdir?",
+   "Mustafa Kemal Atatürk."
+  ],
+  [
+   "0,6 ile 0,25'in toplamı kaçtır?",
+   "0,85."
+  ],
+  [
+   "Yer kabuğunun hareketleri sonucu oluşan sarsıntılara ne denir?",
+   "Deprem."
+  ],
+  [
+   "“Kitapları masaya koydum.” cümlesinde yüklem nedir?",
+   "Koydum."
+  ],
+  [
+   "Bir altıgenin iç açıları toplamı kaç derecedir?",
+   "720 derece."
+  ],
+  [
+   "Fotosentez sonucunda bitkiler havaya hangi gazı verir?",
+   "Oksijen."
+  ],
+  [
+   "Kurtuluş Savaşı'nın son büyük taarruzu hangi adı taşır?",
+   "Büyük Taarruz (1922)."
+  ],
+  [
+   "“Library” kelimesinin Türkçe karşılığı nedir?",
+   "Kütüphane."
+  ],
+  [
+   "Bir sayının 4 katı 52 ise bu sayının yarısı kaçtır?",
+   "6,5."
+  ],
+  [
+   "Elektrik enerjisini ışık enerjisine dönüştüren basit bir araç örneği verin.",
+   "Ampul."
+  ],
+  [
+   "Türkiye kaç coğrafi bölgeye ayrılır?",
+   "7 bölgeye."
+  ],
+  [
+   "“Bilmek” fiilinin geniş zaman 3. tekil şahıs çekimi nedir?",
+   "Bilir."
+  ],
+  [
+   "(−3) × (−4) kaçtır?",
+   "12."
+  ],
+  [
+   "Böbreklerin temel görevi nedir?",
+   "Kanı süzüp atık maddeleri idrar olarak vücuttan uzaklaştırmak."
+  ],
+  [
+   "Saltanat hangi yıl kaldırılmıştır?",
+   "1922."
+  ],
+  [
+   "Bir dairenin yarıçapı 5 cm ise çapı kaç cm'dir?",
+   "10 cm."
+  ],
+  [
+   "Hâl değişimi sırasında saf maddenin sıcaklığı değişir mi?",
+   "Hayır, hâl değişimi süresince sabit kalır."
+  ],
+  [
+   "“Her yokuşun bir inişi vardır.” sözü hangi duyguyu verir?",
+   "Umut: zor günlerin ardından kolay günler gelir."
+  ],
+  [
+   "“Tomorrow” kelimesinin anlamı nedir?",
+   "Yarın."
+  ],
+  [
+   "2, 5, 8, 11, … dizisinin sonraki terimi kaçtır?",
+   "14."
+  ],
+  [
+   "Yoğunluğu sudan küçük olan cisimler suda batar mı, yüzer mi?",
+   "Yüzer."
+  ],
+  [
+   "Harf İnkılabı (yeni Türk harfleri) hangi yıl kabul edilmiştir?",
+   "1928."
+  ],
+  [
+   "Bir haftada kaç saat vardır?",
+   "168 saat."
+  ],
+  [
+   "Kemiklerin sağlıklı gelişimi için en önemli minerallerden biri hangisidir?",
+   "Kalsiyum."
+  ],
+  [
+   "“Okul yolu uzun, ama keyifli.” cümlesindeki bağlaç hangisidir?",
+   "Ama."
+  ],
+  [
+   "Bir dik üçgende dik kenarlar 6 ve 8 cm ise hipotenüs kaç cm'dir?",
+   "10 cm."
+  ],
+  [
+   "Atmosferin büyük kısmını oluşturan gaz hangisidir?",
+   "Azot (yaklaşık %78)."
+  ],
+  [
+   "Soyadı Kanunu hangi yıl çıkarılmıştır?",
+   "1934."
+  ],
+  [
+   "“Where ___ you from?” boşluğa ne gelir?",
+   "are."
+  ],
+  [
+   "1 kilogram kaç gramdır?",
+   "1000 gram."
+  ],
+  [
+   "Kalıtımın babası olarak bilinen bilim insanı kimdir?",
+   "Gregor Mendel."
+  ],
+  [
+   "Bir işin 1/3'ü bir günde biterse tamamı kaç günde biter?",
+   "3 günde."
+  ],
+  [
+   "Yer çekimi ivmesi yaklaşık kaç m/s²'dir?",
+   "Yaklaşık 9,8 m/s²."
+  ],
+  [
+   "Türkiye'nin başkenti hangi yıl Ankara olmuştur?",
+   "1923 (13 Ekim 1923)."
+  ],
+  [
+   "Bir torbada 3 kırmızı, 5 mavi top var. Rastgele çekilen topun kırmızı olma olasılığı kaçtır?",
+   "3/8."
+  ],
+  [
+   "Bitkilerde su ve mineralleri topraktan alan organ hangisidir?",
+   "Kök."
+  ],
+  [
+   "“Sessizce” kelimesindeki “-ce” eki kelimeye hangi anlamı katar?",
+   "Durum, biçim anlamı katar (sessiz bir şekilde)."
+  ],
+  [
+   "1 saat kaç dakikadır, 1 gün kaç dakikadır?",
+   "60 dakika; 1440 dakika."
+  ],
+  [
+   "Elektrik devresinde akımın geçmesini sağlayan ve devreyi açıp kapatan araç nedir?",
+   "Anahtar."
+  ],
+  [
+   "Kadınlara seçme ve seçilme hakkı (milletvekili seçimleri için) hangi yıl verilmiştir?",
+   "1934."
+  ],
+  [
+   "“Teacher” kelimesinin anlamı nedir?",
+   "Öğretmen."
+  ],
+  [
+   "4! (dört faktöriyel) kaçtır?",
+   "24."
+  ],
+  [
+   "Yağmur, kar, dolu gibi olaylara genel olarak ne ad verilir?",
+   "Yağış."
+  ],
+  [
+   "Hücre bölünmesi sonucunda oluşan yeni hücrelere ne denir?",
+   "Yavru hücre."
+  ],
+  [
+   "Bir sayının karesi 64 ise sayı pozitif olarak kaçtır?",
+   "8."
+  ],
+  [
+   "Tutulmaların ikisi nedir?",
+   "Güneş tutulması ve Ay tutulması."
+  ],
+  [
+   "Misak-ı Millî hangi yıl kabul edilmiştir?",
+   "1920 (Son Osmanlı Mebusan Meclisi'nde)."
+  ],
+  [
+   "“Because” bağlacı hangi anlamı verir?",
+   "Çünkü."
+  ],
+  [
+   "360'ın yarısının üçte biri kaçtır?",
+   "60."
+  ],
+  [
+   "Bileşik nedir?",
+   "İki ya da daha fazla farklı elementin belirli oranlarda kimyasal olarak birleşmesiyle oluşan saf maddedir."
+  ],
+  [
+   "“Okudukça öğrenir, öğrendikçe sorarız.” cümlesinde kaç fiilimsi vardır?",
+   "İki: “okudukça” ve “öğrendikçe”."
+  ],
+  [
+   "Bir ürün 200 TL'den %15 indirimle kaç TL'ye satılır?",
+   "170 TL."
+  ],
+  [
+   "Mercek kullanılan iki araç örneği verin.",
+   "Gözlük ve büyüteç (ya da mikroskop, fotoğraf makinesi)."
+  ],
+  [
+   "Atatürk'ün “Gençliğe Hitabe”si hangi eserinin sonunda yer alır?",
+   "Nutuk."
+  ],
+  [
+   "“Thank you” ifadesine nasıl karşılık verilir?",
+   "You're welcome."
+  ],
+  [
+   "Bir otobüs 08.15'te kalkıp 11.40'ta varıyor. Yolculuk kaç saat kaç dakika sürer?",
+   "3 saat 25 dakika."
+  ],
+  [
+   "Bir çiftlikte tavuk ve koyunların toplam 10 başı, 28 ayağı vardır. Kaç koyun vardır?",
+   "4 koyun (6 tavuk)."
+  ],
+  [
+   "Gökkuşağı hangi olay sonucu oluşur?",
+   "Güneş ışığının yağmur damlalarında kırılıp renklerine ayrılmasıyla."
+  ],
+  [
+   "“Kar” kelimesi “kâr” ile aynı anlamda mıdır?",
+   "Hayır. “Kar” yağış, “kâr” kazanç demektir."
+  ],
+  [
+   "12 ile 18'in en büyük ortak böleni (EBOB) kaçtır?",
+   "6."
+  ],
+  [
+   "Erzurum ve Sivas Kongreleri hangi yıl toplanmıştır?",
+   "1919."
+  ],
+  [
+   "Isı ile sıcaklık aynı şey midir?",
+   "Hayır. Isı aktarılan enerjidir, sıcaklık ise bu enerjinin ölçülebilir göstergesidir."
+  ],
+  [
+   "“Brother” kelimesinin anlamı nedir?",
+   "Erkek kardeş."
+  ],
+  [
+   "Bir kalemin fiyatı 12 TL'den 15 TL'ye çıkarsa yüzde kaç zam yapılmıştır?",
+   "%25."
+  ],
+  [
+   "Kanın vücutta dolaşmasını sağlayan damarlardan kalpten kanı götürenlere ne denir?",
+   "Atardamar."
+  ],
+  [
+   "Bir dakikada kalbi 75 kez atan birinin kalbi 4 dakikada kaç kez atar?",
+   "300 kez."
+  ],
+  [
+   "“Gözden düşmek” deyimi ne anlama gelir?",
+   "Değerini, sevgisini yitirmek."
+  ],
+  [
+   "Bir üçgende kenarlar 3, 4 ve 5 cm ise çevresi kaç cm'dir?",
+   "12 cm."
+  ],
+  [
+   "Rüzgârın oluşmasının temel nedeni nedir?",
+   "Basınç farkı: hava yüksek basınçtan alçak basınca doğru hareket eder."
+  ]
  ],
  "sozler": [
-  ["Bir elin nesi var, iki elin sesi var.", "ATASÖZÜ"],
-  ["Hayatta en hakiki mürşit ilimdir, fendir.", "MUSTAFA KEMAL ATATÜRK"],
-  ["Sabreden derviş muradına ermiş.", "ATASÖZÜ"],
-  ["Sevgiyle başlayan iş, düzenle tamamlanır.", ""],
-  ["Hatasız kul olmaz; hatayı tekrar etmemek öğrencilik demektir.", ""],
-  ["Planı olmayan gün, kendini yarına borçlandırır.", ""],
-  ["Bugünün işini yarına bırakma.", "ATASÖZÜ"],
-  ["Yolunu seçen, adımını da bilir.", ""],
-  ["Öğretmenler, yeni nesil sizin eseriniz olacaktır.", "MUSTAFA KEMAL ATATÜRK"],
-  ["Merak, bilginin kapısını çalan ilk elin sesidir.", ""],
-  ["İşleyen demir ışıldar.", "ATASÖZÜ"],
-  ["Ağaç yaşken eğilir.", "ATASÖZÜ"],
-  ["Bin bilsen de bir bilene danış.", "ATASÖZÜ"],
-  ["Az olsun, öz olsun.", "ATASÖZÜ"],
-  ["Emek olmadan yemek olmaz.", "ATASÖZÜ"],
-  ["Bilgi, paylaşıldıkça çoğalan tek hazinedir.", ""],
-  ["Okumak, bir insanı başka hayatlarla tanıştırır.", ""],
-  ["Her soru, çözülmeyi bekleyen bir kapıdır.", ""],
-  ["Bir lisan, bir insan; iki lisan, iki insan.", "ATASÖZÜ"],
-  ["Düzenli küçük adımlar, düzensiz büyük sıçramalardan güçlüdür.", ""],
-  ["Akıl akıldan üstündür.", "ATASÖZÜ"],
-  ["Sakla samanı, gelir zamanı.", "ATASÖZÜ"],
-  ["Deneme yanılmadan korkan, öğrenmekten de korkar.", ""],
-  ["İlim ilim bilmektir, ilim kendin bilmektir.", "YUNUS EMRE"],
-  ["Bir kitap, bir öğretmen, bir kalem dünyayı değiştirebilir.", ""],
-  ["Öfkeyle kalkan zararla oturur.", "ATASÖZÜ"],
-  ["Gülme komşuna, gelir başına.", "ATASÖZÜ"],
-  ["Başarı, her gün tekrarlanan küçük çabaların toplamıdır.", ""],
-  ["Tatlı dil yılanı deliğinden çıkarır.", "ATASÖZÜ"],
-  ["Çok bilen çok yanılır; az bilen hiç denemez.", ""],
-  ["Komşu komşunun külüne muhtaçtır.", "ATASÖZÜ"],
-  ["Dinlenmek, çalışmanın yarısıdır.", ""],
-  ["Zaman, en adil öğretmendir; herkese aynı süreyi verir.", ""],
-  ["Bugün ektiğin, yarın biçeceğindir.", ""],
-  ["Söz gümüşse sükût altındır.", "ATASÖZÜ"],
-  ["Doğru söyleyeni dokuz köyden kovarlar.", "ATASÖZÜ"],
-  ["Soru sormaktan çekinme; cevabı bilmemek ayıp değil, öğrenmemek ayıptır.", ""],
-  ["El elden üstündür.", "ATASÖZÜ"],
-  ["Hedefini yaz, yolunu çiz, adımını at.", ""],
-  ["Aklın yolu birdir.", "ATASÖZÜ"],
-  ["Her yanlış, doğruya bir adım daha yaklaştırır.", ""],
-  ["Ayağını yorganına göre uzat.", "ATASÖZÜ"],
-  ["Kitap, cebinde taşıdığın bir bahçedir.", ""],
-  ["Birlikten kuvvet doğar.", "ATASÖZÜ"],
-  ["Sinek küçüktür ama mide bulandırır.", "ATASÖZÜ"],
-  ["Nefes al, odaklan, devam et.", ""],
-  ["Su akar, yolunu bulur.", "ATASÖZÜ"],
-  ["Erken kalkan yol alır.", "ATASÖZÜ"],
-  ["Yuvarlanan taş yosun tutmaz.", "ATASÖZÜ"],
-  ["İyi bir tekrar, yeni bir dersten değerlidir.", ""],
-  ["Çıkmadık candan umut kesilmez.", "ATASÖZÜ"],
-  ["Her şey yolunda gitmeyebilir; önemli olan yolda kalmaktır.", ""],
-  ["Bilmemek ayıp değil, sormamak ayıp.", "ATASÖZÜ"],
-  ["Güçlü olan değil, düzenli olan kazanır.", ""],
-  ["Kendine inan; yolun yarısı oradan geçer.", ""],
-  ["Bugünkü tavuk yarınki kazdan iyidir.", "ATASÖZÜ"],
-  ["Ne ekersen onu biçersin.", "ATASÖZÜ"],
-  ["Hiçbir dağ, adım adım tırmanana yüksek değildir.", ""],
-  ["Gönül ne kahve ister ne kahvehane, gönül sohbet ister kahve bahane.", "ATASÖZÜ"],
-  ["Bir konuyu anlatabiliyorsan, gerçekten öğrenmişsindir.", ""],
-  ["Sabır acıdır, meyvesi tatlıdır.", "ATASÖZÜ"],
-  ["Yorgunluk geçer, öğrendiğin kalır.", ""],
-  ["Görünen köy kılavuz istemez.", "ATASÖZÜ"],
-  ["İyi plan, işin yarısıdır.", ""],
-  ["Tok, açın halinden bilmez.", "ATASÖZÜ"],
-  ["Hayal et, planla, çalış, başar.", ""],
-  ["Üzüm üzüme baka baka kararır.", "ATASÖZÜ"],
-  ["Sorunu bölen, çözümü kolaylaştırır.", ""],
-  ["Kervan yolda düzülür.", "ATASÖZÜ"],
-  ["Küçük bir alışkanlık, büyük bir farkın başlangıcıdır.", ""],
-  ["Güneş balçıkla sıvanmaz.", "ATASÖZÜ"],
-  ["Gayret bizden, başarı emeğin hakkıdır.", ""],
-  ["Sevgiyle başlar, disiplinle yükselir, başarıyla taçlanır.", "YENİ NESİL ILGAZ FEN BİLİMLERİ"]
+  [
+   "Bir elin nesi var, iki elin sesi var.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Hayatta en hakiki mürşit ilimdir, fendir.",
+   "MUSTAFA KEMAL ATATÜRK"
+  ],
+  [
+   "Sabreden derviş muradına ermiş.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Sevgiyle başlayan iş, düzenle tamamlanır.",
+   ""
+  ],
+  [
+   "Hatasız kul olmaz; hatayı tekrar etmemek öğrencilik demektir.",
+   ""
+  ],
+  [
+   "Planı olmayan gün, kendini yarına borçlandırır.",
+   ""
+  ],
+  [
+   "Bugünün işini yarına bırakma.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Yolunu seçen, adımını da bilir.",
+   ""
+  ],
+  [
+   "Öğretmenler, yeni nesil sizin eseriniz olacaktır.",
+   "MUSTAFA KEMAL ATATÜRK"
+  ],
+  [
+   "Merak, bilginin kapısını çalan ilk elin sesidir.",
+   ""
+  ],
+  [
+   "İşleyen demir ışıldar.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Ağaç yaşken eğilir.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Bin bilsen de bir bilene danış.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Az olsun, öz olsun.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Emek olmadan yemek olmaz.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Bilgi, paylaşıldıkça çoğalan tek hazinedir.",
+   ""
+  ],
+  [
+   "Okumak, bir insanı başka hayatlarla tanıştırır.",
+   ""
+  ],
+  [
+   "Her soru, çözülmeyi bekleyen bir kapıdır.",
+   ""
+  ],
+  [
+   "Bir lisan, bir insan; iki lisan, iki insan.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Düzenli küçük adımlar, düzensiz büyük sıçramalardan güçlüdür.",
+   ""
+  ],
+  [
+   "Akıl akıldan üstündür.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Sakla samanı, gelir zamanı.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Deneme yanılmadan korkan, öğrenmekten de korkar.",
+   ""
+  ],
+  [
+   "İlim ilim bilmektir, ilim kendin bilmektir.",
+   "YUNUS EMRE"
+  ],
+  [
+   "Bir kitap, bir öğretmen, bir kalem dünyayı değiştirebilir.",
+   ""
+  ],
+  [
+   "Öfkeyle kalkan zararla oturur.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Gülme komşuna, gelir başına.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Başarı, her gün tekrarlanan küçük çabaların toplamıdır.",
+   ""
+  ],
+  [
+   "Tatlı dil yılanı deliğinden çıkarır.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Çok bilen çok yanılır; az bilen hiç denemez.",
+   ""
+  ],
+  [
+   "Komşu komşunun külüne muhtaçtır.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Dinlenmek, çalışmanın yarısıdır.",
+   ""
+  ],
+  [
+   "Zaman, en adil öğretmendir; herkese aynı süreyi verir.",
+   ""
+  ],
+  [
+   "Bugün ektiğin, yarın biçeceğindir.",
+   ""
+  ],
+  [
+   "Söz gümüşse sükût altındır.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Doğru söyleyeni dokuz köyden kovarlar.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Soru sormaktan çekinme; cevabı bilmemek ayıp değil, öğrenmemek ayıptır.",
+   ""
+  ],
+  [
+   "El elden üstündür.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Hedefini yaz, yolunu çiz, adımını at.",
+   ""
+  ],
+  [
+   "Aklın yolu birdir.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Her yanlış, doğruya bir adım daha yaklaştırır.",
+   ""
+  ],
+  [
+   "Ayağını yorganına göre uzat.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Kitap, cebinde taşıdığın bir bahçedir.",
+   ""
+  ],
+  [
+   "Birlikten kuvvet doğar.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Sinek küçüktür ama mide bulandırır.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Nefes al, odaklan, devam et.",
+   ""
+  ],
+  [
+   "Su akar, yolunu bulur.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Erken kalkan yol alır.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Yuvarlanan taş yosun tutmaz.",
+   "ATASÖZÜ"
+  ],
+  [
+   "İyi bir tekrar, yeni bir dersten değerlidir.",
+   ""
+  ],
+  [
+   "Çıkmadık candan umut kesilmez.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Her şey yolunda gitmeyebilir; önemli olan yolda kalmaktır.",
+   ""
+  ],
+  [
+   "Bilmemek ayıp değil, sormamak ayıp.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Güçlü olan değil, düzenli olan kazanır.",
+   ""
+  ],
+  [
+   "Kendine inan; yolun yarısı oradan geçer.",
+   ""
+  ],
+  [
+   "Bugünkü tavuk yarınki kazdan iyidir.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Ne ekersen onu biçersin.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Hiçbir dağ, adım adım tırmanana yüksek değildir.",
+   ""
+  ],
+  [
+   "Gönül ne kahve ister ne kahvehane, gönül sohbet ister kahve bahane.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Bir konuyu anlatabiliyorsan, gerçekten öğrenmişsindir.",
+   ""
+  ],
+  [
+   "Sabır acıdır, meyvesi tatlıdır.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Yorgunluk geçer, öğrendiğin kalır.",
+   ""
+  ],
+  [
+   "Görünen köy kılavuz istemez.",
+   "ATASÖZÜ"
+  ],
+  [
+   "İyi plan, işin yarısıdır.",
+   ""
+  ],
+  [
+   "Tok, açın halinden bilmez.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Hayal et, planla, çalış, başar.",
+   ""
+  ],
+  [
+   "Üzüm üzüme baka baka kararır.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Sorunu bölen, çözümü kolaylaştırır.",
+   ""
+  ],
+  [
+   "Kervan yolda düzülür.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Küçük bir alışkanlık, büyük bir farkın başlangıcıdır.",
+   ""
+  ],
+  [
+   "Güneş balçıkla sıvanmaz.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Gayret bizden, başarı emeğin hakkıdır.",
+   ""
+  ],
+  [
+   "Sevgiyle başlar, disiplinle yükselir, başarıyla taçlanır.",
+   "YENİ NESİL ILGAZ FEN BİLİMLERİ"
+  ],
+  [
+   "Her gün bir adım, her ay bir merdiven.",
+   ""
+  ],
+  [
+   "Bilgi paylaştıkça çoğalır.",
+   ""
+  ],
+  [
+   "Az olsun, düzenli olsun.",
+   ""
+  ],
+  [
+   "Soru sormak, cevabın yarısıdır.",
+   ""
+  ],
+  [
+   "Hata yapmaktan korkma; hatadan öğrenmemekten kork.",
+   ""
+  ],
+  [
+   "Yavaş ilerlemek, hiç ilerlememekten iyidir.",
+   ""
+  ],
+  [
+   "Bir kitap, bir kapıdır.",
+   ""
+  ],
+  [
+   "Kendinle yarış; dünkü senden daha iyi ol.",
+   ""
+  ],
+  [
+   "Bin işit, bir söyle.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Plan yapmayan, plan yapanın planına uyar.",
+   ""
+  ],
+  [
+   "Ezber unutulur, anlamak kalır.",
+   ""
+  ],
+  [
+   "Çalışan kazanır, vazgeçen kaybeder.",
+   ""
+  ],
+  [
+   "Ak akçe kara gün içindir.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Bir soruyu anlamak, on soruyu ezberlemekten değerlidir.",
+   ""
+  ],
+  [
+   "Başlamak, bitirmenin yarısıdır.",
+   ""
+  ],
+  [
+   "Dinlenmek de çalışmanın bir parçasıdır.",
+   ""
+  ],
+  [
+   "Merak eden öğrenir, öğrenen gelişir.",
+   ""
+  ],
+  [
+   "Kolay iş yoktur, alışılmamış iş vardır.",
+   ""
+  ],
+  [
+   "Her yanlış, doğruya giden yolda bir tabeladır.",
+   ""
+  ],
+  [
+   "Zor sorular, güçlü öğrenciler yetiştirir.",
+   ""
+  ],
+  [
+   "Hedefsiz çalışan, rüzgârsız yelkenli gibidir.",
+   ""
+  ],
+  [
+   "Okumak, düşünmenin en sessiz hâlidir.",
+   ""
+  ],
+  [
+   "Bugün attığın tohum, yarın topladığın meyvedir.",
+   ""
+  ],
+  [
+   "Güvenmek, hazırlanmanın ödülüdür.",
+   ""
+  ],
+  [
+   "Ağır ol ki batman gelesin.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Küçük başarıları kutla; büyükler onların üstüne kurulur.",
+   ""
+  ],
+  [
+   "Her sabah yeni bir sayfa açılır.",
+   ""
+  ],
+  [
+   "Sorduğun soru kadar büyürsün.",
+   ""
+  ],
+  [
+   "Dikkat, en ucuz net kaynağıdır.",
+   ""
+  ],
+  [
+   "Dağınık masa, dağınık zihin demektir.",
+   ""
+  ],
+  [
+   "Bir saatlik odak, üç saatlik dağınıklıktan iyidir.",
+   ""
+  ],
+  [
+   "Gün doğmadan neler doğar.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Bilgi, kullanıldıkça kalıcı olur.",
+   ""
+  ],
+  [
+   "Disiplin, motivasyonun gitmediği yerde de seni taşır.",
+   ""
+  ],
+  [
+   "Kendine inan; çünkü sen buraya kadar geldin.",
+   ""
+  ],
+  [
+   "Bugün zorlandığın konu, yarın en iyi bildiğin konu olabilir.",
+   ""
+  ],
+  [
+   "İyi bir uyku, iyi bir tekrardır.",
+   ""
+  ],
+  [
+   "Başarı, tekrar edilen küçük çabaların toplamıdır.",
+   ""
+  ],
+  [
+   "Kıyaslama; kendi yolunu yürü.",
+   ""
+  ],
+  [
+   "Ne kadar az zaman, o kadar çok plan.",
+   ""
+  ],
+  [
+   "Öğrenmek, insanın kendine verdiği en güzel hediyedir.",
+   ""
+  ],
+  [
+   "Defterin düzeni, düşüncenin düzenidir.",
+   ""
+  ],
+  [
+   "Hayal kur, plan yap, harekete geç.",
+   ""
+  ],
+  [
+   "Yorulmak normaldir, bırakmak seçimdir.",
+   ""
+  ],
+  [
+   "Bildiğini tekrar et, bilmediğini sor.",
+   ""
+  ],
+  [
+   "Her deneme bir provadır.",
+   ""
+  ],
+  [
+   "Sakin zihin, net cevap.",
+   ""
+  ],
+  [
+   "Bugün okuduğun sayfa, yarın çözdüğün sorudur.",
+   ""
+  ],
+  [
+   "Hedef büyük, adımlar küçük olsun.",
+   ""
+  ],
+  [
+   "Sınav bir gün, öğrendiklerin bir ömür.",
+   ""
+  ],
+  [
+   "Ateş düştüğü yeri yakar.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Gayret eden, yolunu bulur.",
+   ""
+  ],
+  [
+   "Bir gün değil, her gün.",
+   ""
+  ],
+  [
+   "Bilmemek ayıp değil, öğrenmemek ayıptır.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Düşünerek çözülen soru, unutulmaz.",
+   ""
+  ],
+  [
+   "Masaya oturmak, işin en zor kısmıdır.",
+   ""
+  ],
+  [
+   "Kendine karşı dürüst ol; gerisi kolaylaşır.",
+   ""
+  ],
+  [
+   "Acele işe şeytan karışır.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Bugün biraz daha fazla, yarın biraz daha kolay.",
+   ""
+  ],
+  [
+   "Her uzman, bir zamanlar acemiydi.",
+   ""
+  ],
+  [
+   "Kitap okuyan, kelimelerle konuşur.",
+   ""
+  ],
+  [
+   "Söz uçar, yazı kalır.",
+   "ATASÖZÜ"
+  ],
+  [
+   "En iyi yatırım, kendine yapılan yatırımdır.",
+   ""
+  ],
+  [
+   "Hedefe giden yol, takvimden geçer.",
+   ""
+  ],
+  [
+   "İnsan, alışkanlıklarının toplamıdır.",
+   ""
+  ],
+  [
+   "Sorunun içine gir, korkunun dışında kal.",
+   ""
+  ],
+  [
+   "Başarılı olmak için önce denemek gerekir.",
+   ""
+  ],
+  [
+   "Aynı hatayı iki kez yapmayan öğrenir.",
+   ""
+  ],
+  [
+   "Az ama öz.",
+   ""
+  ],
+  [
+   "Her yeni gün, yeni bir şanstır.",
+   ""
+  ],
+  [
+   "Çalışkanlık, yeteneğin en sadık dostudur.",
+   ""
+  ],
+  [
+   "Sabırla koruk helva olur.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Bir hedef, bin bahaneden güçlüdür.",
+   ""
+  ],
+  [
+   "Yazarak çalışan, iki kez öğrenir.",
+   ""
+  ],
+  [
+   "Öğrenmeyi seven, öğretmeyi de sever.",
+   ""
+  ],
+  [
+   "Bugünün emeği, yarının özgüvenidir.",
+   ""
+  ],
+  [
+   "Başkasının bildiğini değil, kendi bilmediğini merak et.",
+   ""
+  ],
+  [
+   "Her soru, yeni bir şey öğrenme fırsatıdır.",
+   ""
+  ],
+  [
+   "Sessiz çalışan, sesli kazanır.",
+   ""
+  ],
+  [
+   "Akıllı düşman akılsız dosttan iyidir.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Kararlılık, yeteneği aşar.",
+   ""
+  ],
+  [
+   "Düşmek ayıp değil, kalkmamak ayıptır.",
+   ""
+  ],
+  [
+   "Yanlış defteri, en kişisel ders kitabıdır.",
+   ""
+  ],
+  [
+   "İki gönül bir olunca samanlık seyran olur.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Bilgi güçtür; kullanılırsa.",
+   ""
+  ],
+  [
+   "Bir adım öne geç, bir adım geride kalmazsın.",
+   ""
+  ],
+  [
+   "Öğrenmek, yaşamın her gününe yayılır.",
+   ""
+  ],
+  [
+   "Bugün yapabileceğin en iyi şeyi yap.",
+   ""
+  ],
+  [
+   "Ummadık taş baş yarar.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Sınav günü, hazırlık günlerinin aynasıdır.",
+   ""
+  ],
+  [
+   "Hayaller, emekle gerçeğe dönüşür.",
+   ""
+  ],
+  [
+   "Sakin kal ve devam et.",
+   ""
+  ],
+  [
+   "Bilgi, paylaşılınca değer kazanır.",
+   ""
+  ],
+  [
+   "Her bitiş, yeni bir başlangıçtır.",
+   ""
+  ],
+  [
+   "Emeğin hiçbir zaman boşa gitmez.",
+   ""
+  ],
+  [
+   "Tecrübe, en iyi öğretmendir.",
+   ""
+  ],
+  [
+   "Kendine verdiğin söz, en önemli sözdür.",
+   ""
+  ],
+  [
+   "Yaz okuyan, kışın yorulmaz.",
+   ""
+  ],
+  [
+   "Bugün öğrendiğin, yarın kullandığındır.",
+   ""
+  ],
+  [
+   "Teşekkür etmeyi bilen, değer vermeyi de bilir.",
+   ""
+  ],
+  [
+   "Yol ne kadar uzun olursa olsun, ilk adımla başlar.",
+   ""
+  ],
+  [
+   "Bir dönem bitti; öğrendiklerin seninle kalır.",
+   ""
+  ],
+  [
+   "Bugünün yorgunluğu, yarının gururudur.",
+   ""
+  ],
+  [
+   "Kitapsız bir gün, penceresiz bir oda gibidir.",
+   ""
+  ],
+  [
+   "Çok bilen çok yanılır.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Her işin başı sağlık.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Hedefini yaz; yazılan hedef unutulmaz.",
+   ""
+  ],
+  [
+   "Sen çalıştıkça şans da sana çalışır.",
+   ""
+  ],
+  [
+   "Bilgi bir hazinedir, anahtarı merak.",
+   ""
+  ],
+  [
+   "Eğri otur, doğru konuş.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Bir günü iyi geçir, haftan iyi geçsin.",
+   ""
+  ],
+  [
+   "Kendine zaman tanı; her çiçek aynı anda açmaz.",
+   ""
+  ],
+  [
+   "Zorluk, hazırlığın ölçüsüdür.",
+   ""
+  ],
+  [
+   "Odaklan, sadeleştir, devam et.",
+   ""
+  ],
+  [
+   "Bugünün sorusu, yarının cevabıdır.",
+   ""
+  ],
+  [
+   "İnsan yedisinde ne ise yetmişinde de odur.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Her sayfa, yeni bir yolculuk.",
+   ""
+  ],
+  [
+   "Azim, yeteneğin taşıyamadığı yükü taşır.",
+   ""
+  ],
+  [
+   "Bir dost, bin düşmandan iyidir.",
+   ""
+  ],
+  [
+   "Sözünde dur, planına sadık kal.",
+   ""
+  ],
+  [
+   "Damlaya damlaya göl olur.",
+   "ATASÖZÜ"
+  ],
+  [
+   "Okul biter, öğrenmek bitmez.",
+   ""
+  ],
+  [
+   "Başarı burada başlar; devamı sende.",
+   "YENİ NESİL ILGAZ FEN BİLİMLERİ"
+  ],
+  [
+   "Gülümse; sınav bir gün, hayat uzun.",
+   ""
+  ]
  ],
  "kadro": [
   "Fatih Yazıcı · Biyoloji öğretmeni ve müdür yardımcısı",

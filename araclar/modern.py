@@ -145,7 +145,7 @@ def arka_sayfa(no, a):
     y = 384
     aktif = [(ad, gun) for ad, gun in SINAVLAR if (gun - sayi_tarihi(no)).days > 0]
     kayma = 3 - len(aktif)
-    gen = (W - 128 - 20 * (len(aktif) - 1)) // len(aktif)
+    gen = (W - 128 - 20 * (len(aktif) - 1)) // max(1, len(aktif))
     for i, (ad, gun) in enumerate(aktif):
         i_r = i + kayma
         x = 64 + i * (gen + 20)
@@ -158,7 +158,7 @@ def arka_sayfa(no, a):
         orta(d, cy - 50, str(kalan), f(SIYAH_F, 66), LACI, x, x + gen)
         orta(d, cy + 22, "gün", f(YARI_F, 24), ARDUVAZ, x, x + gen)
         orta(d, y + 252, ad, f(KALIN_F, 28), RENK[[1, 0, 4][i_r]], x, x + gen)
-    y += 336
+    y += 336 if aktif else 0
     kartlar = [("Günün sorusu", a["soru"], RENK[1]), ("Dünkü cevap", a["dunun_cevabi"], RENK[2])]
     if a.get("deneme"):
         kartlar.append(("Bu hafta deneme", a["deneme"][0], RENK[4]))

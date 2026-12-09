@@ -1,0 +1,26 @@
+{
+ "kose": {
+  "etiket": "TARİH KÖŞESİ",
+  "baslik": "Takvim, Zamanın Haritasıdır",
+  "metin": "Tarih öğrenirken olayları birbirine bağlayan şey takvimdir. Ders çalışırken de aynı mantık geçerli: deneme sınavı tarihlerini bilen öğrenci, tekrarını bu tarihlere göre kurar. Sınavdan on gün önce konu taraması, beş gün önce yanlış defteri, son gün sadece hafif tekrar. Takvim, yalnızca tarihleri göstermez; ne zaman ne yapacağınızı da söyler."
+ },
+ "tefrika": {
+  "bolum": 25,
+  "baslik": "Yırtık Sayfa",
+  "metin": "Defterin takvim bölümünde sınav tarihleri yuvarlak içine alınmıştı. Ama bir sayfa yoktu: kenarında yırtık izi duruyordu. Elif parmağını iz boyunca gezdirdi. “Birisi bilerek koparmış,” dedi. Kerem eğilip yakından baktı. “Ya da kopmuş, ama o sayfanın başka bir yerde olduğunu düşünüyorum.” İkisi de aynı anda aynı yere baktı: etüt salonunun kitaplığı."
+ },
+ "bulmaca": {
+  "tur": "HARF KARIŞIKLIĞI",
+  "yonerge": "Sınav takvimi kelimelerini bul.",
+  "satirlar": [
+   "AMKVİT  →  _ _ _ _ _ _",
+   "EMDEEN  →  _ _ _ _ _ _",
+   "LAPN  →  _ _ _ _",
+   "IVSAN  →  _ _ _ _ _"
+  ],
+  "cevap": "TAKVİM, DENEME, PLAN, SINAV"
+ },
+ "soru": "Sofra tuzunun kimyasal adı nedir?",
+ "soru_cevap": "Sodyum klorür",
+ "soz": "Zamanı yöneten, takvimi de yönetir."
+}

@@ -1,0 +1,27 @@
+{
+ "kose": {
+  "etiket": "PDR KÖŞESİ",
+  "baslik": "Kaygıyı Kapıdan Çevirmeyin",
+  "metin": "Kaygıyı yok etmeye çalışmak, onu daha çok büyütür. Bunun yerine adını koyun: “Heyecanlıyım, çünkü bu sınav benim için önemli.” Ardından yavaş bir nefes alın. Kaygı, vücudun “hazırlan” diyen sinyalidir; doğru yönetilirse odaklanmayı artırır. Sınavdan önce hafif bir yürüyüş, düzenli uyku ve kısa bir tekrar listesi, kaygıyı çoğu zaman yatıştırır."
+ },
+ "tefrika": {
+  "bolum": 35,
+  "baslik": "Nefes",
+  "metin": "Elif'in sınav haftası yaklaşmıştı. Eli titriyordu, kalemini tutmakta zorlanıyordu. Zeynep defterin arka kapağındaki küçük bir cümleyi gösterdi: “Dört saniye al, dört tut, altı ver.” Elif denedi. İkinci tekrarda omuzları gevşedi. Zeynep gülümsedi. “Bu cümleyi ben de bir önceki öğrenciden aldım.” Elif başını salladı. Zincirin bir halkası daha sıkılaşmıştı."
+ },
+ "bulmaca": {
+  "tur": "ŞİFRE ÇÖZ",
+  "yonerge": "Sayılar alfabedeki sırayı gösterir (A=1 … Z=29).",
+  "kutular": [
+   "17",
+   "6",
+   "7",
+   "6",
+   "22"
+  ],
+  "cevap": "NEFES"
+ },
+ "soru": "(3 + 5) × 2 − 4 ÷ 2 işleminin sonucu kaçtır?",
+ "soru_cevap": "14",
+ "soz": "Heyecan, hazır olduğunun bedensel haberidir."
+}

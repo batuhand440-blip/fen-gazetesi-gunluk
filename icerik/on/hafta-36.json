@@ -1,0 +1,31 @@
+{
+ "bolum": "SINAV REHBERİ",
+ "baslik": [
+  "Sınav Sabahı",
+  "Kontrol Listesi"
+ ],
+ "spot": "Çalışma bitti; şimdi sıra sınav gününü sakin ve hazırlıklı geçirmekte.",
+ "liste": {
+  "baslik": "KONTROL LİSTESİ",
+  "maddeler": [
+   "Kimlik ve giriş belgesi",
+   "Erken yat, erken kalk",
+   "Hafif kahvaltı",
+   "Sınav yerine erken var"
+  ]
+ },
+ "bolumler": [
+  [
+   "AKŞAMDAN",
+   "Kimliğini ve sınav giriş belgeni hazırla, sınav yerini önceden öğren."
+  ],
+  [
+   "SABAH",
+   "Hafif bir kahvaltı yap, evden erken çık, son dakika konu tekrarına girme."
+  ],
+  [
+   "SINAVDA",
+   "Takıldığın soruda bekleme; işaretle, geç, sona dön."
+  ]
+ ]
+}

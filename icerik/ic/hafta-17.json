@@ -1,0 +1,32 @@
+{
+ "kose": {
+  "etiket": "BİYOLOJİ KÖŞESİ",
+  "baslik": "Öğrenme, Tekrarla Yerleşir",
+  "metin": "Beyin, yeni öğrendiği bilgiyi kullanılmadığında hızla unutur. Aynı gün yapılan kısa bir tekrar, bir hafta sonra yapılan uzun tekrardan daha etkilidir. Etüt saatinin değeri buradan gelir: bilgi henüz tazeyken üzerine gidilir. Derste “anladım” demek ile soruyu kendi başına çözebilmek aynı şey değildir. Aradaki fark, etütte kapanır."
+ },
+ "tefrika": {
+  "bolum": 17,
+  "baslik": "Son Işık",
+  "metin": "O akşam etüt salonunda yalnızca iki kişi kalmıştı. Dışarıda hava kararmış, koridorun ışıkları tek tek sönmüştü. Kerem defterde o saate uygun bir not buldu: “Salon boşalınca daha iyi çalışıyorum. Burası benim ikinci evim.” Notun yanına küçük bir masa lambası çizilmişti. Elif fısıldadı: “Belki de tam şu an oturduğumuz masada yazdı.” Kerem masanın kenarına dokundu."
+ },
+ "bulmaca": {
+  "tur": "KELİME AVI",
+  "yonerge": "Etüt salonundan 6 kelime saklı.",
+  "izgara": [
+   "OÇSZSORUŞ",
+   "RCHEKCNYM",
+   "RÖPTSDSÜK",
+   "VNDIESAKİ",
+   "ÖBZEMKİUT",
+   "İBMİVARZÖ",
+   "UETÜTASAY",
+   "JGÇOFGNAR",
+   "İBĞCÜĞFTP"
+  ],
+  "alt": "ETÜT · TEKRAR · SORU · SESSİZ · MASA · ÖDEV",
+  "cevap": "Kelimeler listede verildi: ETÜT, TEKRAR, SORU, SESSİZ, MASA, ÖDEV"
+ },
+ "soru": "Bitkilerin ışık yardımıyla besin üretmesine ne ad verilir?",
+ "soru_cevap": "Fotosentez",
+ "soz": "Bugün tekrar edilen, yarın hatırlanır."
+}

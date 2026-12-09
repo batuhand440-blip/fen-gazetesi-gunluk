@@ -1,0 +1,26 @@
+{
+ "kose": {
+  "etiket": "COĞRAFYA KÖŞESİ",
+  "baslik": "Harita Okumayı Bilen Kaybolmaz",
+  "metin": "Coğrafya çoğu öğrenciye bilgi yığını gibi görünür. Oysa dersin büyük bölümü yorumdur: bir iklim grafiğine bakıp yerin neresi olabileceğini söylemek, bir haritadan nüfusun neden orada toplandığını çıkarmak. Atlası açık tutarak çalışın. Bir konuyu okurken haritada yerini bulun. Görerek öğrenilen bilgi, sayfadan okunan bilgiden çok daha uzun süre akılda kalır."
+ },
+ "tefrika": {
+  "bolum": 18,
+  "baslik": "Elle Çizilmiş Kroki",
+  "metin": "Defterin bir sayfasına etüt salonunun krokisi çizilmişti: masalar, pencere, kapı ve duvar boyunca uzanan kitaplık. Kitaplığın alt köşesine küçük bir yıldız konmuştu. Yanında açıklama yoktu. “Belki en sevdiği kitap oradaydı,” dedi Elif. Kerem omuz silkti, sayfayı çevirdi. İkisi de o yıldızı çok geçmeden yeniden hatırlayacaklarını bilmiyordu."
+ },
+ "bulmaca": {
+  "tur": "HARF KARIŞIKLIĞI",
+  "yonerge": "Sosyal bilimler kelimelerini bul.",
+  "satirlar": [
+   "İAHRAT  →  _ _ _ _ _ _",
+   "HİTRA  →  _ _ _ _ _",
+   "LİİKM  →  _ _ _ _ _",
+   "FELSFEE  →  _ _ _ _ _ _ _"
+  ],
+  "cevap": "HARİTA, TARİH, İKLİM, FELSEFE"
+ },
+ "soru": "Başkent Ankara hangi coğrafi bölgemizdedir?",
+ "soru_cevap": "İç Anadolu Bölgesi",
+ "soz": "Neden diye soran, tarihi ezberlemez; anlar."
+}

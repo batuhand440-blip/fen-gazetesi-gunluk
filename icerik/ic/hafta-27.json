@@ -1,0 +1,26 @@
+{
+ "kose": {
+  "etiket": "KURUM KÖŞESİ",
+  "baslik": "Eleştiri de Bir Geri Bildirimdir",
+  "metin": "Güzel bir yorum okumak hepimizi mutlu eder. Ama bir kurumu geliştiren şey yalnızca övgü değildir. Bir öğrencinin “şu konuyu anlamadım”, bir velinin “şunu daha erken bilmek isterdim” demesi bizim için en az teşekkür kadar değerlidir. Öğrencilerden nasıl hatalarına bakmalarını istiyorsak biz de kendi eksiğimize bakmalıyız. Görüşünüzü bize iletin; kapımız ve telefonumuz açık."
+ },
+ "tefrika": {
+  "bolum": 27,
+  "baslik": "Panodaki Not",
+  "metin": "Koridordaki panoya eski öğrencilerin bıraktığı teşekkür notları iğnelenmişti. Elif birinin önünde durdu: küçük, dik, çok düzenli bir yazı. “Burada çalışmayı değil, kendime güvenmeyi öğrendim.” Altında yine tek harf vardı: Z. Elif, Kerem'i kolundan çekti. “Aynı yazı! Demek mezun olmuş.” Kerem notun tarihine baktı. Yıllar önceydi."
+ },
+ "bulmaca": {
+  "tur": "HARF KARIŞIKLIĞI",
+  "yonerge": "Yorumlarda geçen kelimeleri bul.",
+  "satirlar": [
+   "İİLG  →  _ _ _ _",
+   "DNÜZE  →  _ _ _ _ _",
+   "EEMK  →  _ _ _ _",
+   "NEGÜV  →  _ _ _ _ _"
+  ],
+  "cevap": "İLGİ, DÜZEN, EMEK, GÜVEN"
+ },
+ "soru": "Çevresi 36 cm olan bir karenin alanı kaç cm²'dir?",
+ "soru_cevap": "81 cm²",
+ "soz": "Dinlemeyi bilen, gelişmeyi de bilir."
+}

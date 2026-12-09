@@ -1,0 +1,27 @@
+{
+ "bolum": "REHBERLİK HABERİ",
+ "baslik": [
+  "LGS Yolunda",
+  "Son Viraj"
+ ],
+ "spot": "LGS Sınav Sistemi sunumu: oturumlar, ağırlık katsayıları ve başvuru süreci.",
+ "rakam": {
+  "sayi": "7",
+  "alt": "SLAYT",
+  "not": "Oturumlar, soru dağılımı, ağırlık katsayıları ve başvuru süreci."
+ },
+ "bolumler": [
+  [
+   "SUNUMDA NE VAR?",
+   "7 slaytta oturumlar, soru dağılımı, derslerin ağırlık katsayıları ve başvuru süreci."
+  ],
+  [
+   "KATSAYI NEDİR?",
+   "Her dersin puana etkisi aynı değildir; katsayısı yüksek dersler daha belirleyicidir."
+  ],
+  [
+   "VELİLERE",
+   "Başvuru sürecindeki adımları öğrenmek için sunumu birlikte inceleyin."
+  ]
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "bolum": "REHBERLİK HABERİ",
+ "baslik": [
+  "YKS'nin Şifresi",
+  "Dokuz Slaytta"
+ ],
+ "spot": "YKS Sınav Sistemi sunumu rehberlik sayfamızda: oturumlar, puan türleri, OBP.",
+ "rakam": {
+  "sayi": "9",
+  "alt": "SLAYT",
+  "not": "TYT, AYT, YDT, puan türleri, test ağırlıkları ve OBP hesabı."
+ },
+ "bolumler": [
+  [
+   "ÜÇ OTURUM",
+   "TYT, AYT ve YDT: her oturumun neyi ölçtüğü sunumda tek tek anlatılıyor."
+  ],
+  [
+   "PUAN TÜRLERİ",
+   "Sayısal, eşit ağırlık, sözel ve dil puanlarının hangi testlerden oluştuğu açıklanıyor."
+  ],
+  [
+   "OBP",
+   "Okul notlarının sınav puanına nasıl eklendiği örneklerle gösteriliyor."
+  ]
+ ]
+}

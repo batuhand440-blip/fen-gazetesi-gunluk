@@ -1,0 +1,26 @@
+{
+ "kose": {
+  "etiket": "İNGİLİZCE KÖŞESİ",
+  "baslik": "Kelime Ezberlemeyin, Kelimeyle Yaşayın",
+  "metin": "Kelime listesi ezberleyip bir hafta sonra unutmak, dil öğrenenlerin ortak sorunudur. Bunun yerine her yeni kelimeyi bir cümleyle, mümkünse kendi hayatınızdan bir cümleyle bağlayın. Günde beş yeni kelime, sabahları tekrar, akşam bir cümle: Üç ay sonunda yüzlerce kelimenin üzerine bir kök kurmuş olursunuz. Dinlemek ve okumak, konuşmanın sessiz antrenmanıdır; her gün biraz zaman ayırın."
+ },
+ "tefrika": {
+  "bolum": 15,
+  "baslik": "Saklı Mesaj",
+  "metin": "Defterin kenarlarında İngilizce cümleler vardı: kısa, sade, tek satır. “Keep going.” “One more page.” “You are closer than you think.” Elif cümleleri sırayla okudu ve her birinin defterde farklı bir günün kenarında yazıldığını fark etti. Zor günlerde yazılmış gibiydi. Kerem'e döndü: “Bunları yazan, bizim gibi biriydi.” Kerem başını salladı. “Hem de aynı yerde oturan.”"
+ },
+ "bulmaca": {
+  "tur": "HARF KARIŞIKLIĞI",
+  "yonerge": "Dört beceriyi bul: harfleri doğru sıraya diz.",
+  "satirlar": [
+   "ENSTLI  →  _ _ _ _ _ _",
+   "EKSPA  →  _ _ _ _ _",
+   "ITWER  →  _ _ _ _ _",
+   "DARE  →  _ _ _ _"
+  ],
+  "cevap": "LISTEN, SPEAK, WRITE, READ"
+ },
+ "soru": "“Go” fiilinin ikinci hâli (past simple) nedir?",
+ "soru_cevap": "went",
+ "soz": "Dil, her gün biraz konuşulduğunda yaşar."
+}

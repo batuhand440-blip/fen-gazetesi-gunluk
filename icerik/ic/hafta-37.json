@@ -1,0 +1,32 @@
+{
+ "kose": {
+  "etiket": "REHBERLİK KÖŞESİ",
+  "baslik": "Sonuç Gelmeden Karar Verme",
+  "metin": "Sınavdan çıkan öğrenci çoğu zaman hemen hüküm verir: çok iyi geçti ya da mahvoldu. İki duygu da yanıltıcı olabilir. Sıralama herkesin sonucuna bağlıdır ve sonuç açıklanmadan bilinemez. Bu arada yapılacak en doğru şey dinlenmek ve seçeneklerinizi tanımaktır. Hangi bölümler ya da okullar ilginizi çekiyor? Sonuç geldiğinde hazırlıklı olan öğrenci, kararını telaşla değil bilgiyle verir."
+ },
+ "tefrika": {
+  "bolum": 37,
+  "baslik": "Kopan Sayfa",
+  "metin": "Aynı akşam Elif ve Kerem kitaplığın önünde durdu. Ellerini raflara gezdirdiler. En alt rafta, iki kitabın arasında katlanmış bir kâğıt vardı. Elif açtı. Defterin yırtık sayfasıydı. Üstünde tek cümle: “Bu defteri bulan kişiye.” Kalpleri hızlandı. Zeynep arkadan yaklaştı, sessizce izledi. “Okuyun,” dedi, “o sayfa, size yazıldı.”"
+ },
+ "bulmaca": {
+  "tur": "KELİME AVI",
+  "yonerge": "Sınav sonrası kelimeler saklı. 6 kelimeyi bul.",
+  "izgara": [
+   "TAAORNİCŞ",
+   "ÖEGAKIİNE",
+   "VYRAKUTAZ",
+   "BFSCTALTH",
+   "ŞÖGOİPRNR",
+   "HPLBNHUAH",
+   "ĞŞFÜMUDAR",
+   "FĞPRMBÇLN",
+   "LÇORAĞRGC"
+  ],
+  "alt": "SONUÇ · TERCİH · PUAN · BÖLÜM · OKUL · KARAR",
+  "cevap": "Kelimeler listede verildi: SONUÇ, TERCİH, PUAN, BÖLÜM, OKUL, KARAR"
+ },
+ "soru": "24 kişilik bir sınıfta 18 öğrenci sınava girdi. Sınıfın yüzde kaçı sınava girmiştir?",
+ "soru_cevap": "%75",
+ "soz": "Bekleyiş de yolculuğun bir parçasıdır."
+}

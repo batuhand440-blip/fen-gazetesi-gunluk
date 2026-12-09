@@ -1,0 +1,8 @@
+{
+ "etiket": "LGS ipucu",
+ "baslik": "Fen'de deney sorusu",
+ "buyuk": "7",
+ "buyuk_alt": "LGS'ye gün",
+ "metin": "Deney sorusunda önce üç şeyi bulun: neyi değiştirdiler (bağımsız değişken), neyi ölçtüler (bağımlı değişken), neyi sabit tuttular (kontrol değişkeni). Bu üçünü bulduğunuzda seçeneklerin çoğu kendiliğinden elenir. Grafik varsa eksenleri okumadan seçeneklere geçmeyin.",
+ "alt": "Bugün: beş deney sorusunda değişkenleri yaz."
+}

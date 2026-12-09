@@ -1,0 +1,31 @@
+{
+ "bolum": "SINAV ARİFESİ",
+ "baslik": [
+  "Son Düzlük:",
+  "30 Günlük Plan"
+ ],
+ "spot": "Sınava yaklaşırken yeni konu değil, tekrar, deneme ve sakinlik öne çıkıyor.",
+ "liste": {
+  "baslik": "SON 30 GÜN",
+  "maddeler": [
+   "1. hafta: Eksik analizi",
+   "2. hafta: Kısa tekrar",
+   "3. hafta: Zamanlı deneme",
+   "4. hafta: Sakinlik ve uyku"
+  ]
+ },
+ "bolumler": [
+  [
+   "NELER YAPILIR?",
+   "Eksik konuların kısa tekrarı, çıkmış sorular ve zamanlı deneme: son ayın üç ana çalışması."
+  ],
+  [
+   "NELER YAPILMAZ?",
+   "Yeni ve ağır konulara başlamak, gece geç saatlere kadar çalışmak, kendini başkasıyla kıyaslamak."
+  ],
+  [
+   "DESTEK",
+   "Son ay boyunca öğretmenlerimiz ve rehberlik servisimiz her gün ulaşılabilir durumda."
+  ]
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "bolum": "REHBERLİK HABERİ",
+ "baslik": [
+  "Sınav Bitti,",
+  "Şimdi Ne Olacak?"
+ ],
+ "spot": "Sonuçları beklerken yapılabilecekler: puan tahmini, meslek envanteri ve ön kayıt.",
+ "liste": {
+  "baslik": "BEKLERKEN",
+  "maddeler": [
+   "Dinlen",
+   "Puanını tahmin et",
+   "Envanteri çöz",
+   "Rehber öğretmenle konuş"
+  ]
+ },
+ "bolumler": [
+  [
+   "PUANINI TAHMİN ET",
+   "Sitemizdeki YKS ve LGS puan hesaplama araçlarıyla tahmini puanına bak."
+  ],
+  [
+   "KENDİNİ TANI",
+   "Holland Mesleki Tercih Envanteri, bölüm ve meslek düşünürken yol gösterir."
+  ],
+  [
+   "GELECEK YIL",
+   "Ara sınıflar ve yeni dönem için ön kayıt formu sitemizde açık."
+  ]
+ ]
+}

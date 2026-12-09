@@ -1,0 +1,26 @@
+{
+ "kose": {
+  "etiket": "PDR KÖŞESİ",
+  "baslik": "Sınav, Bildiğini Gösterme Günüdür",
+  "metin": "Sınav sabahı yeni bir şey öğrenme zamanı değildir. O gün yapılacak tek iş, aylardır öğrendiklerinizi kâğıda dökmektir. İlk sorular zor gelirse paniğe kapılmayın; sınav herkes için aynıdır. Bir soruya takıldığınızda geçin, çünkü beklediğiniz her dakika çözebileceğiniz başka bir sorudan alınır. Kitapçığı kapatırken elinizden geleni yaptığınızı bilin; gerisi artık sizin elinizde değildir."
+ },
+ "tefrika": {
+  "bolum": 36,
+  "baslik": "En Alt Raf",
+  "metin": "Sınava günler kalmıştı. Zeynep defterin yırtık yerine parmağını koydu. “Bu sayfayı ben koparmadım,” dedi. “Ama nerede olduğunu biliyorum; ben de sizin yaşınızda aramıştım.” Elif nefesini tuttu. Zeynep kitaplığı işaret etti. “Krokideki yıldızı gördünüz mü? Üst raflara boşuna baktınız. En alt raf.” Kerem ile Elif birbirine baktı."
+ },
+ "bulmaca": {
+  "tur": "EKSİK HARFLER",
+  "yonerge": "Sınav günü kelimelerini tamamla.",
+  "satirlar": [
+   "K _ M L _ K",
+   "K _ H V _ L T _",
+   "S _ K _ N",
+   "G _ V _ N"
+  ],
+  "cevap": "KİMLİK, KAHVALTI, SAKİN, GÜVEN"
+ },
+ "soru": "45 dakikada 30 soru çözen öğrenci bir soruya ortalama kaç saniye ayırır?",
+ "soru_cevap": "90 saniye",
+ "soz": "Hazırlanan, sınavdan değil sınava gider."
+}

@@ -1,0 +1,27 @@
+{
+ "kose": {
+  "etiket": "PDR KÖŞESİ",
+  "baslik": "Yalnız Çalışılır, Yalnız Yürünmez",
+  "metin": "Ders çalışmak tek kişilik bir iştir; masaya öğrenciden başkası oturamaz. Ama neyi, ne zaman, ne kadar çalışacağına tek başına karar vermek zorunda değildir. Düzenli bir görüşme, haftanın nasıl geçtiğine dışarıdan bakan bir göz demektir. Bu göz suçlamaz, sorar: ne işe yaradı, ne yaramadı? Planı bozulan öğrenci çoğu zaman kendine kızar; biz planı düzeltmeyi öneririz."
+ },
+ "tefrika": {
+  "bolum": 16,
+  "baslik": "Rehberlik Odası",
+  "metin": "Elif cesaretini topladı, defteri rehber öğretmene gösterdi. Öğretmen sayfaları yavaşça çevirdi, bir yerde durup gülümsedi. “Bu defteri daha önce gördüm,” dedi. Elif heyecanlandı: “Kimin?” Öğretmen defteri kapatıp geri uzattı. “Bunu ben söylersem tadı kaçar. Ama şunu bil: içindeki her satır, senin gibi birinin gerçek bir gününden kaldı.”"
+ },
+ "bulmaca": {
+  "tur": "ŞİFRE ÇÖZ",
+  "yonerge": "Sayılar alfabedeki sırayı gösterir (A=1 … Z=29).",
+  "kutular": [
+   "10",
+   "6",
+   "5",
+   "6",
+   "7"
+  ],
+  "cevap": "HEDEF"
+ },
+ "soru": "Bir saat kaç saniyedir?",
+ "soru_cevap": "3.600 saniye",
+ "soz": "Yol uzunsa, yanında yürüyen biri olsun."
+}

@@ -1,0 +1,26 @@
+{
+ "kose": {
+  "etiket": "MEZUN KÖŞESİ",
+  "baslik": "İkinci Yıl, İkinci Güç",
+  "metin": "Bir kez denemiş olmak, sizi sıfırdan başlatmaz. Sınavın nasıl işlediğini, hangi sorularda zorlandığınızı, hangi konuları atladığınızı artık biliyorsunuz. Bu bilgi, sıfırdan başlayan bir öğrencinin sahip olmadığı bir avantajdır. Mezun yılını sıkıntıyla değil, sistemle geçirmek önemlidir: düzenli deneme, hata analizi ve kısa mola. Bir yıl, doğru yönetilirse bir hayatı değiştirir."
+ },
+ "tefrika": {
+  "bolum": 30,
+  "baslik": "Kapıdaki Konuk",
+  "metin": "Bir akşam kapıdan genç bir kadın girdi: Zeynep. Kurumun eski öğrencisiydi. Etüt salonunda oturan Elif ve Kerem'i gördü, sonra masadaki mavi defteri. Bir an durdu. Elinde tuttuğu çantayı yere bıraktı. “Bu defter…” dedi. Sesi titriyordu. Elif ayağa kalktı. “Sizin mi?” Zeynep yavaşça gülümsedi. Gizem çözülmek üzereydi."
+ },
+ "bulmaca": {
+  "tur": "EKSİK HARFLER",
+  "yonerge": "Mezun yılının anahtar kelimelerini tamamla.",
+  "satirlar": [
+   "M _ Z _ N",
+   "T _ K R _ R",
+   "_ Z _ M",
+   "S _ B _ R"
+  ],
+  "cevap": "MEZUN, TEKRAR, AZİM, SABIR"
+ },
+ "soru": "Ardışık üç çift sayının toplamı 36'dır. Bu sayıların en büyüğü kaçtır?",
+ "soru_cevap": "14",
+ "soz": "İkinci yıl, birinci yılın bilgisiyle başlar."
+}

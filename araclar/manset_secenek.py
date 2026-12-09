@@ -144,7 +144,7 @@ def arka_sayfa(no, a, t):
     orta(d, 340, "SON SAYFA", f("FRAHV.TTF", 44), vurgu)
     y = 414
     aktif = [(ad, gun) for ad, gun in SINAVLAR if (gun - sayi_tarihi(no)).days > 0]
-    gen = (W - 128 - 20 * (len(aktif) - 1)) // len(aktif)
+    gen = (W - 128 - 20 * (len(aktif) - 1)) // max(1, len(aktif))
     renkler = [vurgu, CANLI[1] if vurgu != CANLI[1] else CANLI[0], CANLI[2] if vurgu != CANLI[2] else CANLI[3]]
     if t["kunye"] == "sol" and t["vurgu"][0] == 255 and t["ana"] != SIYAH:
         renkler = [CANLI[0], t["ana"], CANLI[2]] if t["ana"][2] > t["ana"][0] else [t["ana"], CANLI[1], CANLI[2]]
@@ -164,7 +164,7 @@ def arka_sayfa(no, a, t):
             orta(d, y + 10, ad, f("FRAHV.TTF", 26), BEYAZ, x, x + gen)
             orta(d, y + 62, kalan, f("FRAHV.TTF", 96), BEYAZ, x, x + gen)
             orta(d, y + 172, "GÜN KALDI", f("FRAHV.TTF", 24), BEYAZ, x, x + gen)
-    y += 256
+    y += 256 if aktif else 0
     bloklar = [("GÜNÜN SORUSU", a["soru"], vurgu), ("DÜNKÜ CEVAP", a["dunun_cevabi"], CANLI[1])]
     if a.get("deneme"):
         bloklar.append(("BU HAFTA DENEME", a["deneme"][0], CANLI[2]))

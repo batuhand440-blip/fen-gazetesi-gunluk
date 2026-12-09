@@ -1,0 +1,31 @@
+{
+ "bolum": "SAĞLIK VE REHBERLİK",
+ "baslik": [
+  "Heyecanı",
+  "Dost Edin"
+ ],
+ "spot": "Sınav kaygısı yenilmeyecek bir düşman değil, yönetilecek bir enerjidir.",
+ "liste": {
+  "baslik": "4-4-6 NEFES",
+  "maddeler": [
+   "4 saniye nefes al",
+   "4 saniye tut",
+   "6 saniye yavaşça ver",
+   "3 kez tekrarla"
+  ]
+ },
+ "bolumler": [
+  [
+   "KAYGI NORMALDİR",
+   "Sınav öncesi biraz heyecan hissetmek doğaldır; sorun, heyecanın kontrolü aştığı andır."
+  ],
+  [
+   "UYKU VE BESLENME",
+   "Uyku düzeni ve dengeli beslenme, tekrar kadar önemlidir. Sınav günü açlık ve uykusuzlukla girmeyin."
+  ],
+  [
+   "YALNIZ DEĞİLSİNİZ",
+   "Kaygı sizi zorluyorsa rehberlik servisimizle görüşün; öğrenci ve veli birlikte destek alabilir."
+  ]
+ ]
+}

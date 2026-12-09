@@ -1,0 +1,26 @@
+{
+ "kose": {
+  "etiket": "MATEMATİK KÖŞESİ",
+  "baslik": "Son Ayda Ne Yapılmalı?",
+  "metin": "Son ayda en büyük hata, bütün konuları baştan çalışmaya kalkmaktır. Bunun yerine sınav boyunca yanlış yaptığınız konuların listesini çıkarın, her biri için kısa bir tekrar planı yapın. Haftada en az bir zamanlı deneme çözün, sonuçları değil sürecinizi inceleyin. Son haftada ise yeni bilgi yok: sadece hafif tekrar, bol uyku ve güven. Çalıştıklarınız çoktan sizin oldu."
+ },
+ "tefrika": {
+  "bolum": 34,
+  "baslik": "Otuz Kare",
+  "metin": "Kerem duvara otuz karelik bir çizelge astı. Zeynep'in defterinde de aynısı vardı; her kare bir gün, her gün tek bir hedef. Elif kendi çizelgesini onunkinin yanına iğneledi. İlk gün ikisi de karelerini boyadı. Zeynep kapıdan seslendi: “Bir kareyi boş geçerseniz ertesi gün iki tane boyamaya kalkmayın. Yalnızca devam edin.”"
+ },
+ "bulmaca": {
+  "tur": "HARF KARIŞIKLIĞI",
+  "yonerge": "Son düzlüğün dört kelimesini bul.",
+  "satirlar": [
+   "KRETAR  →  _ _ _ _ _ _",
+   "UUKY  →  _ _ _ _",
+   "OKDA  →  _ _ _ _",
+   "USRO  →  _ _ _ _"
+  ],
+  "cevap": "TEKRAR, UYKU, ODAK, SORU"
+ },
+ "soru": "Türk alfabesinde kaç harf vardır?",
+ "soru_cevap": "29",
+ "soz": "Son ay, yeni bilgi değil yeni güven kazanma ayıdır."
+}

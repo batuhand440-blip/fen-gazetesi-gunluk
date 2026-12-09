@@ -1,0 +1,30 @@
+{
+ "bolum": "İLKE DOSYASI",
+ "baslik": [
+  "Emeğe Saygı,",
+  "Kurala Saygı"
+ ],
+ "spot": "Karşılıklı saygı, akademik dürüstlük ve emeğe değer vermek kurum kültürümüzün merkezindedir.",
+ "liste": {
+  "baslik": "ÜÇ SAYGI",
+  "maddeler": [
+   "İnsana saygı",
+   "Kurala saygı",
+   "Emeğe saygı"
+  ]
+ },
+ "bolumler": [
+  [
+   "KARŞILIKLI SAYGI",
+   "Öğrenci öğretmenine, öğretmen öğrencisine, arkadaşlar birbirine saygı gösterir."
+  ],
+  [
+   "AKADEMİK DÜRÜSTLÜK",
+   "Kopya ile gelen net, öğrenciye yalnızca yanlış bir ayna tutar."
+  ],
+  [
+   "EMEĞE DEĞER",
+   "Sonuç kadar çaba da görülür; düzenli çalışan öğrenci takdir edilir."
+  ]
+ ]
+}

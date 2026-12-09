@@ -1,0 +1,31 @@
+{
+ "bolum": "İLKE DOSYASI",
+ "baslik": [
+  "Zamanın Sahibi",
+  "Sen Ol"
+ ],
+ "spot": "Sorumluluk ve zaman yönetimi: başarı, öz disiplinin ve iyi alışkanlıkların sonucudur.",
+ "liste": {
+  "baslik": "GÜNÜ YÖNET",
+  "maddeler": [
+   "Sabah: günün 3 işini yaz",
+   "Önce en zor olanı yap",
+   "Telefonu uzağa koy",
+   "Akşam: yapılanı işaretle"
+  ]
+ },
+ "bolumler": [
+  [
+   "SORUMLULUK",
+   "Çalışma planı öğrenciye aittir; uygulamak da onun işidir."
+  ],
+  [
+   "ALIŞKANLIK",
+   "Her gün aynı saatte masaya oturmak, motivasyon beklemekten daha güvenilirdir."
+  ],
+  [
+   "ÖNCELİK",
+   "Önce zor ve önemli olanı yap; kolay işler gün sonuna kalabilir."
+  ]
+ ]
+}
