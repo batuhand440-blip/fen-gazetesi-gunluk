@@ -201,3 +201,14 @@ def test_yoksa_gec(tmp_path):
     t.write_text("sayi,tarih,video,kapak,aciklama,durum,medya_id,not\n", encoding="utf-8")
     assert paylas.main(["--takvim", str(t), "--tarih", "2026-12-20", "--yoksa-gec"], ortam={}) == 0
     assert paylas.main(["--takvim", str(t), "--tarih", "2026-12-20"], ortam={}) == 1
+
+
+def test_onceki_kaldir():
+    class H:
+        silinen = []
+        def delete(self, url, params): self.silinen.append(url); return {"success": True}
+    satirlar = [{"tarih": "2026-12-09", "durum": "paylasildi", "medya_id": "M1"},
+                {"tarih": "2026-12-10", "durum": "hazir", "medya_id": "", "sil_once": "1"}]
+    h = H()
+    paylas.onceki_kaldir(satirlar, satirlar[1], {"IG_TOKEN": "t", "IG_API_HOST": "x"}, h)
+    assert h.silinen == ["https://x/v27.0/M1"] and satirlar[0]["durum"] == "kaldirildi"

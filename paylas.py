@@ -57,6 +57,9 @@ class Http:
     def get(self, url, params):
         return self._cevap(self.s.get(url, params=params, timeout=60))
 
+    def delete(self, url, params):
+        return self._cevap(self.s.delete(url, params=params, timeout=60))
+
 
 def istanbul_bugun(simdi: datetime | None = None) -> date:
     simdi = simdi or datetime.now(timezone.utc)
@@ -131,6 +134,23 @@ def yayinla(satir: dict, ortam: dict, http, bekle=time.sleep, tur: str = "REELS"
             print(f"Deneme {i + 1}/{DENEME_SAYISI} başarısız: {e}", file=sys.stderr)
             bekle(30)
     raise Hata(f"{DENEME_SAYISI} denemede paylaşılamadı: {son}")
+
+
+def onceki_kaldir(satirlar: list[dict], satir: dict, ortam: dict, http) -> None:
+    """Satırda sil_once=1 ise bir önceki paylaşılmış satırın gönderisini Instagram'dan siler."""
+    if satir.get("sil_once") != "1":
+        return
+    onceki = [r for r in satirlar if r["tarih"] < satir["tarih"] and r["durum"] == "paylasildi" and r.get("medya_id")]
+    if not onceki:
+        return
+    o = max(onceki, key=lambda r: r["tarih"])
+    tok = "".join(ch for ch in ortam["IG_TOKEN"] if ch.isascii() and ch.isalnum())
+    try:
+        http.delete(f"{_taban(ortam)}/{o['medya_id']}", {"access_token": tok})
+        o["durum"] = "kaldirildi"
+        print(f"Önceki gönderi kaldırıldı: {o['tarih']} · medya {o['medya_id']}")
+    except Hata as e:
+        print(f"UYARI: Önceki gönderi kaldırılamadı ({o['medya_id']}): {e}", file=sys.stderr)
 
 
 def anahtar_uyarisi(bitis: str, bugun: date) -> str | None:
@@ -223,8 +243,10 @@ def main(argv=None, http=None, ortam=None, bekle=time.sleep) -> int:
         if not ortam.get(gerekli):
             print(f"HATA: {gerekli} ayarlı değil.", file=sys.stderr)
             return 1
+    http = http or Http()
+    onceki_kaldir(satirlar, satir, ortam, http)
     try:
-        mid = yayinla(satir, ortam, http or Http(), bekle)
+        mid = yayinla(satir, ortam, http, bekle)
     except Hata as e:
         satir["durum"] = "hata"
         satir["not"] = str(e)[:200]
@@ -238,7 +260,7 @@ def main(argv=None, http=None, ortam=None, bekle=time.sleep) -> int:
 
     # Aynı video hikâye olarak da. Hikâye başarısız olursa gönderi yine paylaşılmış sayılır.
     try:
-        hid = yayinla(satir, ortam, http or Http(), bekle, tur="STORIES")
+        hid = yayinla(satir, ortam, http, bekle, tur="STORIES")
         satir["not"] = f"hikaye {hid}"
         print(f"Hikâye paylaşıldı: medya {hid}")
     except Hata as e:

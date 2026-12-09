@@ -2,9 +2,10 @@ name: Ek paylaşım (ek-takvim.csv)
 
 on:
   schedule:
-    # 9 Aralık 22.00 başvuru videosu: 22.00, 22.07, 22.15, 22.25 (Türkiye, UTC+3). Takvimde o güne satır yoksa hiçbir şey yapmaz.
+    # Başvuru videosu: 9 Aralık 22.00 (22.00-22.25 arası birkaç deneme), sonra her gün 09.00 (09.00-09.30): önceki gönderiyi kaldırıp yeniden paylaşır.
     # Yeni bir ek paylaşım için ek-takvim.csv'ye satır ekleyip bu saatleri değiştir.
-    - cron: "0 0 31 2 *"
+    - cron: "0,7,15,25 19 9 12 *"
+    - cron: "0,10,20,30 6 * * *"
   workflow_dispatch:
     inputs:
       deneme:
