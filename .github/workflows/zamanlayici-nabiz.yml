@@ -1,0 +1,16 @@
+name: Zamanlayıcı nabız (test)
+
+# Yalnızca GitHub zamanlayıcısının bu depoda çalışıp çalışmadığını görmek için.
+# Hiçbir şey paylaşmaz. Zamanlayıcının çalıştığı görülünce silinecek.
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  nabiz:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Zamanlayıcı çalıştı: $(TZ=Europe/Istanbul date)"

@@ -2,10 +2,10 @@ name: Ek paylaşım (ek-takvim.csv)
 
 on:
   schedule:
-    # Başvuru videosu her gün 09.00 (09.00-09.30) YALNIZCA HİKÂYE olarak. 10 Aralık çalışması 9 Aralık akşamki gönderiyi (Reels) kaldırır.
-    # Yeni bir ek paylaşım için ek-takvim.csv'ye satır ekleyip bu saatleri değiştir.
-    - cron: "0,7,15,25 19 9 12 *"
-    - cron: "0,10,20,30 6 * * *"
+    # Başvuru videosu her gün 09.00 (Türkiye) YALNIZCA HİKÂYE olarak.
+    # Saat başı (:00) GitHub'da en yoğun an ve çalışmalar atlanabiliyor; bu yüzden 09.02'den itibaren 5 kez dener.
+    # İlk çalışan paylaşır, sonrakiler o günün paylaşıldığını görüp hiçbir şey yapmaz.
+    - cron: "2,12,22,32,42 6 * * *"
   workflow_dispatch:
     inputs:
       deneme:
