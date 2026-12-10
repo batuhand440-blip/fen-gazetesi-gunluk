@@ -245,6 +245,22 @@ def main(argv=None, http=None, ortam=None, bekle=time.sleep) -> int:
             return 1
     http = http or Http()
     onceki_kaldir(satirlar, satir, ortam, http)
+    if satir.get("bicim") == "hikaye":
+        # Yalnızca hikâye: gönderi (Reels) atılmaz.
+        try:
+            hid = yayinla(satir, ortam, http, bekle, tur="STORIES")
+        except Hata as e:
+            satir["durum"] = "hata"
+            satir["not"] = str(e)[:200]
+            _yaz(a.takvim, alanlar, satirlar)
+            print(f"HATA: {e}", file=sys.stderr)
+            return 1
+        satir["durum"] = "paylasildi"
+        satir["medya_id"] = hid
+        satir["not"] = "yalnizca hikaye"
+        _yaz(a.takvim, alanlar, satirlar)
+        print(f"Hikâye paylaşıldı: medya {hid}")
+        return 0
     try:
         mid = yayinla(satir, ortam, http, bekle)
     except Hata as e:

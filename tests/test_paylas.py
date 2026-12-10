@@ -212,3 +212,19 @@ def test_onceki_kaldir():
     h = H()
     paylas.onceki_kaldir(satirlar, satirlar[1], {"IG_TOKEN": "t", "IG_API_HOST": "x"}, h)
     assert h.silinen == ["https://x/v27.0/M1"] and satirlar[0]["durum"] == "kaldirildi"
+
+
+def test_yalnizca_hikaye(tmp_path):
+    t = tmp_path / "ek.csv"
+    t.write_text("sayi,tarih,bicim,video,kapak,sil_once,aciklama,durum,medya_id,not\n"
+                 "b,2026-12-10,hikaye,b.mp4,,,x,hazir,,\n", encoding="utf-8")
+    turler = []
+    class H:
+        def post(self, url, data):
+            if url.endswith("/media"):
+                turler.append(data["media_type"]); return {"id": "K"}
+            return {"id": "H1"}
+        def get(self, url, params): return {"status_code": "FINISHED"}
+    o = {"IG_USER_ID": "u", "IG_TOKEN": "t", "VIDEO_TABAN_URL": "https://v"}
+    assert paylas.main(["--takvim", str(t), "--tarih", "2026-12-10"], http=H(), ortam=o, bekle=lambda s: None) == 0
+    assert turler == ["STORIES"] and "paylasildi" in t.read_text(encoding="utf-8-sig")

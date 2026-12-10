@@ -2,7 +2,7 @@ name: Ek paylaşım (ek-takvim.csv)
 
 on:
   schedule:
-    # Başvuru videosu: 9 Aralık 22.00 (22.00-22.25 arası birkaç deneme), sonra her gün 09.00 (09.00-09.30): önceki gönderiyi kaldırıp yeniden paylaşır.
+    # Başvuru videosu her gün 09.00 (09.00-09.30) YALNIZCA HİKÂYE olarak. 10 Aralık çalışması 9 Aralık akşamki gönderiyi (Reels) kaldırır.
     # Yeni bir ek paylaşım için ek-takvim.csv'ye satır ekleyip bu saatleri değiştir.
     - cron: "0,7,15,25 19 9 12 *"
     - cron: "0,10,20,30 6 * * *"
