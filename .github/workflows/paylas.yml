@@ -34,7 +34,11 @@ jobs:
   paylas:
     runs-on: ubuntu-latest
     steps:
+      # Tetiklendiği andaki değil, en güncel takvimi al: aynı gün ikinci bir tetikleme
+      # (bilgisayar + dış site) sırada beklerken ilki paylaşıp takvimi güncellemiş olabilir.
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
