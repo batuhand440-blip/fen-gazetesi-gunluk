@@ -1,10 +1,8 @@
 name: Günlük gazete paylaşımı
 
+# Her gün 18.05'te (Türkiye) yeni sayı paylaşılır.
+# Tetikleyen: cron-job.org ("Gazete" işi). GitHub zamanlayıcısı saatlerce kaydığı için (ör. 18.03 yerine 10.33) kaldırıldı.
 on:
-  schedule:
-    # 18.03, 18.13, 18.23 ve 18.33 (Türkiye); saat başı GitHub'da en yoğun an, atlanabiliyor. GitHub zamanlayıcısı gecikebildiği için birkaç kez dener;
-    # ilk çalışan paylaşır, sonrakiler o günün paylaşıldığını görüp hiçbir şey yapmaz.
-    - cron: "3,13,23,33 15 * * *"
   workflow_dispatch:
     inputs:
       deneme:
