@@ -2,7 +2,8 @@ name: Ek paylaşım (ek-takvim.csv)
 
 # Başvuru videosu her gün 09.05'te (Türkiye) YALNIZCA HİKÂYE olarak paylaşılır.
 # Tetikleyen: cron-job.org ("Bursluluk" işi). GitHub zamanlayıcısı saatlerce geciktiği için kaldırıldı.
-# yenile=true (varsayılan): o günün hikâyesi zaten varsa önce silinir, sonra yeniden paylaşılır.
+# Hikâyeler gerektiğinde Instagram'dan elle kaldırılır (API bu hesapta hikâye silemiyor).
+# Elle sildikten sonra yeniden paylaşmak için: Run workflow → deneme kapalı, yeniden açık.
 on:
   workflow_dispatch:
     inputs:
@@ -13,10 +14,10 @@ on:
       tarih:
         description: "Tarih (YYYY-AA-GG), boşsa bugün"
         required: false
-      yenile:
-        description: "Bugünün hikâyesi varsa silip yeniden paylaş"
+      yeniden:
+        description: "Bugünün hikâyesini bir kez daha paylaş (eskisini önce Instagram'dan elle sil)"
         type: boolean
-        default: true
+        default: false
       tani:
         description: "Yalnızca API erişimini ve yayındaki hikâyeleri göster (paylaşmaz)"
         type: boolean
@@ -49,7 +50,7 @@ jobs:
           ARGS="--takvim ek-takvim.csv --yoksa-gec"
           if [ "${{ inputs.deneme }}" = "true" ]; then ARGS="$ARGS --deneme"; fi
           if [ -n "${{ inputs.tarih }}" ]; then ARGS="$ARGS --tarih ${{ inputs.tarih }}"; fi
-          if [ "${{ inputs.yenile }}" != "false" ]; then ARGS="$ARGS --yenile"; fi
+          if [ "${{ inputs.yeniden }}" = "true" ]; then ARGS="$ARGS --yeniden"; fi
           if [ "${{ inputs.tani }}" = "true" ]; then ARGS="$ARGS --tani"; fi
           python paylas.py $ARGS
       - name: Takvimi kaydet
