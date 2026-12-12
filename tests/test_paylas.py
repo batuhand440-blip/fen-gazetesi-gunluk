@@ -228,3 +228,60 @@ def test_yalnizca_hikaye(tmp_path):
     o = {"IG_USER_ID": "u", "IG_TOKEN": "t", "VIDEO_TABAN_URL": "https://v"}
     assert paylas.main(["--takvim", str(t), "--tarih", "2026-12-10"], http=H(), ortam=o, bekle=lambda s: None) == 0
     assert turler == ["STORIES"] and "paylasildi" in t.read_text(encoding="utf-8-sig")
+
+
+def _ek_csv(tmp_path, durum="paylasildi", medya="ESKI"):
+    t = tmp_path / "ek.csv"
+    t.write_text("sayi,tarih,bicim,video,kapak,sil_once,aciklama,durum,medya_id,not\n"
+                 f"b,2026-12-10,hikaye,b.mp4,,,x,{durum},{medya},\n", encoding="utf-8")
+    return t
+
+
+class _YenileHttp:
+    def __init__(self, silme_hatasi=False):
+        self.silinen, self.turler, self.silme_hatasi = [], [], silme_hatasi
+    def delete(self, url, params):
+        if self.silme_hatasi:
+            raise paylas.Hata("silinemedi")
+        self.silinen.append(url); return {"success": True}
+    def post(self, url, data):
+        if url.endswith("/media"):
+            self.turler.append(data["media_type"]); return {"id": "K"}
+        return {"id": "YENI"}
+    def get(self, url, params): return {"status_code": "FINISHED"}
+
+
+_O = {"IG_USER_ID": "u", "IG_TOKEN": "t", "VIDEO_TABAN_URL": "https://v", "IG_API_HOST": "x"}
+
+
+def test_yenile_paylasilmis_hikayeyi_silip_yeniden_paylasir(tmp_path):
+    t = _ek_csv(tmp_path)
+    h = _YenileHttp()
+    assert paylas.main(["--takvim", str(t), "--tarih", "2026-12-10", "--yenile"], http=h, ortam=_O, bekle=lambda s: None) == 0
+    assert h.silinen == ["https://x/v27.0/ESKI"] and h.turler == ["STORIES"]
+    metin = t.read_text(encoding="utf-8-sig")
+    assert "YENI" in metin and "paylasildi" in metin
+
+
+def test_yenile_silme_basarisizsa_yeniden_paylasmaz(tmp_path):
+    t = _ek_csv(tmp_path)
+    h = _YenileHttp(silme_hatasi=True)
+    assert paylas.main(["--takvim", str(t), "--tarih", "2026-12-10", "--yenile"], http=h, ortam=_O, bekle=lambda s: None) == 1
+    assert h.turler == []
+    metin = t.read_text(encoding="utf-8-sig")
+    assert "ESKI" in metin and "paylasildi" in metin
+
+
+def test_yenile_henuz_paylasilmamissa_normal_paylasir(tmp_path):
+    t = _ek_csv(tmp_path, durum="hazir", medya="")
+    h = _YenileHttp()
+    assert paylas.main(["--takvim", str(t), "--tarih", "2026-12-10", "--yenile"], http=h, ortam=_O, bekle=lambda s: None) == 0
+    assert h.silinen == [] and h.turler == ["STORIES"]
+
+
+def test_yenile_deneme_modunda_silmez(tmp_path):
+    t = _ek_csv(tmp_path)
+    h = _YenileHttp()
+    assert paylas.main(["--takvim", str(t), "--tarih", "2026-12-10", "--yenile", "--deneme"], http=h, ortam=_O, bekle=lambda s: None) == 0
+    assert h.silinen == [] and h.turler == []
+    assert "ESKI" in t.read_text(encoding="utf-8-sig")

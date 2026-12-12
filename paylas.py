@@ -182,7 +182,9 @@ def tani(ortam: dict, http) -> int:
     sonuc = 0
     for ad, yol, alanlar in (("Hesap", ortam.get("IG_USER_ID", ""), "id,username"),
                              ("Paylaşım kotası", f"{ortam.get('IG_USER_ID', '')}/content_publishing_limit",
-                              "config,quota_usage")):
+                              "config,quota_usage"),
+                             ("Yayındaki hikâyeler", f"{ortam.get('IG_USER_ID', '')}/stories",
+                              "id,timestamp,media_type")):
         try:
             v = http.get(f"{taban}/{yol}", {"fields": alanlar, "access_token": "".join(ch for ch in ortam.get("IG_TOKEN", "") if ch.isascii() and ch.isalnum())})
             print(f"{ad}: TAMAM {v}")
@@ -203,6 +205,8 @@ def main(argv=None, http=None, ortam=None, bekle=time.sleep) -> int:
                     help="Takvimde bugün için satır yoksa hata vermeden çık (ek paylaşım takvimleri için)")
     ap.add_argument("--yeniden", action="store_true",
                     help="Paylaşılmış sayıyı yeni videosuyla bir kez daha paylaş (yalnızca elle)")
+    ap.add_argument("--yenile", action="store_true",
+                    help="Bugünün paylaşımı varsa önce Instagram'dan silip yeniden paylaş; silinemezse paylaşmaz")
     a = ap.parse_args(argv)
     ortam = ortam if ortam is not None else os.environ
     bugun = a.tarih or istanbul_bugun()
@@ -226,6 +230,11 @@ def main(argv=None, http=None, ortam=None, bekle=time.sleep) -> int:
         print(f"Yeniden paylaşım: Sayı {satir['sayi']} (önceki medya {satir['medya_id']}).")
         satir["not"] = f"onceki medya {satir['medya_id']}"
         satir["durum"] = "hazir"
+    silinecek = None
+    if satir["durum"] == "paylasildi" and a.yenile and satir.get("medya_id"):
+        silinecek = satir["medya_id"]
+        print(f"Yenileme: Sayı {satir['sayi']} için eski paylaşım (medya {silinecek}) silinip yeniden paylaşılacak.")
+        satir["durum"] = "hazir"
     if satir["durum"] == "paylasildi":
         print(f"Sayı {satir['sayi']} zaten paylaşılmış (medya {satir['medya_id']}). Bir şey yapılmadı.")
         return 0
@@ -244,6 +253,15 @@ def main(argv=None, http=None, ortam=None, bekle=time.sleep) -> int:
             print(f"HATA: {gerekli} ayarlı değil.", file=sys.stderr)
             return 1
     http = http or Http()
+    if silinecek:
+        tok = "".join(ch for ch in ortam["IG_TOKEN"] if ch.isascii() and ch.isalnum())
+        try:
+            http.delete(f"{_taban(ortam)}/{silinecek}", {"access_token": tok})
+        except Hata as e:
+            # Silinemediyse yeniden paylaşma: aynı hikâye iki kez görünmesin. Takvim değişmeden kalır.
+            print(f"HATA: Eski paylaşım silinemedi ({silinecek}), yeniden paylaşılmadı: {e}", file=sys.stderr)
+            return 1
+        print(f"Eski paylaşım silindi: medya {silinecek}")
     onceki_kaldir(satirlar, satir, ortam, http)
     if satir.get("bicim") == "hikaye":
         # Yalnızca hikâye: gönderi (Reels) atılmaz.
